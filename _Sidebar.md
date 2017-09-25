@@ -1,7 +1,7 @@
-[[Command line interface|jrc-cli]]
+[[Command line interface|Command line interface]]
 
-[[Preview GUI|jrc-preview]]
+[[Preview GUI|Preview GUI]]
 
-[[Traces GUI|jrc-traces]]
+[[Traces GUI|Traces GUI]]
 
-[[Manual GUI|jrc-manual]]
+[[Manual GUI|Manual GUI]]
