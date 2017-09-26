@@ -1,4 +1,8 @@
+[[Tutorial|Tutorial]]
+
 [[Command line interface|Command line interface]]
+
+[[Installation|Installation]]
 
 [[Preview GUI|Preview GUI]]
 
