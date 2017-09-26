@@ -9,7 +9,7 @@
   R2017a: CUDA 8.0, R2016b: CUDA 7.5, R2016a: CUDA 7.5, R2015b: CUDA 7.0, R2015a: CUDA 6.5, R2014b: CUDA 6.0
 5. Latest NVidia GPU driver
   http://www.nvidia.com/Download/index.aspx\
-5. Microsoft Microsoft Visual Studio 2013 Express. Download from [here](https://www.dropbox.com/s/jrpmto1mwdp4uga/en_visual_studio_express_2013_for_windows_desktop_with_update_5_x86_web_installer_6815514.exe?dl=1)
+5. Microsoft Microsoft Visual Studio 2013 Express. [Download from here.](https://www.dropbox.com/s/jrpmto1mwdp4uga/en_visual_studio_express_2013_for_windows_desktop_with_update_5_x86_web_installer_6815514.exe?dl=1)
   
 ## Installing prerequisites
 1. Install Microsoft Visual Studio 2012 (Express edition, free) or 2013 (Community edition, free)
@@ -35,11 +35,11 @@
   For CUDA 6.5, the path is "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v6.5\bin"
 6. Run Nsight Monitor > Nsight Monitor options (bottom right) > set "WDDM TDR enabled" to false.  
 
-## Installation from zip file
-1. Download jrcx.zip from www.jrclust.org and unzip.
-2. Start Matlab and "cd" to the unzipped location(eg. "C:\jrc\").
+## Installation from the zip file
+1. Download jrc3.zip from www.jrclust.org and unzip (or the latest jrc version).
+2. Start Matlab and "cd" to the unzipped location(e.g. "C:\jrc3\").
 3. Run "jrc install".
-4. To update, you need to download jrc2.zip from the website.
+4. To update, you need to download jrc3.zip from www.jrclust.org (or the latest version).
 
 ## Test using the included sample data
 1. Download sample data by running
@@ -60,4 +60,4 @@
 6. You can clear the memory and delete all output files for a given parameter file by running
   >jrc clear sample_sample.prm
 7. To test the full suite, run
-  >jrc unit-teset
+  >jrc unit-test
