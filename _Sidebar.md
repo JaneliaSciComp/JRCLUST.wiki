@@ -1,4 +1,4 @@
-[[Tutorial|Tutorial]]
+[[Step-by-step tutorial|Step-by-step tutorial]]
 
 [[Command line interface|Command line interface]]
 
