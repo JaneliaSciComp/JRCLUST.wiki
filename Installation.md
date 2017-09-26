@@ -9,9 +9,9 @@
   R2017a: CUDA 8.0, R2016b: CUDA 7.5, R2016a: CUDA 7.5, R2015b: CUDA 7.0, R2015a: CUDA 6.5, R2014b: CUDA 6.0
 5. Latest NVidia GPU driver
   http://www.nvidia.com/Download/index.aspx\
-5. Microsoft Microsoft Visual Studio 2013 Express (download from the link below)
-  https://www.dropbox.com/s/jrpmto1mwdp4uga/en_visual_studio_express_2013_for_windows_desktop_with_update_5_x86_web_installer_6815514.exe?dl=1
-
+5. Microsoft Microsoft Visual Studio 2013 Express (download from [[here|https://www.dropbox.com/s/jrpmto1mwdp4uga/en_visual_studio_express_2013_for_windows_desktop_with_update_5_x86_web_installer_6815514.exe?dl=1
+]])
+  
 ## Installing prerequisites
 1. Install Microsoft Visual Studio 2012 (Express edition, free) or 2013 (Community edition, free)
   https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs
