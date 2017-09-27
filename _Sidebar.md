@@ -1,11 +1,17 @@
-[[Step-by-step tutorial|Step-by-step tutorial]]
+[[Step-by-step tutorial]]
 
-[[Command line interface|Command line interface]]
+[[Command line interface]]
 
-[[Installation|Installation]]
+[[Installation]]
 
-[[Preview GUI|Preview GUI]]
+[[Preview GUI]]
 
-[[Traces GUI|Traces GUI]]
+[[Traces GUI]]
 
-[[Manual GUI|Manual GUI]]
+[[Manual GUI]]
+
+[[Parameter file format]]
+
+[[Input file format]]
+
+[[Output file format]]
