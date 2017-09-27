@@ -2,7 +2,7 @@
 
 [[Command line interface]]
 
-[[Installation]]
+[[Installation and requirements]]
 
 [[Preview GUI]]
 
