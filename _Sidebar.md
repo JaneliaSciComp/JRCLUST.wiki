@@ -18,6 +18,6 @@
 
 [[Parameter file format]]
 
-[[Input file format]]
+[[File format]]
 
-[[Output file format]]
+[[Supported format]]
