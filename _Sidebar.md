@@ -1,5 +1,7 @@
 [[Step-by-step tutorial]]
 
+[[Video tutorials]]
+
 [[Command line interface]]
 
 [[Installation and requirements]]
