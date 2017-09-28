@@ -4,15 +4,17 @@
 ## Documentation and help
 [[help]]: Display a help menu or open a manual page (jrc help command-name)
 
-[[wiki]]: Open a JRCLUST Wiki on GitHub or open a specific topic (jrc wiki command-name)
-
-[[wiki-download]]: Download the JRCLUST Wiki on GitHub to ./wiki/'
-
 [[doc]]: Open a PDF manual
 
 [[version]]: Display the version number and the updated date
 
 [[about]]: Display about information
+
+[[wiki]]: Open a JRCLUST Wiki on GitHub or open a specific topic (jrc wiki command-name)
+
+[[wiki-download]]: Download the JRCLUST Wiki on GitHub to ./wiki/'
+
+[[issue]]: Post an issue at GitHub (log-in with your GitHub account)
 
 
 ## Main commands
@@ -20,62 +22,57 @@
 
 [[clear]]: Clear cached memory (jrc clear) or previously generated output (jrc clear myparam.prm)
 
-[[spikesort]] Run detect spike, sort spike, auto-merging
+[[spikesort]]: Run detect spike, sort spike, auto-merging
 
-[[detect]] Run detect spike and save spike waveforms (_spkwav.jrc, _spkraw.jrc), feature values (_spkfet.jrc), and the rest (_jrc.mat)
+[[detect]]: Run detect spike and save spike waveforms (_spkwav.jrc, _spkraw.jrc), feature values (_spkfet.jrc), and the rest (_jrc.mat)
 
-[[sort]] Run sort spike, auto-merging (after detect spike) and save S_clu struct in _jrc.mat
+[[sort]]: Run sort spike, auto-merging (after detect spike) and save S_clu struct in _jrc.mat
 
-[[auto]] auto-merge clusters after sorting
+[[auto]]: auto-merge clusters after sorting
 
-[[download]] Download sample data
+[[download]]: Download sample data
 
-[[probe]] {myprobe.prb, myparams.prm}';
-    '    Plot probe layout'; 
-    '  jrc makeprm myrecording.bin myprobe.prb';
-    '    create a new parameter file based on the default template file (default.prm) and probe file';
-    '  jrc makeprm myrecording.bin myprobe.prb mytemplate.prm';
-    '    create a new parameter file based on the specified template file and probe file';    
-    '  jrc traces myparams.prm';
-    '    Displays raw trace';                
-    '  jrc describe myparams.prm';
-    '    Display information about a clu dataset ';
-    '  jrc manual myparams.prm';
-    '    Run the manual clustering GUI ';
-    '  jrc auto-manual myparams.prm';
-    '    Run the auto clustering and do the manual clustering next';        
-    '  jrc plot-activity myparams.prm';
-    '    Show firing rate as a function of time and depth';         
-    '  jrc verify myparams.prm';
-    '    Compares against ground truth file (_gt.mat)';
-    '  jrc drift myparams.prm';
-    '    Visualize drift.';       
-    '  jrc plot-rd myparams.prm';
-    '    Rho vs. Delta plot used in DPCLUS clustering (Rodriguez-Laio).';      
-    '  jrc batch myparam.batch (command)';
-    '    Batch process list of prm files';         
-    '  jrc batch myparam.batch template.prm';
-    '    Batch process list of .bin files using a template prm file';             
-    '';
-    '[Import and export]';
-    '  jrc export myparams.prm';
-    '    Export the global struct (S0) to the workspace. This is also contained in _jrc.mat output file.';    
-    '  jrc export-csv myparams.prm';
-    '    Export clustered information to a csv file (spike time, cluster #, max site#)';
-    '  jrc export-jrc1 myparams.prm';
-    '    Export to version 1 format (write to _evt.mat and _clu.mat)';
-    '  jrc import-jrc1 myparams.prm';
-    '    Import from version 1 format';    
-    '  jrc export-imec-sync myparams.prm';
-    '    Export Sync channel (uint16) to the workspace (vnSync)';            
-    '  jrc export-wav myparams.prm';
-    '    Export the entire raw traces (mnWav) to the Workpace';
-    '  jrc export-spkwav myparams.prm (clu#)';
-    '    Export spike waveforms organized by clusters to the Workspace';
-    '  jrc export-spk myparams.prm';
-    '    Export spike waveforms to the Workspace, sorted by the time of spike';    
-    '  jrc export-spkamp myparams.prm (clu#)';
-    '    Export spike amplitudes to the Workspace'; 
+[[probe]]: Plot a probe layout and channel and site numbers
+
+[[makeprm]]: Create a new parameter file based on the default template file (default.prm) and probe file
+
+[[traces]]: Plot traces
+
+[[describe]]: Display information about the dataset
+
+[[manual]]: Run the manual clustering GUI
+
+[[auto-manual]]: Run the auto clustering and do the manual clustering next
+
+[[plot-activity]]: Show firing rate as a function of time and depth
+
+[[verify]]: Compares against ground truth file (_gt.mat)
+
+[[drift]]: Plot drift view
+
+[[plot-rd]]: Rho vs. Delta plot used in DPCLUS clustering (Rodriguez-Laio)
+
+[[batch]]: Batch process list of .prm files
+
+## Import and export
+[[export]]: Export the global struct (S0) to the Workspace. This is also contained in _jrc.mat output file
+
+[[export-csv]]: Export clustered information to a csv file (spike time, cluster #, max site#)
+
+[[export-jrc1]]: Export to version 1 format (write to _evt.mat and _clu.mat)
+
+[[import-jrc1]]: Import from version 1 format
+
+[[export-imec-sync]]: Export Sync channel (uint16) to the workspace (vnSync)
+
+[[export-wav]]: Export the entire raw traces (mnWav) to the Workpace
+
+[[export-spkwav]]: Export spike waveforms organized by clusters to the Workspace
+
+[[export-spk]]: Export spike waveforms to the Workspace, sorted by the time of spike
+
+[[export-spkamp]]: Export spike amplitudes to the Workspace
+
     '  jrc export-fet myparams.prm';
     '    Export feature matrix (trFet) and sites (miFet_sites) to the Workspace';     
     '  jrc export-prm myparams.prm (myparam_full.prm)';
