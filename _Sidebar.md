@@ -6,7 +6,7 @@
 
 [[Command line interface]]
 
-[[Installation and requirements]]
+[[Requirements and Installation]]
 
 [[Command listing]]
 
