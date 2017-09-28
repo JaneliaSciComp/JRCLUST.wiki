@@ -4,6 +4,8 @@
 
 [[Installation and requirements]]
 
+[[Command listing]]
+
 [[Preview GUI]]
 
 [[Traces GUI]]
