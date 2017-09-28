@@ -16,7 +16,11 @@
 
 [[Manual GUI]]
 
-[[Parameter file format]]
+[[Parameter file]]
+
+[[Probe file]]
+
+[[Batch file]]
 
 [[File format]]
 
