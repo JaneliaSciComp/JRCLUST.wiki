@@ -3,9 +3,13 @@
 
 ## Documentation and help
 [[help]]: Display a help menu or open a manual page (jrc help command-name)
+
 [[wiki]]: Open a Wiki webpage on GitHub.com or a specific page (jrc wiki command-name)
+
 [[doc]]: Open a PDF manual
+
 [[version]]: Display the version number and the updated date
+
 [[about]]: Display about information
 
 ## Main commands
