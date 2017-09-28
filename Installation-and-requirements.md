@@ -11,7 +11,7 @@ RAM: ~1/4 of the maximum raw recording size
 ## Software
 [Git](https://git-scm.com/downloads): Allows JRCLUST to update code from GitHub by running "jrc git-pull"
 
-[Microsoft Visual C++](https://www.dropbox.com/s/jrpmto1mwdp4uga/en_visual_studio_express_2013_for_windows_desktop_with_update_5_x86_web_installer_6815514.exe?dl=1) (optional if you want to run other spike sorting software (such as Kilosort) through JRCLUST interface
+[Microsoft Visual C++ 2013 (v12)](https://www.dropbox.com/s/jrpmto1mwdp4uga/en_visual_studio_express_2013_for_windows_desktop_with_update_5_x86_web_installer_6815514.exe?dl=1) (optional if you want to run other spike sorting software (such as Kilosort) through JRCLUST interface
 
 NVIDIA CUDA toolkit for GPU: Please install the correct version for your Matlab version
 
@@ -24,5 +24,6 @@ NVIDIA CUDA toolkit for GPU: Please install the correct version for your Matlab 
 * MATLAB R2015a: [CUDA v6.5](https://developer.nvidia.com/cuda-toolkit-65)
 
 * MATLAB R2014b: [CUDA v6.0](https://developer.nvidia.com/cuda-toolkit-60)
+
 
 # Installation
