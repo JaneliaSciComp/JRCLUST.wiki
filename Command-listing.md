@@ -26,11 +26,11 @@
 
 [[sort]] Run sort spike, auto-merging (after detect spike) and save S_clu struct in _jrc.mat
 
-[[auto myparams.prm';
-    '    Recluster spikes after updating post-clustering paramters';
-    '  jrc download sample';
-    '    Download sample data from Neuropix phase 2 probe';
-    '  jrc probe {myprobe.prb, myparams.prm}';
+[[auto]] auto-merge clusters after sorting
+
+[[download]] Download sample data
+
+[[probe]] {myprobe.prb, myparams.prm}';
     '    Plot probe layout'; 
     '  jrc makeprm myrecording.bin myprobe.prb';
     '    create a new parameter file based on the default template file (default.prm) and probe file';
