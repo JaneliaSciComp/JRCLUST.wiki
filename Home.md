@@ -7,13 +7,15 @@ Janelia Rocket Clust is a scalable and customizable spike sorting pipeline. The 
 
 ## [Video tutorials on YouTube](https://www.youtube.com/playlist?list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q)
 
+Please maximize the resolution to 720p
+
 1. [JRCLUST tutorial: Creating a .prm file](https://www.youtube.com/watch?v=FryRshYR2Qk&list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q)
 
-2. [JRCLUST tutorial: Show a probe layout](https://www.youtube.com/watch?v=eeBsvRU7OGg) 
+2. [JRCLUST tutorial: Show a probe layout](https://www.youtube.com/watch?v=eeBsvRU7OGg)
 
-3. [JRCLUST tutorial: Detect spikes](https://www.youtube.com/watch?v=yajtuHo5oCk&list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q&index=3) 
+3. [JRCLUST tutorial: Detect spikes](https://www.youtube.com/watch?v=yajtuHo5oCk&list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q&index=3)
 
-4. [JRCLUST tutorial: Sort spikes](https://www.youtube.com/watch?v=miMI3VVzDF4&list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q&index=4) 
+4. [JRCLUST tutorial: Sort spikes](https://www.youtube.com/watch?v=miMI3VVzDF4&list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q&index=4)
 
 5. [JRCLUST tutorial: Detect and sort spikes in one step](https://www.youtube.com/watch?v=AQ-t9U1FfjQ&list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q&index=5) 
 
