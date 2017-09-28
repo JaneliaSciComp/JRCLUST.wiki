@@ -1,7 +1,7 @@
 # Requirements
 
 ## Matlab
-R2015a or greater
+R2014a or later
 Toolboxes: Image processing, Signal processing, Parallel computing, Statistics and machine learning
 
 ## Computer hardware
@@ -9,9 +9,20 @@ NVIDIA GPU: Kepler or newer (GPU memory of 4GB+ recommended)
 RAM: ~1/4 of the maximum raw recording size
 
 ## Software
-CUDA Computing toolkit (install the right version for your Matlab version)
-Git: Allows JRCLUST to update code from GitHub by running "jrc git-pull"
-Microsoft Visual C++ (optional if you want to run other spike sorting software (such as Kilosort) through JRCLUST interface
+[Git](https://git-scm.com/downloads): Allows JRCLUST to update code from GitHub by running "jrc git-pull"
 
+[Microsoft Visual C++](https://www.dropbox.com/s/jrpmto1mwdp4uga/en_visual_studio_express_2013_for_windows_desktop_with_update_5_x86_web_installer_6815514.exe?dl=1) (optional if you want to run other spike sorting software (such as Kilosort) through JRCLUST interface
+
+NVIDIA CUDA toolkit for GPU: Please install the correct version for your Matlab version
+
+* MATLAB R2017a: [CUDA v8.0](https://developer.nvidia.com/cuda-downloads)
+
+* MATLAB R2016a,b: [CUDA v7.5](https://developer.nvidia.com/cuda-75-downloads-archive)
+
+* MATLAB R2015b: [CUDA v7.0](https://developer.nvidia.com/cuda-toolkit-70)
+
+* MATLAB R2015a: [CUDA v6.5](https://developer.nvidia.com/cuda-toolkit-65)
+
+* MATLAB R2014b: [CUDA v6.0](https://developer.nvidia.com/cuda-toolkit-60)
 
 # Installation
