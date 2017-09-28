@@ -4,7 +4,9 @@
 ## Documentation and help
 [[help]]: Display a help menu or open a manual page (jrc help command-name)
 
-[[wiki]]: Open a Wiki webpage on GitHub.com or a specific page (jrc wiki command-name)
+[[wiki]]: Open a JRCLUST Wiki on GitHub or open a specific topic (jrc wiki command-name)
+
+[[wiki-download]]: Download the JRCLUST Wiki on GitHub to ./wiki/'
 
 [[doc]]: Open a PDF manual
 
@@ -12,19 +14,19 @@
 
 [[about]]: Display about information
 
+
 ## Main commands
 [[edit]]: Edit .prm file currently working on
+
 [[clear]]: Clear cached memory (jrc clear) or previously generated output (jrc clear myparam.prm)
 
-    '  jrc spikesort myparams.prm';
-    '    Run the whole suite (spike detection and clustering) ';
-    '  jrc detect myparams.prm';
-    '    Run spike detection and extract spike waveforms';
-    '    Output files: _jrc.mat, _spkwav.jrc (filtered spike waveforms), _spkraw.jrc (raw spike waveforms), _spkfet.jrc (features)';
-    '  jrc sort myparams.prm';
-    '    Cluster spikes (after spike detection)';
-    '    Output files: _jrc.mat';
-    '  jrc auto myparams.prm';
+[[spikesort]] Run detect spike, sort spike, auto-merging
+
+[[detect]] Run detect spike and save spike waveforms (_spkwav.jrc, _spkraw.jrc), feature values (_spkfet.jrc), and the rest (_jrc.mat)
+
+[[sort]] Run sort spike, auto-merging (after detect spike) and save S_clu struct in _jrc.mat
+
+[[auto myparams.prm';
     '    Recluster spikes after updating post-clustering paramters';
     '  jrc download sample';
     '    Download sample data from Neuropix phase 2 probe';
