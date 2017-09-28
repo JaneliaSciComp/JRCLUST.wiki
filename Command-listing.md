@@ -73,40 +73,27 @@
 
 [[export-spkamp]]: Export spike amplitudes to the Workspace
 
-    '  jrc export-fet myparams.prm';
-    '    Export feature matrix (trFet) and sites (miFet_sites) to the Workspace';     
-    '  jrc export-prm myparams.prm (myparam_full.prm)';
-    '    Export complete list of parameters to a new file.';
-    '    If the second argument is omitted, the current parameter file is updated.';
-    '    If some parameter values are missing, they will be copied from the default template file (default.prm).';
-    '  jrc import-intan intanrec*.dat myprobe.prb';
-    '    Import from intan recordings, which saved each channel as -A###.dat file in int16 format.';        
-    '    Combine .dat files to a single .bin file and saves to the directory above.';
-    '    Generate .prm file by combining the .bin and .prb file names (e.g. binfile_prbfile.prm).';    
-    '  jrc import-nsx myrec.ns5 myprobe.prb';
-    '    Imports Neuroshare format and export the analog channels to .bin file.';
-    '    Generates .prm file by combining the .bin and .prb file names (e.g. binfile_prbfile.prm).';
-    '';
-    '[Sorting multiple files]';
-    '  jrc dir myparam.prm'; 
-    '    List all recording files to be clustered together (csFile_merge)';
-    '  jrc traces myparam.prm';
-    '    List all recording files and select which one to display';
-    '  jrc traces myparam.prm File#';
-    '    Direcly specify the file number to display';
-    '';
-    '[Developer''s commands]';
-    '  jrc unit-test';
-    '    Run a suite of unit teste.';       
-    '  jrc update';
-    '    Update code by copying from the dropbox location (specified in user.cfg or default.cfg)';
-    '  jrc install';
-    '    Install jrc by compiling codes';    
-    '  jrc compile';
-    '    Recompile CUDA code (GPU codes, *.cu)';     
-    '';
-    '[Experimental commands]';
-    '  jrc trackdepth myparams.prm';
-    '    LFP based depth tracking'            
-    '  jrc syncvid myparams.prm';
-    '    Synchronize video using LED blinking'; 
+[[export-fet]]: Export feature matrix (trFet) and sites (miFet_sites) to the Workspace
+
+[[export-prm]]: Export complete list of parameters to a new file
+
+[[import-intan]]: Import from intan recordings, which saved each channel as -A###.dat file in int16 format
+
+[[import-nsx]]: Imports Neuroshare format and export the analog channels to .bin file
+
+## Sorting multiple recordings together
+[[dir]]: List all recording files to be clustered together (csFile_merge)
+
+[[traces]]: List all recording files and select which one to display
+
+[[traces]]: Direcly specify the file number to display
+
+
+## Deployment
+[[unit-test]]: Run a suite of unit test.
+
+[[update]]: Update code by copying from the dropbox location (specified in user.cfg or default.cfg)
+
+[[install]]: Install JRCLUST by compiling CUDA and Kilosort
+
+[[compile]]: Recompile CUDA codes (.cu) to .ptx file
