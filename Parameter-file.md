@@ -1,0 +1,186 @@
+# Parameter file format
+
+## Recording file format
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
+| vcFile | '' | raw file path (D:\Chronic2\ANM305341\20150828-1915-A2.bin) |
+| csFile_merge | {} | list of files to merge if running batch |
+| sort_file_merge | 1 | Sort files by the 0: alphabetical order, 1: metafile, 2: file created time, 3: file modified time, 4: numerical order in the file names |
+| vcFile_prm | '' | Default: current file name if left empty (*.prm) |
+| template_file | '' | use template file to copy settings. .prm takes a precedence, then template.prm then deault.prm |
+| probe_file | '' | probe file |
+| nChans | 120 | # channels stored in file |
+| vcDataType | 'int16' | raw data format |
+| sRateHz | 25000 | sampling rate |
+| uV_per_bit | 0.305176 | uV per bit resolution |
+| fTranspose_bin | 1 | File ordered by channels first and time second (whisper format) [Document format spcifier] |
+| fInverse_file | 0 | flip polarity of set to one |
+| header_offset | 0 | File header offset (set to 0 for files containing no header info (e.g. WHISPER format) |
+
+## Execution parameters
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
+| version | '2017-0721' | JRCLUST version |
+| fVerbose | 0 | Verbose option |
+| fParfor | 1 | Use Multiple cores |
+| fGpu | 1 | Use GPU |
+| iGpu | 1 | Use specific GPU |
+| MAX_BYTES_LOAD | [] | default load size is 1 GB |
+| MAX_LOAD_SEC | [] | Load 60s in the memory at a time |
+| MAX_LOG | 10 | Number of histories to store |
+| vcFile_thresh | '' | Spike detection threshold values stored |
+| sec_per_load_preview | 1 | Duration of sec per load for preview |
+| nLoads_max_preview | 30 | Number of loads for preview |
+| offset_sec_preview | 0 | offset to apply |
+
+## Display parameters (Affects display only, *:changeable in the UI)
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
+| tlim | [0, .2] | Time range to display |
+| nTime_traces | 1 | Number of time segments to display. Set to 1 to show one continuous time segment |
+| nSkip_show | 1 | Show 1 in n samples when plotting traces |
+| fSpike_show | 1 | show spikes in the trace view (*) |
+| maxAmp | 250 | Amplitude range in uV (initial setting, changeable in UI) (*) |
+| nShow | 200 | Maximum number of traces to show [D?# spikes to show] |
+| corrLim | [.9 1] | Correlation color plot range |
+| nSpk_show | 30 | show spike waveforms for manual clustering |
+| nShow_proj | 500 | Max. number of spikes to show in the projection view |
+| vcFet_show | 'vpp' | Feature to show in time plot {'vpp', 'cov', 'pca'} (*) |
+| mrColor_proj | [.75 .75 .75; 0 0 0; 1 0 0] | background, selected, comparison color |
+| vcFilter_show | '' | Filter to apply in the "traces" view. Choices: {'', 'bandpass', 'sgdiff'}. '' uses vcFilter setting. |
+
+## Pre-processing (run "jrc spikesort" after change)
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
+| tlim_load | [] | Time range to load in sec (uses all time range if set to empty) |
+| vcFilter | 'sgdiff' | {'bandpass', 'sgdiff'} @TODO: sgdiff: Savitzky-Golay first order differentiation filter |
+| nDiff_filt | 2 | Differentiation filter for vcFilter='sgdiff', ignored otherwise. Set to [] to disable. 2n+1 samples used for centered differentiation |
+| freqLim | [300, 3000] | Frequency cut-off limit for vcFilter='bandpass', ignored otherwise. |
+| filtOrder | 3 | Bandpass filter order |
+| fEllip | 1 | Use Elliptic filter. set to 0 for Butterworth filter. Only valid for vcFilter='bandpass'. |
+| fft_thresh | 0 | Automatically remove frequency outliers (unit:MAD, 20 recommended, 0 to disable). Verify by running "jrc traces" and press "p" to view the power spectrum. |
+| freqLimNotch | {} | Notch filter frequency range to exclude manually. {[start1, end1], [start2, end2]}. Can be used in conjunction with fft_thresh. |
+| vcCommonRef | 'mean' | common reference mode {'none', 'mean'} %deprecated: 'nmean', 'median', 'none', 'holtzman', 
+'trimmean', 'tmean'} |
+| viSiteZero | [] | Site# to ignore manually |
+| nPad_filt | 100 | Number of samples to overlap between multiple loading (filter edge safe) |
+| gain_boost | 1 | multiply the raw recording by this gain to boost uV per bit |
+| thresh_corr_bad_site | [] | Automatically reject bad sites based on the max. correlation with neighboring sites using raw waveforms. Set to [] to disable |
+
+## Spike detection and grouping (run "jrc spikesort" after change)
+qqFactor = 5;               % Spike detection thresold (Threshold = qqFactor*S, S = med(x-med(x))/.6745). (RQ Quiroga'04).
+
+qqSample = 4;               % Median subsample factor (1 every n)
+
+spkThresh_uV = [];          % Manual threshold (applies to all channels)
+
+spkThresh_max_uV = [];      % maximum absolute amp. allowed
+
+spkLim_ms = [-.25, .75];    % Spike waveform time range
+
+maxSite = 6.5;              % Max number of sites (nSpikes_spk = 1+2*maxSite-nSite_ref), nSpikes_spk*nFet_spk<=30
+
+spkRefrac_ms = .5;          % Detection refractory period
+
+refrac_factor = 2;          % Refractory period for the same channel  (spkRefrac_ms x refrac_factor)
+
+vcSpatialFilter = 'none';   % Spatial filter for detection {'mean', 'imec2', 'subtract', 'csd'}
+
+fSaveEvt = 1;               % Flag to save event file
+
+fDetectBipolar = 0;         % bipolar amplitude detection (0 means negative)
+
+fSaveRawSpk = 0;            % Save spike detected per site (saves minimum peak)
+
+blank_thresh = [];          % reject spikes exceeding the channel mean after filtering (MAD unit), ignored if [] or 0
+
+blank_period_ms = 5;        % (miliseconds) Duration of blanking when the common mean exceeds a threhold (blank_thresh)
+
+nneigh_min_detect = 1;      % Min. number of neighbors near the spike below threshold. choose between [0,1,2]
+
+maxDist_site_um = 50;       % Radius of spike event merging. Keep spikes that has most negative peaks within x um radius.
+
+
+## Feature extraction (run "jrc spikesort" after change)
+vcFet = 'gpca';              % Feature list: {'gpca', 'cov', 'spacetime', 'vpp', 'vmin', 'vminmax', 'energy', 'pca'}
+
+nPcPerChan = 3;             % number of principal components per chan.
+
+nSites_ref = 8;             % set to 0 for global referencing (move to feature section) @TODO: diagram
+
+vcSpkRef = 'nmean';          % Subtract mean of the spiking event sites {'nmean', 'none'}
+
+## Clustering (run "jrc sort" after change)
+nTime_clu = 2;              % number of time periods to perform separate clustering (later to be merged after clustering)
+
+dc_percent = 2;             % used for distribution cutting
+
+nThreads = 128;             % number of GPU threads for clustering
+
+## Post-cluster parameters (run "jrc auto" after change)
+
+min_count = 10;             % Minimum cluster size          
+
+delta1_cut = .5;            % RL cluster: delta cut-off. Increasing this will produce less clusters.
+
+rho_cut = -2.5;             % RL cluster: rho cut-off. Decreasing (more negative) this will produce more clusters.
+
+maxWavCor = .97;             % merge if waveform correlation is greater than maxWavCor.
+
+nRepeat_merge = 10;          % # of repeats for average unit raw waveform based merging
+
+vcDetrend_postclu = 'global'; % 'none', 'hidehiko', 'global', 'local', 'logz'
+
+thresh_mad_clu = 7.5;       % This sets the MAD score threshold to remove outlier spikes for each cluster.
+
+maxCluPerSite = 20;         % Maximum clusters per site allowed if local detrending is used.
+
+## Trial
+vcFile_trial = '';          % mat or csv file containing timestamp in seconds unit. use any variable name.
+
+tRefrac_trial = .001;       % trial time stamp refractory period in sec
+
+thresh_trial = [];          % if empty use half between min max
+
+tlim_psth = [-1 5];
+
+tbin_psth = .01;
+
+xtick_psth = .2;            % time unit in sec
+
+fAverageTrial_psth = 1;     % plot individual trials
+
+nSmooth_ms_psth = 50;
+
+rateLim_psth = [];          % range range in Hz
+
+vcFile_vid = '';            % video file
+
+iChan_vid = [];             % video sync channel, zero-based
+
+flim_vid = [];              % used for video sync, video frame #
+
+tlim_vid = [];              % used for video sync, ephys time
+
+vcFile_bonsai = '';         % bonsai 5-column ontput (x,y are 2 and 3)
+
+## Firing rate estimation for unit
+sRateHz_rate = 1000;                % Resampling rate for the firing rate
+
+filter_sec_rate = 2;                % Time period to determine the firing rate
+
+filter_shape_rate = 'triangle';     % {'triangle', 'rectangle'} kernel shape for temporal averaging
+
+## Aux channel
+
+vcFile_aux = '';            % Aux channel file
+
+sRateHz_aux = [];           % sampling rate for aux file
+
+iChan_aux = [];              % Aux channel # to correlate with the unit firing rate    
+
+vcLabel_aux = '';           % Label for the aux channel
+
+vrScale_aux = 1;            % Scale factor for the aux input
+
+nClu_show_aux = 10;         % Max # clusters to show for aux vs. firing rate correlation
