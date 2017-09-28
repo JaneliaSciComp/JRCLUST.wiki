@@ -1,6 +1,6 @@
 # Requirements
 
-## MATLAB
+## Mathworks MATLAB
 R2014a or later
 
 Toolboxes: Image processing, Signal processing, Parallel computing, Statistics and machine learning
@@ -39,4 +39,38 @@ This is optional if you want to run other spike sorting software (such as Kiloso
 
 ### [Latest NVIDIA GPU driver](http://www.nvidia.com/Download/index.aspx)
 
+
 # Installation
+* Disable NVIDIA Watchdog timer
+Run Nsight Monitor > Nsight Monitor options (bottom right) > set "WDDM TDR enabled" to false.  
+* (optional to compile kilosort) Set the system path to the Microsoft C compiler (cl.exe) by editing "PATH" variable in "Environment Variables" in Windows. cl.exe is found in "C:\Program Files (x86)\Microsoft Visual Studio 12.0\vc\bin\amd64" for Visual Studio 2013 (v12)
+* Download the JRCLUST from GitHub. [Git](https://git-scm.com/downloads) must be installed. Navigate to the desired location and run 
+    * > git clone https://github.com/jamesjun/JRCLUST.git
+* You can update JRCLUST from GitHub by running
+    * > jrc git-pull
+
+
+# Test using a sample data
+1. Download sample data by running
+    > jrc download sample
+2. Create a new parameter file
+    > jrc makeprm sample.bin sample.prb
+    This creates "sample_sample.prm" file. 
+3. Display the raw traces
+    > jrc traces sample_sample.prm
+
+    or you can also run
+
+    > jrc traces
+
+    You can omit sample_sample.prm since JRCLUST remembers the working parameter file.
+
+    Run "jrc clear" to clear the cached memory in JRCLUST.
+4. Run spike sorting
+    > jrc spikesort
+5. Manual verification/sorting
+    > jrc manual
+6. You can clear the memory and delete all output files for a given parameter file by running
+    > jrc clear sample_sample.prm
+7. To test the full suite, run
+    > jrc unit-test
