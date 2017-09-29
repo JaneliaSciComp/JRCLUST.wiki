@@ -10,6 +10,8 @@
 
 [[Command listing]]
 
+[[Main GUI]]
+
 [[Preview GUI]]
 
 [[Traces GUI]]
