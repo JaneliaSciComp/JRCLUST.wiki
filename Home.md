@@ -1,4 +1,4 @@
-# Welcome to the JRCLUST wiki!
+# Welcome to the JRCLUST wiki
 
 Janelia Rocket Clust is a scalable and customizable spike sorting pipeline. The spike sorting accuracy is validated by multiple ground truth datasets. JRCLUST runs on a local workstation with GPU and written in Matlab/CUDA language.
 
