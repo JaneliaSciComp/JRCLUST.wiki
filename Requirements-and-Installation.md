@@ -45,10 +45,10 @@ This is optional if you want to run other spike sorting software (such as Kiloso
 Run Nsight Monitor > Nsight Monitor options (bottom right) > set "WDDM TDR enabled" to false.  
 * (optional to compile Kilosort) Set the system path to the Microsoft C compiler (cl.exe) by editing "PATH" variable in "Environment Variables" in Windows. cl.exe is found in "C:\Program Files (x86)\Microsoft Visual Studio 12.0\vc\bin\amd64" for Visual Studio 2013 (v12)
 * Download the JRCLUST from GitHub. [Git](https://git-scm.com/downloads) must be installed. Run 
-    * < git clone https://github.com/jamesjun/JRCLUST.git my_destination >
-    * Replace "my_destination" with the desired installation directory.
+    * > git clone https://github.com/jamesjun/JRCLUST.git my_destination 
+    * Replace "my_destination" with a desired installation directory.
 * You can update JRCLUST from GitHub by running
-    * < jrc git-pull >
+    * > jrc git-pull 
 
 
 # Test using a sample data
