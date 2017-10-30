@@ -5,7 +5,9 @@
 ***
 [[Command line interface]]  
 [[Requirements and Installation]]  
+**
 [[Command listing]]
+[[Code listing]]
 [[Function listing]]
 ***
 [[Main GUI]]  
