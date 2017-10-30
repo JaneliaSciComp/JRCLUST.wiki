@@ -11,10 +11,32 @@
         * Neuropixels option (0 for N/A)
 
 # [[detect_()]]: detect spikes, extract features and write to files
-* [[file2spk_()]]: load recordings from file(s) and for each memory loading, detect spikes and extract features  
-* [[spk_pos_()]]: Compute spike positions        
-* save the [[Master struct S0]] to _jrc.mat file  
+* [[file2spk_()]]: load recordings from file(s) and divide the problem to the available memory size and merge the solutions
+    * [[wav2spk_()]]: Filter, detect and group spikes, and extract features for each memory loading block
+        * [[fft_clean()]]: Adaptive notch filter (skip if P.fft_thresh==0)
+        * [[filt_car_()]]: Filter (P.[[vcFilter]]) and apply common average referencing (P.vcCommonRef)
+        * [[detect_spikes_()]]: Detect spikes using a threshold setting (P.[[qqFactor]]).
+                * [[spikeDetectSingle_fast_()]]: Perform spike detection for each channel using GPU
+                * [[spikeMerge_()]]: Merge spikes detected at multiple neighboring sites using multiple CPU cores
+        * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
+        * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P.vcFet]])
 
 # [[sort_()]]: sort spikes
+* [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]])
+* [[cluster_spacetime_()]]: Apply [[Rodriguez-Laio clustering]] in local spacetime (divide and conquer algorithm)
+    * Compute local distance cut-off value (dc) (see P.[[dc_percent]])
+    * [[cuda_rho_()]]: Compute local density (rho) per each spike using GPU
+    * [[cuda_delta_()]]: Compute separation distance (delta) per each spike using GPU
+* [[postCluster_()]]: Group clusters using rho and delta values (see P.[[rho_cut]], P.[[delta1_cut]]), and apply automated merging based on the mean unit waveforms
 
 # [[manual_()]]: manual spike sorting GUI
+* [[plot_FigPos_()]]: Plot or update the position view (spike waveforms arranged by the site positions)
+* [[plot_FigMap_()]]: Plot or update the color-coded activity map on the probe site layout
+* [[plot_FigWav_()]]: Plot or update the average unit waveform view
+* [[plot_FigTime_()]]: Plot or update the amplitudes vs. time view
+* [[plot_FigProj_()]]: Plot or update the 2D projection view
+* [[plot_FigWavCor_()]]: Plot or update the waveform correlation matrix
+* [[plot_FigHist_()]]: Plot or update the ISI histogram 
+* [[plot_FigIsi_()]]: Plot or update the [ISI return map](https://en.wikipedia.org/wiki/Poincar%C3%A9_map) (previous ISI vs. next ISI).
+* [[plot_FigCorr_()]]: Plot or update the spike timing cross-correlation view
+* [[plot_FigRD_()]]: Plot the Rho-Delta plot (Rodriguez-Laio) and identify the cluster centers that exceeds the cluster detection threshold
