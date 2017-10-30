@@ -1,4 +1,5 @@
 [[Home]]  
+[[JRCLUST pipeline]]
 [[Step-by-step tutorial]]  
 [[Video tutorials]]  
 ***
