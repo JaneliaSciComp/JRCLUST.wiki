@@ -6,3 +6,5 @@
 
 # TSF format
 
+# Intan recording format
+prefix-A-###.dat files, ###: channel numbers
