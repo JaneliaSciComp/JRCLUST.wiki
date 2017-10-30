@@ -1,11 +1,9 @@
 JRCLUST follows the naming convention below:
 
-# Number of dimensions
+# Variable type
 * Vector: "v"
 * Matrix: "m"
 * Tensor: "t"
-
-# Data type
 * Cell: "c"
 * Struct: "S"
 
@@ -21,5 +19,5 @@ JRCLUST follows the naming convention below:
 * _site: site-indexed variable. e.g. cviSpk_site, ...
 
 # Examples
-* vector of indices for spike times: viTime_spk
-* 3D m
+* vector of indices of the spike times: viTime_spk
+* vector of indices of the center sites for each cluster: viSite_clu
