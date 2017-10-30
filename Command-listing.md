@@ -55,7 +55,7 @@
 [[batch]]: Batch process list of .prm files
 
 ## Import and export
-[[export]]: Export the global struct (S0) to the Workspace. This is also contained in _jrc.mat output file
+[[export]]: Export the [[Master struct (S0)]] to the Workspace, which is also saved _jrc.mat output file. (see [[Input and output files]].
 
 [[export-csv]]: Export clustered information to a csv file (spike time, cluster #, max site#)
 
