@@ -17,6 +17,6 @@
 [[Supported format]]   
 ***
 [[Master struct (S0)]]  
-[[Parameter struct (P)]]  
+[[Parameters struct (P)]]  
 [[Cluster struct (S_clu)]]  
 ***
