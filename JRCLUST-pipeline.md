@@ -10,14 +10,14 @@
         * Data type {'int16', 'uint16', 'single', 'double'}
         * Neuropixels option (0 for N/A)
 
-# [[detect_()]]: detect spikes, extract features and write to files
-* [[file2spk_()]]: load recordings from file(s) and divide the problem to the available memory size and merge the solutions
+# [[detect_()]]: detect spikes, extract features and write to files  
+* [[file2spk_()]]: load recordings from file(s) and divide the problem to the available memory size and merge the solutions  
     * [[wav2spk_()]]: Filter, detect and group spikes, and extract features for each memory loading block
         * [[fft_clean()]]: Adaptive notch filter (skip if P.fft_thresh==0)
         * [[filt_car_()]]: Filter (P.[[vcFilter]]) and apply common average referencing (P.vcCommonRef)
-        * [[detect_spikes_()]]: Detect spikes using a threshold setting (P.[[qqFactor]]).
-                * [[spikeDetectSingle_fast_()]]: Perform spike detection for each channel using GPU
-                * [[spikeMerge_()]]: Merge spikes detected at multiple neighboring sites using multiple CPU cores
+        * [[detect_spikes_()]]: Detect spikes using a threshold setting (P.[[qqFactor]]).  
+            * [[spikeDetectSingle_fast_()]]: Perform spike detection for each channel using GPU  
+            * [[spikeMerge_()]]: Merge spikes detected at multiple neighboring sites using multiple CPU cores  
         * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
         * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P.vcFet]])
 
