@@ -18,7 +18,7 @@
 
 
 ## Main commands
-[[edit]]: Edit .prm file currently working on
+[[edit]]: Edit the .prm file ([[P]]) that a user is currently working on
 
 [[clear]]: Clear cached memory (jrc clear) or previously generated output (jrc clear myparam.prm)
 
