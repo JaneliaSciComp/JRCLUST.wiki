@@ -2,7 +2,7 @@
 > detect_(P)
 
 # input
-* [[Parameters struct (P0)]]
+* [[Parameters struct (P)]]
 
 # output
 * Global variables: [[tnWav_raw]] (raw spike waveforms), [[tnWav_spk]] (filtered spike waveforms), [[trFet_spk]] (spike features)
