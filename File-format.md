@@ -17,7 +17,7 @@ If parameter file name is myparam.prm, the output files have a prefix of "mypara
 
 | Extension	| Content | Format |
 |---------------|---------------|---------------|
-| _jrc.mat | [[Master struct (S0)]]: contains spike info, [[Parameter struct (P)]], [[Cluster struct (S_clu)]] | Matlab data file |
+| _jrc.mat | [[Master struct (S0)]]: contains spike info, [[Parameters struct (P)]], [[Cluster struct (S_clu)]] | Matlab data file |
 | _spkwav.jrc |	Filtered spike waveforms from a subset of channels | Binary file (16-bit integer) |
 | _spkraw.jrc |	Raw spike waveforms from a subset of channels | Binary file (16-bit integer) |
 | _spkfet.jrc | Feature values for each spike | Binary file (16-bit integer) |
