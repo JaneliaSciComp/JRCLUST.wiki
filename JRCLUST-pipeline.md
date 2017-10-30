@@ -11,9 +11,9 @@
         * Neuropixels option (0 for N/A)
 
 # [[detect_()]]: detect spikes, extract features and write to files
-    * [[file2spk_()]]: load recordings from file(s) and for each memory loading, detect spikes and extract features  
-    * [[spk_pos_()]]: Compute spike positions        
-    * save the [[Master struct S0]] to _jrc.mat file  
+* [[file2spk_()]]: load recordings from file(s) and for each memory loading, detect spikes and extract features  
+* [[spk_pos_()]]: Compute spike positions        
+* save the [[Master struct S0]] to _jrc.mat file  
 
 # [[sort_()]]: sort spikes
 
