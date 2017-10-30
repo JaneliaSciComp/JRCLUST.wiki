@@ -5,7 +5,7 @@ If parameter file name is myparam.prm, the output files have a prefix of "mypara
 
 | Extension	| Content | Format |
 |---------------|---------------|---------------|
-| .prm	| [[Parameter file]] | Plain text |
+| .prm	| JRCLUST Parameters. See [[Parameter struct (P)]] | Plain text |
 | .prb	| [[Probe file]] | Plain text |
 | .bin or .dat | Raw recording file | Binary file (SpikeGL) |
 | .meta	| Meta file for the raw recording (SpikeGL) | Binary file |
