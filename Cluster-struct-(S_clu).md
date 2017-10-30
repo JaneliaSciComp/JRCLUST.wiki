@@ -22,3 +22,4 @@
 | dc | DPCLUS distance cut-off | 1 x nSpikes: single |
 | nneigh | DPCLUS nearest neighbor	| 1 x nSpikes: uint32  |
 | icl | DPCLUS 	nClu x 1: double |
+| P | [[Parameter struct (P)]] | struct
