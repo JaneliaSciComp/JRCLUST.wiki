@@ -11,7 +11,7 @@
 [[Traces GUI]]  
 [[Manual GUI]]  
 ***
-[[File format]]  
+[[Input and output files]]  
 [[Probe file]]  
 [[Batch file]]  
 [[Supported format]]   
