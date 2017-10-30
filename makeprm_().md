@@ -1,6 +1,6 @@
 # Usage
 > [vcFile_prm, vcPrompt] = makeprm_(vcFile_bin, vcFile_prb)  
-> [vcFile_prm, vcPrompt] = makeprm_(vcFile_bin, vcFile_prm)
+> [vcFile_prm, vcPrompt] = makeprm_(vcFile_bin, vcFile_prm)  
 > [vcFile_prm, vcPrompt] = makeprm_(vcFile_bin, vcFile_prb, fAsk, vcFile_template)  
 
 ## Input
