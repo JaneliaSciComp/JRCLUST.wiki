@@ -91,7 +91,7 @@
 
 ## Deployment
 [[git-pull]]: Get the latest version from git or revert to a specific version.  
+[[update]]: Update code by copying from the Dropbox location ("path_dropbox" must be specified in [[user.cfg]])  
 [[unit-test]]: Run a suite of unit test.  
-[[update]]: Update code by copying from the dropbox location (specified in user.cfg or default.cfg)  
 [[install]]: Install JRCLUST by compiling CUDA and Kilosort  
 [[compile]]: Recompile CUDA codes (.cu) to .ptx file  
