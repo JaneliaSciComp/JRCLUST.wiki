@@ -6,7 +6,7 @@
 
 [[doc]]: Open a PDF manual
 
-[[version]]: Display the version number and the updated date
+[[version]]: Display the version number and the last updated date
 
 [[about]]: Display about information
 
