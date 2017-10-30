@@ -18,7 +18,7 @@
 
 [[Manual GUI]]
 
-[[Parameter file]]
+[[Parameters]]
 
 [[Probe file]]
 
