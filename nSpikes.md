@@ -1,0 +1,1 @@
+Total number of spikes found by JRCLUST after grouping redundant detection at multiple sites (see [[detect_()]])
