@@ -7,8 +7,8 @@ If parameter file name is myparam.prm, the output files have a prefix of "mypara
 |---------------|---------------|---------------|
 | .prm	| Parameter file (see [[Parameters struct (P)]]) | Plain text |
 | .prb	| [[Probe file]] | Plain text |
-| .bin or .dat | Raw recording file | Binary file (SpikeGL) |
-| .meta	| Meta file for the raw recording [SpikeGLX](https://github.com/billkarsh/SpikeGLX) | Binary file |
+| .bin or .dat | Raw recording file | Binary file [[SpikeGLX]] |
+| .meta	| Meta file for the raw recording [[SpikeGLX]] | Binary file |
 | _gt.mat | Ground truth file | Matlab data |
 | _trial.mat |	Trial time | Matlab data |
 
