@@ -10,13 +10,11 @@
         * Data type {'int16', 'uint16', 'single', 'double'}
         * Neuropixels option (0 for N/A)
 
-# [[spikesort_()]]: detect spikes and sort
-* [[detect_()]]: detect spikes, extract features and write to files (_jrc.mat, _spkfet.jrc, _spkwav.jrc, _spkraw.jrc)  
+# [[detect_()]]: detect spikes, extract features and write to files (_jrc.mat, _spkfet.jrc, _spkwav.jrc, _spkraw.jrc)  
     * [[file2spk_()]]: load recordings from file(s) and for each memory loading, detect spikes and extract features  
     * [[spk_pos_()]]: Compute spike positions        
-    * save S0 (master struct) to _jrc.mat file  
-* [[sort_()]]: sort spikes
-* [[describe_()]]: describe spike sorting output
+    * save the [[Master struct S0]] to _jrc.mat file  
 
-# [[manual_()]]: visualize the sorted units (or clusters)  
-* load from file
+# [[sort_()]]: sort spikes
+
+# [[manual_()]]: manual spike sorting GUI
