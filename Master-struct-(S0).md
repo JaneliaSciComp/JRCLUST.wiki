@@ -1,4 +1,4 @@
-# Master struct (S0)
+
 | Name | Content | Data format |
 |--------------------|--------------------|--------------------|
 | viTime_spk | Spike timing in ADC sample unit | nSpikes x 1: int32 |
