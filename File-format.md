@@ -17,17 +17,17 @@ If parameter file name is myparam.prm, the output files have a prefix of "mypara
 
 | Extension	| Content | Format |
 |---------------|---------------|---------------|
+| _jrc.mat | [[Master struct S0]]: spike info and cluster struct (S_clu)  | Matlab data file |
 | _spkwav.jrc |	Filtered spike waveforms from a subset of channels | Binary file (16-bit integer) |
 | _spkraw.jrc |	Raw spike waveforms from a subset of channels | Binary file (16-bit integer) |
-| _fet.jrc | Feature values for each spike | Binary file (16-bit integer) |
-| _jrc.mat | Spike timing, location and cluster numbers. Cluster-specific information is stored in “S_clu” struct.  | Matlab data file |
+| _spkfet.jrc | Feature values for each spike | Binary file (16-bit integer) |
 | _log.mat | Log file for manual operations | Matlab data file |
 | .log | Program log file | Plain text |
 | .csv | Spike time, cluster number, max site | Comma separated file |
 | _full.prm | Full .prm file that saves all the settings used by JRCLUST | Plain text |
 
 
-## _jrc.mat file format
+# Master struct (S0)
 | Name | Content | Data format |
 |--------------------|--------------------|--------------------|
 | viTime_spk | Spike timing in ADC sample unit | nSpikes x 1: int32 |
@@ -41,8 +41,9 @@ If parameter file name is myparam.prm, the output files have a prefix of "mypara
 | dimm_fet_sites | Dimensions for the feature sites (stored in “_fet_sites.bin” file) | nSites x 1: double |
 | runtime_detect | CPU time to run spike detection in sec | double |
 | runtime_sort | CPU time to run spike sorting in sec | double |
+| S_clu | [[Cluster struct (S_clu)]] | struct |
 
-### Cluster struct (S_clu) in _jrc.mat
+# Cluster struct (S_clu)
 | Extension	| Content | Format |
 |---------------|---------------|---------------|
 | nClu | Number of clusters | double |
