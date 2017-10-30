@@ -15,7 +15,7 @@
 [[Input and output files]]  
 [[Probe file]]  
 [[Batch file]]  
-[[Supported format]] 
+[[Supported format]]  
 [[Config file]]  
 ***
 [[Master struct (S0)]]  
