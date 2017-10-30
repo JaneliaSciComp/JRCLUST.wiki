@@ -10,7 +10,7 @@
         * Data type {'int16', 'uint16', 'single', 'double'}
         * Neuropixels option (0 for N/A)
 
-# [[detect_()]]: detect spikes, extract features and write to files (_jrc.mat, _spkfet.jrc, _spkwav.jrc, _spkraw.jrc)  
+# [[detect_()]]: detect spikes, extract features and write to files
     * [[file2spk_()]]: load recordings from file(s) and for each memory loading, detect spikes and extract features  
     * [[spk_pos_()]]: Compute spike positions        
     * save the [[Master struct S0]] to _jrc.mat file  
