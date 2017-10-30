@@ -13,7 +13,7 @@
 ***
 [[File format]]  
 [[Probe file]]  
-[[Batch file]] 
+[[Batch file]]  
 [[Supported format]]   
 ***
 [[Master struct (S0)]]  
