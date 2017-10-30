@@ -10,12 +10,12 @@
 [[Preview GUI]]  
 [[Traces GUI]]  
 [[Manual GUI]]  
-***  
+***
 [[File format]]  
 [[Probe file]]  
 [[Batch file]] 
 [[Supported format]]   
-***  
+***
 [[Master struct (S0)]]  
 [[Parameter struct (P)]]  
 [[Cluster struct (S_clu)]]  
