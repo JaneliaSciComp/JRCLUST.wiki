@@ -16,7 +16,7 @@
 [[Probe file]]  
 [[Batch file]]  
 [[Supported recording format]]  
-[[Config file]]  
+[[User configuration file]]
 ***
 [[Master struct (S0)]]  
 [[Parameters struct (P)]]  
