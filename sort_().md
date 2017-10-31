@@ -15,8 +15,8 @@
 
 # Operations
 * [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]])
-* [[cluster_spacetime_()]]: Apply [[Rodriguez-Laio clustering]] in local spacetime (divide and conquer algorithm)
-    * For each site, compute Rho (density) and Delta (distance) values for each spike (Rodriguez-Laio clustering)
+    * [[cluster_spacetime_()]]: Apply [[Rodriguez-Laio clustering]] in local spacetime (divide and conquer algorithm)
+        * For each site, compute Rho (density) and Delta (distance) values for each spike using [[DPCLUS]] clustering
         * [[calc_dc2_()]]: Compute distance cut-off value (dc) based on the P.[[dc_percent]] parameter.
         * [[cuda_rho_()]]: Compute local density (rho) per each spike using GPU.
         * [[cuda_delta_()]]: Compute separation distance (delta) per each spike using GPU.
