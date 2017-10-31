@@ -10,7 +10,6 @@
 | dimm_spk | Dimensions for spike waveforms (stored in _spkwav.bin file) | 1 x 3: double |
 | dimm_raw | Dimensions for the raw spike waveforms (stored in _spkraw.bin file) | 1 x 3: double |
 | dimm_fet | Dimensions for the features (stored in “_fet.bin” file)	| 1 x 3: double |
-| dimm_fet_sites | Dimensions for the feature sites (stored in “_fet_sites.bin” file) | nSites x 1: double |
 | runtime_detect | CPU time to run spike detection in sec | double |
 | runtime_sort | CPU time to run spike sorting in sec | double |
 | nLoads | Number of memory page loading | double |
