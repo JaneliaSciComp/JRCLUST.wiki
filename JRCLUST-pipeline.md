@@ -28,6 +28,7 @@
     * [[cuda_rho_()]]: Compute local density (rho) per each spike using GPU
     * [[cuda_delta_()]]: Compute separation distance (delta) per each spike using GPU
 * [[postCluster_()]]: Group clusters using rho and delta values (see P.[[rho_cut]], P.[[delta1_cut]]), and apply automated merging based on the mean unit waveforms
+* [[post_merge_()]]: Merge units based on the mean spike waveforms. Unit pairs with correlation above the threshold (P.maxWavCor) is automatically merged.
 
 # [[manual_()]]: manual spike sorting GUI
 * [[plot_FigPos_()]]: Plot or update the position view (spike waveforms arranged by the site positions)
