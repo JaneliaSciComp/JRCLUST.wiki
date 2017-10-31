@@ -21,7 +21,7 @@
         * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
         * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P]].[[vcFet]])
 
-# [[sort_()]]: sort spikes
+# [[sort_()]]: sort spikes using the feature and waveform info
 * [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]])
 * [[cluster_spacetime_()]]: Apply [[Rodriguez-Laio clustering]] in local spacetime (divide and conquer algorithm)
     * For each site, compute Rho (density) and Delta (distance) values for each spike (Rodriguez-Laio clustering)
