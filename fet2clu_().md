@@ -1,4 +1,4 @@
-Cluster using spike features ([[trFet_spk]])
+Cluster using spike features ([[trFet_spk]]) and auto-merge unit pairs based on the correlation score of mean waveforms ([[tnWav_spk]])
 
 # Syntax
 * [[S_clu]] = fet2clu_([[S0]], [[P]])
