@@ -9,4 +9,4 @@ Feature to extract from spike waveforms
 * 'vminmax': minimum and Maximum spike amplitudes (2 features/site)
 * 'energy': SD of spike waveform
 
-See also: [[P]]
+See also [[Parameters struct (P)]]
