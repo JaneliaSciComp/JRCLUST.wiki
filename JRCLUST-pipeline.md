@@ -24,9 +24,10 @@
 # [[sort_()]]: sort spikes
 * [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]])
 * [[cluster_spacetime_()]]: Apply [[Rodriguez-Laio clustering]] in local spacetime (divide and conquer algorithm)
-    * Compute local distance cut-off value (dc) (see P.[[dc_percent]])
-    * [[cuda_rho_()]]: Compute local density (rho) per each spike using GPU
-    * [[cuda_delta_()]]: Compute separation distance (delta) per each spike using GPU
+    * For each site, compute Rho (density) and Delta (distance) values for each spike (Rodriguez-Laio clustering)
+        * [[calc_dc2_()]]: Compute distance cut-off value (dc) based on the P.[[dc_percent]] parameter.
+        * [[cuda_rho_()]]: Compute local density (rho) per each spike using GPU.
+        * [[cuda_delta_()]]: Compute separation distance (delta) per each spike using GPU.
 * [[postCluster_()]]: Group clusters using rho and delta values (see P.[[rho_cut]], P.[[delta1_cut]]), and apply automated merging based on the mean unit waveforms
 * [[post_merge_()]]: Merge units based on the mean spike waveforms. Unit pairs with correlation above the threshold (P.maxWavCor) is automatically merged.
 
