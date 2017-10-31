@@ -8,15 +8,13 @@
 * [[jrclust.m]]: JRCLUST ver1
 
 # Utility functions
-* [[plotSpikeRaster.m]]
-* [[fft_clean.m]]
-* [[filtfilt_chain.m]]
-* [[multiplot.m]]
-* [[plot_raster.m]]
-* [[clusterVerify.m]]
-* [[mouse_figure.m]]
-* [[get0.m]]
-* [[initialize_waves0.m]]
+* [[plotSpikeRaster.m]]: plot spike rasters. Downloaded from [file exchange](http://www.mathworks.com/matlabcentral/fileexchange/45671-flexible-and-fast-spike-raster-plotting?focused=3816209&tab=function)
+* [[fft_clean.m]]: fft-based de-noising function
+* [[filtfilt_chain.m]]: apply filter chain (forward-backward filter)
+* [[multiplot.m]]: plot multiple traces fast by using a single line object
+* [[clusterVerify.m]]: verify clusters using ground-truth dataset
+* [[mouse_figure.m]]: use a mouse wheel to zoom and pan Matlab figures
+* [[get0.m]]: get the master struct (same as get(0, 'UserData').
 
 # Imported packages
 ## Kilosort
