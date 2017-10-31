@@ -2,9 +2,10 @@
 | Name | Content | Data format |
 |--------------------|--------------------|--------------------|
 | viTime_spk | Spike timing in ADC sample unit | nSpikes x 1: int32 |
-| viSite_spk | File path to a probe settings | nSpikes x 1: int32 |
+| viSite_spk | Site with the peak spike amplitude | nSpikes x 1: int32 |
+| viSite2_spk | Site with the second peak spike amplitude | nSpikes x 1: int32 |
 | vrAmp_spk | Spike amplitude (local min. after filtering) | nSpikes x 1: int16 |
-| cviSpk_site | Cell of spike index (for _spk prefix) per site | Cell of vector of int32 |
+| cviSpk_site | Cell of the spike indices per site | Cell of vector of int32 |
 | vrThresh_site | Detection threshold per site | 1 x nSites: single |
 | dimm_spk | Dimensions for spike waveforms (stored in _spkwav.bin file) | 1 x 3: double |
 | dimm_raw | Dimensions for the raw spike waveforms (stored in _spkraw.bin file) | 1 x 3: double |
@@ -12,4 +13,9 @@
 | dimm_fet_sites | Dimensions for the feature sites (stored in “_fet_sites.bin” file) | nSites x 1: double |
 | runtime_detect | CPU time to run spike detection in sec | double |
 | runtime_sort | CPU time to run spike sorting in sec | double |
+| nLoads | Number of memory page loading | double |
+| mrPv_global | Principal vectors | single |
+| vrD_global | Eigenvalues for the principal vectors (variance explained) | single |
+| viT_offset_file | Offset from the beginning for each memory page loading |
 | S_clu | [[Cluster struct (S_clu)]] | struct |
+| P | [[Parameters struct (P)]] | struct |
