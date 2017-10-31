@@ -5,7 +5,7 @@ The operation is skipped if P.[[fft_thresh]]==0.
 # Syntax
 * mr1 = fft_clean(mr, thresh, nbins)
 ** mr1: Traces to clean up (nSamples x nSites: single)
-** thresh: P.[[fft_thresh]] expressed in [[MAD]] unit
+** thresh: P.[[fft_thresh]] expressed in [[MAD]] unit  
 ** nbins: Number of frequency bins to perform normalization
 
 # Operation
