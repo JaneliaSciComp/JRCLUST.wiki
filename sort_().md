@@ -11,7 +11,7 @@
 * S0: [[Master struct (S0)]]
 
 # Precondition
-* Spike detection is already done using [[detect_()]]. [[is_detected_()]] checks whether the spike detection is done. "jrc sort" command calls [[detect_()]] if [[is_detected_()] returns false.
+* Spike detection is already done using [[detect_()]]. [[is_detected_()]] checks whether the spike detection is already done. "jrc sort" command calls [[detect_()]] if [[is_detected_()] returns false.
 
 # Operations
 * [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]])
