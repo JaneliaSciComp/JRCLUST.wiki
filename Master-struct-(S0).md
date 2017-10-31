@@ -14,8 +14,8 @@
 | runtime_detect | CPU time to run spike detection in sec | double |
 | runtime_sort | CPU time to run spike sorting in sec | double |
 | nLoads | Number of memory page loading | double |
-| mrPv_global | Principal vectors | single |
-| vrD_global | Eigenvalues for the principal vectors (variance explained) | single |
-| viT_offset_file | Offset from the beginning for each memory page loading |
+| mrPv_global | Principal vectors | [[nSamples_spk]] x P.[[nPcPerChan]]: single |
+| vrD_global | Eigenvalues for the principal vectors (variance explained) | P.[[nPcPerChan]] x 1: single |
+| viT_offset_file | Offset from the beginning for each memory page loading | nLoads x 1: double
 | S_clu | [[Cluster struct (S_clu)]] | struct |
 | P | [[Parameters struct (P)]] | struct |
