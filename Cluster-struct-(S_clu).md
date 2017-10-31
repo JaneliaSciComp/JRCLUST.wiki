@@ -15,11 +15,17 @@
 | mrWavCor | Waveform correlation between clusters | nClu x nClu: double |
 | vnSite_clu | Cluster quality: number of sites exceeding the detection threshold | nClu x 1: double |
 | vrVmin_clu | Cluster quality: negative peak voltage per cluster | 1 x nClu: single |
-| vrSnr_clu | Signal to noise ration for each cluster (SNR  = Vpeak / Vrms) | nClu x 1: single |
 | rho | DPCLUS density parameter | 1 x nSpikes: single |
 | delta | DPCLUS distance to the nearest neighbor having a greater rho | 1 x nSpikes: single |
 | ordrho | DPCLUS index ordered by the density (rho) | 1 x nSpikes: double |
 | dc | DPCLUS distance cut-off | 1 x nSpikes: single |
 | nneigh | DPCLUS nearest neighbor	| 1 x nSpikes: uint32  |
-| icl | DPCLUS 	nClu x 1: double |
+| icl | DPCLUS | nClu x 1: double |
+| vrVpp_clu | [[Quality metrics]]: Unit peak-to-peak voltage (filtered) at the peak site | nClu x 1: single |
+| vrSnr_clu | [[Quality metrics]]: Signal to noise ratio at the peak site (SNR  = Vpeak / Vrms) | nClu x 1: single |
+| vrIsoDist_clu | [[Quality metrics]]: Unit [[Isolation distance]] | nClu x 1: double |
+| vrLRatio_clu | [[Quality metrics]]: Unit [[L-ratio]] | nClu x 1: double |
+| vrIsiRatio_clu | [[Quality metrics]]: Unit [[ISI-ratio]] | nClu x 1: double |
+| vrVmin_uv_clu | [[Quality metrics]]: Min. voltage (uV) of the mean raw waveforms at the peak site | nClu x 1: double |
+| vrVpp_uv_clu | [[Quality metrics]]: Peak-to-peak voltage (uV) of the mean raw waveform at the peak site | nClu x 1: double |
 | P | [[Parameters struct (P)]] | struct
