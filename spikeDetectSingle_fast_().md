@@ -11,7 +11,7 @@ Detect spikes from each site
 # Output
 * viSpk1: Spike times
 * vrSpk1: Spike amplitudes (always negative)
-* thresh1: Spike detection threshold calculated from [[P]].[[qqThresh]] if thresh1==[] is supplied.
+* thresh1: Spike detection threshold calculated from [[P]].[[qqFactor]] if thresh1==[] is supplied.
 
 # Operation
 * [[find_peak_()]]: Find turning points (peak) that exceeds the threshold. Negative peaks are detected if [[P]].[[fDetectBipolar]]==0, otherwise both peaks are detected.
