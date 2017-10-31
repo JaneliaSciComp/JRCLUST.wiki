@@ -1,0 +1,1 @@
+Sampling rate of the digitizer
