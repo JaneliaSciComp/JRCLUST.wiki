@@ -19,7 +19,7 @@
             * [[spikeDetectSingle_fast_()]]: Perform spike detection for each channel using GPU  
             * [[spikeMerge_()]]: Merge spikes detected at multiple neighboring sites using multiple CPU cores  
         * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
-        * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P.vcFet]])
+        * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P]].[[vcFet]])
 
 # [[sort_()]]: sort spikes
 * [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]])
