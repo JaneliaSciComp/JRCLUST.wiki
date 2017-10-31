@@ -8,7 +8,7 @@ Cluster using spike features ([[trFet_spk]])
 * P: [[Parameters struct (P)]]
 
 # Output
-* S_clu: [[Cluster structure (S_clu)]]
+* S_clu: [[Cluster struct (S_clu)]]
 
 # Operations
 * [[cluster_spacetime_()]]: Run spatiotemporal Rodrguez-Laio clustering and determine the density (rho) and distance (delta) for each spike
