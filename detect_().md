@@ -1,3 +1,7 @@
+# detect_()
+* detect spikes, extract features and write to files. 
+* Called by "jrc detect myparam.prm".
+
 # Syntax
 [[S0]] = detect_([[P]])
 
