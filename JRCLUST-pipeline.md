@@ -1,4 +1,6 @@
-# detect_(): detect spikes, extract features and write to files. Called by "jrc detect myparam.prm".
+# detect_()
+* detect spikes, extract features and write to files. 
+* Called by "jrc detect myparam.prm".
 
 # [[makeprm_()]]: create a parameter file
 * Automatically determine the file format and populate the parameters. The file information is read from one of three sources:
