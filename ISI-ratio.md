@@ -1,0 +1,1 @@
+num(ISI <= 2ms) / num(ISI <= 20 ms)
