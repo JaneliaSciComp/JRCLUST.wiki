@@ -1,4 +1,4 @@
-load recordings from file(s) and divide the problem to the available memory size and merge the solutions
+For each loading loop, load recording file(s) to RAM and perform spike detection and feature extraction by calling [[wav2spk_()]].
 
 # Syntax
 * [[S0]] = file2spk_([[P]])
@@ -9,6 +9,8 @@ load recordings from file(s) and divide the problem to the available memory size
 * _spkwav.jrc: spike filtered waveform, format: (dimm:S0.dimm_wav, int16)
 * _spkraw.jrc: spike raw waveform (dimm:S0.dimm_raw, int16)
 * _spkfet.jrc: spike feature (dimm:S0.dimm_fet, single)
+
+see also: write_spk_
 
 # Dependencies
 * [[bytesPerSample_]]
