@@ -8,7 +8,7 @@
 ***
 [[Command listing]]  
 [[Code listing]]  
-[[Function listing]]  
+[[Function listing (jrc3.m)]]  
 ***
 [[Main GUI]]  
 [[Preview GUI]]  
