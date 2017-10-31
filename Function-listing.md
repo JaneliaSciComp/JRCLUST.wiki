@@ -90,3 +90,72 @@
 * [[matchFileExt_()]]:
 * [[nsx_info_()]]:
 * [[setpath_()]]:
+
+
+find_site_spk23_
+mn2tn_wav_spk2_
+disp_cs_
+find_prb_
+jrcpath_
+keyPressFcn_Fig_traces_
+str_toggle_
+key_modifier_
+spk_pos_
+trWav2fet_cov_
+spkwav_car_
+tr_sort_ref_
+mr2vr_sub2ind_
+mem_max_
+plan_load_
+setlim_
+load_file_preview_
+load_file_
+get_
+loadParam_
+calc_maxSite_
+get_filter_
+spikeMerge_
+spikeMerge_single_
+findNearSite_
+car_reject_
+expand_vr_
+find_peak_
+cell2mat_
+findRange_
+centroid_mr_
+fet2clu_
+partition_vi_
+eucl2_dist_
+cluster_spacetime_
+cuda_rho_
+cuda_delta_
+compute_dc2_
+quantile_
+fet12_site_
+fet12_site_1_
+validate_
+load_gt_
+gt2spk_
+sgfilt4_
+sgfilt_init_
+mr2rms_
+post_merge_
+
+# Struct 
+struct_get_
+remove_struct_
+write_struct_
+
+# File handling
+fopen_
+read_cfg_
+load_cached_
+load_prb_
+search_file_
+subsDir_
+write_bin_
+load_bin_multi_
+
+# GUI support
+change_amp_
+
