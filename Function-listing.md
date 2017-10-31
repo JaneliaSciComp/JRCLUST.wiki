@@ -1,40 +1,74 @@
-# User accessible functions
-* [[about_()]]: display version info. Called by "jrc about".  
-* [[assignWorkspace_()]]: assign a variable to workspace. Called by "jrc export var_name".  
-* [[auto_()]]: post-cluster automated merging. Called by "jrc auto myparam.prm".  
-* [[batch_()]]: batch process. Called by "jrc batch mylist.batch".  
-* [[batch_mat_()]]: batch process .mat file.  
-* [[batch_plot_()]]: plot spiking activities from multiple sessions. Called by "jrc batch-plot mylist.batch".  
-* [[batch_verify_()]]: batch process and verify ground truth.  
-* [[call_()]]: call internal functions within jrc3. Called by "jrc3('call_', 'func_name_', nOutput)"
-* [[clear_()]]: clear memory used by JRCLUST. Called by "jrc clear" or "jrc clear myparam.prm"
-* [[commit_()]]: commit the code (developer use only)
-* [[compile_cuda_()]]: compile CUDA code
-* [[compile_ksort_()]]: compile kilosort code
-* [[describe_()]]: describe a clustered data
+# Spike sorting
+* [[makeprm_()]]: Create a new parameter file. Called by "jrc makeprm myrecording.bin myprobe.prb".
+* [[clear_()]]: Clear memory used by JRCLUST. Called by "jrc clear" or "jrc clear myparam.prm"
+* [[edit_()]]: Edit .prm file. Called by "jrc edit myparam.prm".
+* [[detect_()]]: Spike detection and feature extraction. Called by "jrc detect myparam.prm"
+* [[auto_()]]: Post-cluster automated merging. Called by "jrc auto myparam.prm".  
+* [[describe_()]]: Describe the clustered data. Called by "jrc describe myparam.prm".
+* [[sort_()]]: Cluster spikes. Called by "jrc sort myparam.prm"
 
-* [[contains_
-* [[
-* [[detect_()]]:
-* [[dir_files_()]]:
-* [[disp_dependencies_()]]:
-* [[doc_()]]:
-* [[download_()]]:
-* [[edit_()]]:
-* [[export_()]]:
-* [[export_csv_()]]:
-* [[export_diff_()]]:
-* [[export_fet_()]]:
+# Installation
+* [[compile_cuda_()]]: Compile CUDA codes.
+* [[compile_ksort_()]]: Compile Kilosort codes.
+* [[install_()]]: Install JRCLUST and compile C codes.
+
+# Documentation and help functions
+* [[wiki_()]]: Open a Github Wiki page. Called by "jrc wiki" or "jrc wiki command page_name".
+* [[wiki_download_()]]: Download the entire Github wiki page. Called by "jrc wiki-download".
+* [[doc_()]]: Open a PDF manual ("JRCLUST manual.pdf"). Called by "jrc doc". To be removed since Github Wiki contains the latest documentation.
+* [[help_()]]: Print a help text. Called by "jrc help"
+
+# Batch process
+* [[batch_()]]: Batch process. Called by "jrc batch mylist.batch".  
+* [[batch_mat_()]]: Batch process a .mat file containing .  
+* [[batch_plot_()]]: Plot spiking activities from multiple sessions. Called by "jrc batch-plot mylist.batch".  
+* [[batch_verify_()]]: Batch process and verify ground truth.  
+* [[dir_files_()]]: Find list of files that matches the wild card. Called by "jrc dir e:\myfiles*.bin".
+
+# Deployment
+* [[update_()]]: Download the latest version by copying from the local Dropbox folder location. Called by "jrc download". Dropbox location must be specified in "user.cfg\path_dropbox".
+* [[jrc_version_()]]: Display JRCLUST version number and last updated date. Called by "jrc version".
+* [[about_()]]: Display version, author, and requirements. Called by "jrc about".  
+* [[git_pull_()]]: Download the latest version from Github. Called by "jrc git-pull" or "jrc git-pull version_name".
+* [[disp_dependencies_()]]: Display code and toolbox dependencies. Called by "jrc dependencies".
+* [[download_()]]: Download sample data. Called by "jrc download sample".
+* [[issue_()]]: Leave an issue on Github. Called by "jrc issue"
+
+# GUI functions
+* [[traces_()]]: Plot traces GUi. Called by "jrc traces myparam.prm".
+* [[plot_drift_()]]: Plot spike position vs. time. Called by "jrc drift myparam.prm".
+* [[plot_rd_()]]: Plot Rho vs. Delta plot (Rodriguez-Laio). Called by "jrc plot-rd".
+* [[probe_()]]: Plot probe layout. Called by "jrc probe myprobe.prb".
+* [[preview_()]]: preview GUI. Called by "jrc preview myparam.prm".
+* [[manual_()]]: manual sorting GUI. Called by "jrc manual myparam.prm"
+* [[plot_activity_()]]: Plot activity rate vs. time. Called by "jrc plot-activity myparam.prm".
+* [[gui_()]]: Launch a main GUI. Called by "jrc gui".
+
+# Developer's functions
+* [[validate_()]]: Ground-truth validation function. Called by "jrc validate myparam.rpm".
+* [[test_()]]: Test an internal function. See [[jrc3_test.m]]. 
+* [[traces_test_()]]: Test "traces" GUI.
+* [[commit_()]]: commit the code (developer use only)
+* [[call_()]]: Call internal functions within jrc3. Called by "jrc3('call_', 'func_name_', nOutput)"
+* [[manual_test_()]]: Automated testing for manual GUI 
+* [[unit_test_()]]: Launch automated unit test. Called by "jrc unit-test".
+* [[gui_test_()]]:
+
+# Other spike sorting
+* [[kilosort_()]]: Run Kilosort. Called by "jrc kilosort myparam.prm".
+
+# Export
+* [[assignWorkspace_()]]: assign a variable to workspace. Called by "jrc export var_name".  
+* [[export_()]]: Called by "jrc export".
+* [[export_csv_()]]: Export cluster info to csv format. Called by "jrc export-csv myparam.prm".
+* [[export_fet_()]]: Export spike features to the workspace.
 * [[export_imec_sync_()]]:
 * [[export_jrc1_()]]:
 * [[export_prm_()]]:
 * [[export_spkamp_()]]:
 * [[export_spkwav_()]]:
 
-* [[git_pull_()]]:
-* [[gui_()]]:
-* [[gui_test_()]]:
-* [[help_()]]:
+# Import 
 * [[import_gt_silico_()]]:
 * [[import_h5_()]]:
 * [[import_intan_()]]:
@@ -43,46 +77,16 @@
 * [[import_nsx_()]]:
 * [[import_silico_()]]:
 * [[import_tsf_()]]:
-* [[install_()]]:
+
+# Utility functions
+* [[contains_()]]: 
+* [[get0_]]: 
 * [[is_detected_()]]:
 * [[is_sorted_()]]:
-* [[issue_()]]:
-* [[kilosort_()]]:
 * [[loadParam_()]]:
 * [[load_bin_()]]:
 * [[load_file_()]]:
 * [[load_nsx_()]]:
-* [[makeprm_()]]:
-* [[manual_()]]:
-* [[manual_test_()]]:
 * [[matchFileExt_()]]:
 * [[nsx_info_()]]:
-* [[plot_activity_()]]:
-* [[plot_drift_()]]:
-* [[plot_rd_()]]:
-* [[preview_()]]:
-* [[probe_()]]:
 * [[setpath_()]]:
-* [[sort_()]]:
-
-# Maintenance
-* [[jrc_version_()]]:
-
-# GUI functions
-* [[traces_()]]:
-* [[unit_test_()]]:
-* [[update_()]]:
-
-# Developer's functions
-* [[validate_()]]: Ground-truth validation function. Called by "jrc validate myparam.rpm".
-* [[test_()]]: Test an internal function. See [[jrc3_test.m]]. 
-* [[traces_test_()]]: Test "traces" GUI.
-
-
-
-# Documentation and help functions
-* [[wiki_()]]: wiki 
-* [[wiki_download_
-
-# Utility functions
-get0_
