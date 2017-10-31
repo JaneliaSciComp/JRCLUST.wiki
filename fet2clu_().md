@@ -3,6 +3,13 @@ Cluster using spike features ([[trFet_spk]])
 # Syntax
 * [[S_clu]] = fet2clu_([[S0]], [[P]])
 
+# Input
+* S0: [[Master struct (S0)]]
+* P: [[Parameters struct (P)]]
+
+# Output
+* S_clu: [[Cluster structure (S_clu)]]
+
 # Operations
 * [[cluster_spacetime_()]]: Run spatiotemporal Rodrguez-Laio clustering and determine the density (rho) and distance (delta) for each spike
 * [[postCluster_()]]: Identify density peaks and assign cluster membership using the density ([[P]].[[rho_cut]]) and distance threshold ([[P]].[[delta1_cut]])
