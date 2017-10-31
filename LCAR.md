@@ -1,0 +1,1 @@
+Local Common Average Referencing (CAR), as opposed to the global CAR which is computed by averaging across all sites. Local CAR is computed by averaging the nearest N neighbors from the peak site for a given spiking event.
