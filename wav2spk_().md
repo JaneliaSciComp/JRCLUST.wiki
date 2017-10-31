@@ -7,8 +7,8 @@ Filter, detect and group spikes, and extract features for each memory loading bl
 * mnWav1: Raw spike waveforms (nSamples_load x nSites: int16)
 * vrWav_mean1: Mean across sites
 * P: [[Parameters struct (P)]]
-* viTime_spk: Spike timing (default: [])
-* viSite_spk: Spike sites (default: [])
+* [[viTime_spk]]: Spike timing (default: [])
+* [[viSite_spk]]: Spike sites (default: [])
 * mnWav1_pre: Previous traces for overlap-safe filtering and detection
 * mnWav1_post: Next traces for overlap-safe filtering and detection
 
