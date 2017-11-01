@@ -15,7 +15,7 @@ Run spatiotemporal Rodrguez-Laio clustering and determine the density (rho) and 
 # Operations
 * For each site k
     * [[fet12_site_()]]: Collect features of the spikes whose peak ([[S0]].[[viSite_spk]]) is at site k (n1 number of spikes), or whose second peak ([[S0]].[[viSite2_spk]]) is at site k (n2 number of spikes). 
-    * Calculate the distance cutoff (dc), which is set at the Euclidean distance percentile ([[P.dc_percent]])
+    * Calculate the distance cutoff (dc), which is set at the Euclidean distance percentile ([[P]].[[dc_percent]])
     * [[cuda_rho_()]]: Calculate Rho (density) for n1 spikes
 * For each site k
     * [[cuda_delta_()]]: Calculate delta (distance separation) for n1 spikes
