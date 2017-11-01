@@ -1,0 +1,1 @@
+Density peak clustering proposed by Rodriguez and Laio [Science, 2014](http://science.sciencemag.org/content/344/6191/1492)
