@@ -7,6 +7,10 @@
 * [[jrc1.m]]: wrapper for jrclust.m
 * [[jrclust.m]]: JRCLUST ver1
 
+# CUDA codes (for nVIDIA GPU)
+* [[jrc3_cuda_rho.cu]]: Compute the local density Rho used in [[DPCLUS]]
+* [[jrc3_cuda_delta.cu]]: Compute the distance separation Delta used in [[DPCLUS]]
+
 # Utility functions
 * [[plotSpikeRaster.m]]: plot spike rasters. Downloaded from [file exchange](http://www.mathworks.com/matlabcentral/fileexchange/45671-flexible-and-fast-spike-raster-plotting?focused=3816209&tab=function)
 * [[fft_clean.m]]: fft-based de-noising function
