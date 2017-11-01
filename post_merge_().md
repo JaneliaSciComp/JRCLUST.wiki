@@ -15,6 +15,6 @@ Merge units based on the mean spike waveforms. Unit pairs with correlation above
 # Operations
 * [[postCluster_()]]: Assign spike memberships based on Rho and Delta values ([[DPCLUS]])
 * [[post_merge_wav_()]]: Apply automated merging based on the waveform similarity
-* [[S_clu_position_()]]: Sort the units based on their their peak sites and then by amplitudes.
+* [[S_clu_position_()]]: Compute cluster positions by computing the center of mass
 * [[S_clu_quality_()]]: Compute the cluster quality scores
 
