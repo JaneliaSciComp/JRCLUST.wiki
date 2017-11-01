@@ -10,4 +10,11 @@ Merge units based on the mean spike waveforms. Unit pairs with correlation above
 
 # Output
 * [[S_clu]]: Cluster index [[S_clu]].[[viClu]] gets updated, as well as cluster quality metrics, mean unit waveforms and waveform correlation matrix ([[S_clu]].[[mrWavCor]]).
-* [[S9]]
+* [[S0]]
+
+# Operations
+* [[postCluster_()]]: Assign spike memberships based on Rho and Delta values ([[DPCLU]])
+* [[post_merge_wav_()]]: Apply automated merging based on the waveform similarity
+* [[S_clu_position_()]]: Sort the units based on their their peak sites and then by amplitudes.
+* [[S_clu_quality_()]]: Compute the cluster quality scores
+
