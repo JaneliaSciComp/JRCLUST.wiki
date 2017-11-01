@@ -1,10 +1,10 @@
 manual spike sorting GUI
 
 # Syntax
-* manual_(P, vcMode)
+* manual_([[P]], vcMode)
 
 # Input
-* [[P]]
+* [[Parameters struct (P)]]
 * vcMode: Run mode. Choices: 'normal' (default) or  'debug'
 
 # Operations
