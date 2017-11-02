@@ -5,12 +5,15 @@
 [[S0]] = detect_([[P]])
 
 # Input
-* [[Parameters struct (P)]]
+* [[Parameters struct (P)]] sections below
+    * Recording file format
+    * Pre-processing
+    * Spike detection and grouping
 
 # Output
 * [[S0]]: [[Master struct (S0)]]
 * Global variables: [[tnWav_raw]] (raw spike waveforms), [[tnWav_spk]] (filtered spike waveforms), [[trFet_spk]] (spike features)
-* Output files: _jrc.mat (contains S0), _spkfet.jrc (contains tnFet_spk), _spkwav.jrc (contains tnWav_spk), _spkraw.jrc (contains tnWav_raw). See [[Input and output files]].
+* Output files: [[_jrc.mat]] (contains S0), [[_spkfet.jrc]] (contains [[trFet_spk]]), [[_spkwav.jrc]] (contains [[tnWav_spk]]), [[_spkraw.jrc]] (contains [[tnWav_raw]]). See [[Input and output files]].
 
 # Operations
 * [[file2spk_()]]: load recordings from file(s) and divide the problem to the available memory size and merge the solutions  
