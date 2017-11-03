@@ -1,1 +1,1 @@
-[[Adaptive notch filter]]
+See also: [[P]].[[fft_thresh]]
