@@ -7,7 +7,7 @@
 ## File
 * Save to .prm file: Update chosen settings to .prm file
 * [E]xport to workspace: Export traces to the Matlab workspace
-* Save spike detection threshold: Save spike detection threshold per channel to apply constant threshold across time
+* Save spike detection threshold: Save spike detection threshold per channel to apply constant threshold across time. It sets [[P]].[[vcFile_thresh]] file, which stores the spike detection threshold for each channel.
 
 ## Edit
 * Bad site threshold: Automatically detect bad-site threshold that is below [[P]].[[thresh_corr_bad_site]] (0-1).
