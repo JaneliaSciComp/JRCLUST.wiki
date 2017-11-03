@@ -1,4 +1,4 @@
-
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/ui_preview.png)
 
 # Menu
 ## File
