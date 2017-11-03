@@ -10,7 +10,7 @@
 * Bad site threshold: Automatically detect bad-site threshold that is below [[P]].[[thresh_corr_bad_site]] (0-1).
 * Spike detection threshold: Uses [[P]].[[qqFactor]] setting.
 * Filter mode: Uses [[P]].[[vcFilter]] setting. Select from below:
-    * ndiff: n-point Differentiator filter determined by [[P]].[[nDiff_filt]] parameter
+    * ndiff: 2n-point Differentiator filter determined by [[P]].[[nDiff_filt]] parameter
     * bandpass: Savitzky-Golay differentiator filter determined by [[P]].[[nDiff_filt]] parameter
     * sgdiff: Savitzky-Golay differentiator filter determined by [[P]].[[nDiff_filt]] parameter
     * fir1: Finite Impulse Response filter [fir1.m](https://www.mathworks.com/help/signal/ref/fir1.html) determined by [[P]].[[freqLim]] parameter
