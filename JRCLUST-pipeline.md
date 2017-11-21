@@ -33,7 +33,7 @@ For more information, please see below:
         * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
         * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P]].[[vcFet]])
 
-# [[sort_()]]: cluster low-dimentional features and auto-merge using waveform similarities
+# [[sort_()]]: cluster features and merge based on waveform similarities
 * sort spikes using the features ([[fet2clu_()]]), and automatically merge similar clusters using waveform similarities ([[post_merge_()]]).
 * Output of the clustering is stored as "S_clu" struct in the master struct ([[S0]]), which is saved to ([[_jrc.mat]]).
 * [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]]) using [[DPCLUS]] clustering algorithm (Rodriguez-Laio, Science'14). 
