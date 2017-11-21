@@ -1,10 +1,12 @@
-JRCLUST pipeline can be broken down to 1) parameter file creation 2) spike detection 3) clustering.  
+JRCLUST pipeline can be broken down to 1) parameter file creation 2) spike detection 3) clustering 4) manual verification
 
 Parameter file (.prm) describes the analysis pipeline and parameter choices. Parameter file can be created using [[makeprm_()]] function ("makeprm" command) and it fills in the recording-specific information from the meta file, and loads the default values from "default.prm" file.   
 
 Spike detection step is performed using [[detect_()]] function ("detect" command) and it performs filtering and spike detection. Multiple copies of spikes from nearby sites are grouped together. Spike waveforms (filtered and raw) and low-dimentional features are extracted during the detection step. To deal with large files, detection step is performed in multiple memory loading cycles.  
 
 Clustering step is performed using [[sort_()]] function ("sort" command) that uses a density-based clustering (DPCLUS) method (Rodriguez and Laio, Science'14). DPCLUS computes two clustering parameters (density and distance) locally in time and space. Distributed spatiotemporal sorting combined with GPU usage significantly reduces the clustering time. DPCLUS algorithm assigns a nearest neighbor to each spike that points to a higher density gradient. Cluster memberships are first assigned to the density peaks having outlier density and distance values. The membership information is then recursively copied to their nearest neighbors by following the density gradient from the peak. Since the nearest neighbor can exist at a different site, the membership assignment is globally propagated to all sites. After the initial clustering using DPCLUS, clusters with similar mean raw waveforms are merged based on the similarity score using cross-correlation. To deal with probe drift, three copies of waveforms are computed per unit based on their center of mass locations. The similarity score takes the highest value of the waveform pairs (3x3 matrix for each pair of units being compared). The similarity score is computed by taking the highest correlation value by shifting time between two unit waveforms up to +/-0.25 ms ([[spkRefrac_ms]] parameter).  
+
+Manual verification and correction can be carried out using GUI tool ("manual" command, see [[manual_()]]). The GUI tool is comprised of nine linked views that are interactively updated by user actions. 
 
 For more information, please see below:   
 
@@ -49,6 +51,7 @@ For more information, please see below:
     * [[S_clu_quality_()]]: Compute the cluster quality scores
 
 # [[manual_()]]: manual spike sorting GUI
+* Manual verification and correction can be carried out using GUI tool ("manual" command, see [[manual_()]]). The GUI tool is comprised of nine linked views that are interactively updated by user actions. 
 * [[plot_FigPos_()]]: Plot or update the position view (spike waveforms arranged by the site positions)
 * [[plot_FigMap_()]]: Plot or update the color-coded activity map on the probe site layout
 * [[plot_FigWav_()]]: Plot or update the average unit waveform view
