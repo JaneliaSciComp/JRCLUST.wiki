@@ -70,6 +70,8 @@
 | thresh_corr_bad_site | [] | Automatically reject bad sites based on the max. correlation with neighboring sites using raw waveforms. Set to [] to disable |
 
 ## Spike detection and grouping (run "jrc spikesort" after change)
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
 | qqFactor | 5 | Spike detection thresold (Threshold = qqFactor*S, S = med(x-med(x))/.6745). (RQ Quiroga'04) |
 | qqSample | 4 | Median subsample factor (1 every n) |
 | spkThresh_uV | [] | Manual threshold (applies to all channels) |
