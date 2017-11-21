@@ -11,14 +11,14 @@ Janelia Rocket Clust is a scalable and customizable spike sorting pipeline. The 
 
 ## Performance benchmark and comparison with other spike sorters
 Spike sorting accuracy measured using biophysically detailed simulation (708 cells in 200x200x600 um volume)  
-![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_accuracy.png)
+![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_accuracy.png)  
 FP: false positive, FN: false negative (mean, SD shown)  
 Green: no drift, Magenta: simulated drift  
 
-Run-time speed performance including the entire pipeline (pre-processing + spike detection + sorting + post-merging/splitting)  
-![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_speed.png)
+Speed performance for running the entire pipeline (pre-processing + spike detection + clustering + post-merging/splitting)  
+![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_speed.png)  
 System spec: Dual Xeon 3.0 GHz 8 cores, 128 GB ram, Titan X (12GB)  
-Windows 7 64-bit for JRCLUST and Kilosort, Ubuntu for running YASS and MountainSort.
+Windows 7 64-bit for running JRCLUST and Kilosort, Ubuntu 16 for MountainSort and YASS
 
 ## [Video tutorials on YouTube](https://www.youtube.com/playlist?list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q)
 
