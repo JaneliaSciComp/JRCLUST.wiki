@@ -20,7 +20,7 @@ For more information, please see below:
         * Data type {'int16', 'uint16', 'single', 'double'}
         * Neuropixels option (0 for N/A)
 
-# [[detect_()]]: filter, detect spikes, extract features
+# [[detect_()]]: filter, detect spikes, extract features  
 * The process is performed in multiple memory loading cycles to deal with large files. Each memory loading step calls [[file2spk_()]] by passing the raw traces loaded from the recording file. 
 * Output files: filtered spike waveforms are saved to [[_spkwav.jrc]], raw spike waveforms are saved to [[_spkraw.jrc]], and clustering features are saved to [[_spkfet.jrc]]. The rest of the files are saved to [[_jrc.mat]] in matlab file format. Each output file uses the parameter file names as a prefix (excluding ".prm" extension).
 * [[file2spk_()]]: load recordings from file(s) and divide the problem to the available memory size and merge the solutions  
@@ -33,7 +33,8 @@ For more information, please see below:
         * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
         * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P]].[[vcFet]])
 
-# [[sort_()]]: sort spikes using the features ([[fet2clu_()]]), and automatically merge similar clusters using waveform similarities ([[post_merge_()]]).
+# [[sort_()]]: cluster low-dimentional features and auto-merge using waveform similarities
+* sort spikes using the features ([[fet2clu_()]]), and automatically merge similar clusters using waveform similarities ([[post_merge_()]]).
 * Output of the clustering is stored as "S_clu" struct in the master struct ([[S0]]), which is saved to ([[_jrc.mat]]).
 * [[fet2clu_()]]: Cluster the spike features ([[trFet_spk]]) using [[DPCLUS]] clustering algorithm (Rodriguez-Laio, Science'14). 
     * [[cluster_spacetime_()]]: Apply spatiotemporal [[DPCLUS]] (divide and conquer density-based clustering)
