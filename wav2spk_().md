@@ -1,4 +1,4 @@
-Filter, detect and group spikes, and extract features for each memory loading block
+Performs filering, common-average-referencing (CAR), spike detection, waveform and feature extraction for a given memory block. Called by [[file2spk_()]] function. Recording traces before ("mnWav1_pre") and after ("mnWav1_post") the loading blocks are provided to remove the edge effect by processing overlapping time segments.
 
 # Syntax
 * [tnWav_spk_raw, tnWav_spk, trFet_spk, miSite_spk, viTime_spk, vnAmp_spk, vnThresh_site, fGpu] = wav2spk_(mnWav1, vrWav_mean1, P, viTime_spk, viSite_spk, mnWav1_pre, mnWav1_post)  
