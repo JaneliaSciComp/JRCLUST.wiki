@@ -1,5 +1,4 @@
-* detect spikes, extract features and write to files. 
-* Called by "jrc detect myparam.prm".
+Spike detection step is performed using detect_() function ("detect" command) and it performs filtering and spike detection. Multiple copies of spikes from nearby sites are grouped together. Spike waveforms (filtered and raw) and low-dimentional features are extracted during the detection step. To deal with large files, detection step is performed in multiple memory loading cycles.
 
 # Syntax
 [[S0]] = detect_([[P]])
