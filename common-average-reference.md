@@ -1,0 +1,1 @@
+Global average across all sites (excluding bad sites)
