@@ -1,4 +1,4 @@
-For each loading loop, load recording file(s) to RAM and perform spike detection and feature extraction by calling [[wav2spk_()]].
+Load data file to RAM in multiple memory loading cycles to deal with large files exceeding the RAM size. Pass the raw traces to [[wav2spk_()]] and collect raw and filtered spike waveforms, and low-dimensional features. 
 
 # Syntax
 * [[S0]] = file2spk_([[P]])
