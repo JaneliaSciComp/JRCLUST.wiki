@@ -89,6 +89,8 @@
 | maxDist_site_spk_um | 70;   % Max. radius for extracting waveforms. Used if maxSite=[] and nSites_ref=[] |
 
 ## Feature extraction (run "jrc spikesort" after change)
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
 | vcFet | 'gpca' | Feature list: {'gpca', 'cov', 'vpp', 'vmin', 'vminmax', 'energy', 'pca'} |
 | nPcPerChan | 1 | number of principal components per chan. |
 | nSites_ref | [] | set to 0 for global referencing (move to feature section) |
@@ -96,6 +98,8 @@
 | fInterp_fet | 1 | Interpolate the waveforms for feature projection to find the optimal delay (2x interp). Set to 0 to disable |
 
 ## Clustering (run "jrc sort" after change)
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
 | nTime_clu | 4 | number of time periods to perform separate clustering (later to be merged after clustering) |
 | dc_percent | 2 | used for distribution cutting |
 | fRepeat_clu | 0 | Flag for whether to repeat clustering for the bottom half of the cluster amplitudes. |
@@ -103,6 +107,8 @@
 | nC_max | 45 | (read-only) Set by the CUDA code. Maximum number of dimensions per event |
 
 ## Post-cluster auto-merging parameters (run "jrc auto" after change)
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
 | delta1_cut | .6  RL cluster: delta cut-off. Increasing this will produce less clusters. |
 | rho_cut | -2.5  RL cluster: rho cut-off. Decreasing (more negative) this will produce more clusters. |
 | maxWavCor | .98  merge if waveform correlation is greater than maxWavCor. |
@@ -116,6 +122,8 @@
 | maxDist_site_merge_um | 35 | Max. distance separation of the peak sites to consider merging |
 
 ## Trial
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
 | vcFile_trial | '' | mat or csv file containing timestamp in seconds unit. use any variable name. |
 | tRefrac_trial | .001 | trial time stamp refractory period in sec |
 | thresh_trial | [] | if empty use half between min max |
@@ -132,11 +140,15 @@
 | vcFile_bonsai | '' | bonsai 5-column ontput (x,y are 2 and 3)
 
 ## Firing rate estimation for unit
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
 | sRateHz_rate | 1000 | Resampling rate for the firing rate
 | filter_sec_rate | 2 | Time period to determine the firing rate
 | filter_shape_rate | 'triangle' | {'triangle', 'rectangle'} kernel shape for temporal averaging
 
 ## Aux channel
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
 | vcFile_aux | '' | Aux channel file
 | sRateHz_aux | [] | sampling rate for aux file
 | iChan_aux | [] | Aux channel # to correlate with the unit firing rate    
