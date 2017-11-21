@@ -1,6 +1,6 @@
 [[Home]]  
 [[JRCLUST pipeline]]  
-[[Performance benchmark and comparison]]  
+[[Performance benchmark]]  
 [[Step-by-step tutorial]]  
 [[Video tutorials]]  
 ***
