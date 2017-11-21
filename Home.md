@@ -14,7 +14,8 @@ FP: false positive, FN: false negative (mean, SD shown)
 Green: no drift, Magenta: simulated drift  
 ![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_accuracy.png)
 
-Tested using 60-channel, 4 minute recording. System spec: Dual Xeon 3.0 GHz 8 cores, 128 GB ram, Titan X (12GB)
+Tested using 60-channel, 4 minute recording.  
+System spec: Dual Xeon 3.0 GHz 8 cores, 128 GB ram, Titan X (12GB), Windows 7 64-bit for JRCLUST and Kilosort, Ubuntu for running YASS and MountainSort.
 ![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_speed.png)
 
 ## [Video tutorials on YouTube](https://www.youtube.com/playlist?list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q)
