@@ -1,3 +1,5 @@
+Apply automated merging based on the waveform similarity.
+
 # Syntax
 * [[S_clu]] = post_merge_wav_([[S_clu]], nRepeat_merge, [[P]])
 
