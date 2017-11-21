@@ -10,7 +10,6 @@
 
 # Operations
 * [[plot_FigPos_()]]: Plot or update the unit position view (spike waveforms arranged by the site positions)
-* [[plot_unit_()]]: Plot unit waveforms
 * [[plot_FigMap_()]]: Plot or update the color-coded activity map on the probe site layout
 * [[plot_FigWav_()]]: Plot or update the average unit waveforms
 * [[plot_FigTime_()]]: Plot or update the amplitudes vs. time view
