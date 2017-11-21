@@ -1,3 +1,5 @@
+Parameter file (.prm) describes the analysis pipeline and parameter choices. Parameter file can be created using makeprm_() function ("makeprm" command) and it fills in the recording-specific information from the meta file, and loads the default values from "default.prm" file.
+
 # Usage
 > [vcFile_prm, vcPrompt] = makeprm_(vcFile_bin, vcFile_prb)  
 > [vcFile_prm, vcPrompt] = makeprm_(vcFile_bin, vcFile_prm)  
