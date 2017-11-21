@@ -1,4 +1,4 @@
-GUI function for FigPos window
+GUI function for the "site position" view
 
 Plot or update the position view (spike waveforms arranged by the site positions)
 
