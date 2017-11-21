@@ -10,8 +10,11 @@ Janelia Rocket Clust is a scalable and customizable spike sorting pipeline. The 
 ![](https://github.com/jamesjun/JRCLUST/blob/master/img/figure1_spikesorting.png)
 
 ## Performance benchmark
-![Green: no drift, Magenta: simulated drift](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_accuracy.png)
-![Tested using 60-channel, 4 minute recording](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_speed.png)
+Green: no drift, Magenta: simulated drift
+![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_accuracy.png)
+
+Tested using 60-channel, 4 minute recording. System spec: Dual Xeon 3.0 GHz 8 cores, 128 GB ram, Titan X (12GB)
+![](https://github.com/jamesjun/JRCLUST/blob/master/img/benchmark_speed.png)
 
 ## [Video tutorials on YouTube](https://www.youtube.com/playlist?list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q)
 
