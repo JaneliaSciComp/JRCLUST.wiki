@@ -19,3 +19,5 @@
 * [[plot_FigIsi_()]]: Plot or update the [ISI return map](https://en.wikipedia.org/wiki/Poincar%C3%A9_map) (plots previous ISI vs. next ISI).
 * [[plot_FigCorr_()]]: Plot or update the spike timing cross-correlation view
 * [[plot_FigRD_()]]: Plot the Rho-Delta plot (Rodriguez-Laio) and identify the cluster centers that exceeds the cluster detection threshold
+
+![Manual GUI](https://github.com/jamesjun/JRCLUST/blob/master/img/doc/image027.png)
