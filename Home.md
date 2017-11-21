@@ -4,7 +4,7 @@ Janelia Rocket Clust is a scalable and customizable spike sorting pipeline. The 
 
 **Please use [GitHub issue tracker](https://github.com/jamesjun/JRCLUST/issues) if you encounter any problems**.
 
-## See the summary of algorithm @ [[JRCLUST pipeline]]
+## See [[JRCLUST pipeline]] to learn more about computations being performed
 
 ## [JRCLUST paper on bioRxiv](https://www.biorxiv.org/content/early/2017/01/30/101030)
 ![](https://github.com/jamesjun/JRCLUST/blob/master/img/figure1_spikesorting.png)
