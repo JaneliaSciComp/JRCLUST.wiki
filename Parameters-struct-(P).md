@@ -35,7 +35,7 @@
 | fCacheRam | 1 | Cache spike waveform information in RAM. Uses more RAM but faster
 | fRamCache | 1 | Cache both raw and filtered spike waveforms in RAM (greater memory demand)
 
-## Display parameters (Affects display only, *:changeable in the UI)
+## Display parameters (Affects display only, (*):Can be modified in the manual GUI)
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
 | tlim | [0, .2] | Time range to display |
@@ -70,119 +70,76 @@
 | thresh_corr_bad_site | [] | Automatically reject bad sites based on the max. correlation with neighboring sites using raw waveforms. Set to [] to disable |
 
 ## Spike detection and grouping (run "jrc spikesort" after change)
-qqFactor = 5;               % Spike detection thresold (Threshold = qqFactor*S, S = med(x-med(x))/.6745). (RQ Quiroga'04).
-
-qqSample = 4;               % Median subsample factor (1 every n)
-
-spkThresh_uV = [];          % Manual threshold (applies to all channels)
-
-spkThresh_max_uV = [];      % maximum absolute amp. allowed
-
-spkLim_ms = [-.25, .75];    % Spike waveform time range
-
-maxSite = 6.5;              % Max number of sites (nSpikes_spk = 1+2*maxSite-nSite_ref), nSpikes_spk*nFet_spk<=30
-
-spkRefrac_ms = .5;          % Detection refractory period
-
-refrac_factor = 2;          % Refractory period for the same channel  (spkRefrac_ms x refrac_factor)
-
-vcSpatialFilter = 'none';   % Spatial filter for detection {'mean', 'imec2', 'subtract', 'csd'}
-
-fSaveEvt = 1;               % Flag to save event file
-
-fDetectBipolar = 0;         % bipolar amplitude detection (0 means negative)
-
-fSaveRawSpk = 0;            % Save spike detected per site (saves minimum peak)
-
-blank_thresh = [];          % reject spikes exceeding the channel mean after filtering (MAD unit), ignored if [] or 0
-
-blank_period_ms = 5;        % (miliseconds) Duration of blanking when the common mean exceeds a threhold (blank_thresh)
-
-nneigh_min_detect = 1;      % Min. number of neighbors near the spike below threshold. choose between [0,1,2]
-
-maxDist_site_um = 50;       % Radius of spike event merging. Keep spikes that has most negative peaks within x um radius.
-
+| qqFactor | 5 | Spike detection thresold (Threshold = qqFactor*S, S = med(x-med(x))/.6745). (RQ Quiroga'04) |
+| qqSample | 4 | Median subsample factor (1 every n) |
+| spkThresh_uV | [] | Manual threshold (applies to all channels) |
+| spkThresh_max_uV | [] | maximum absolute amp. allowed |
+| spkLim_ms | [-.25, .75] | Time range to capture the filtered spike waveforms |
+| spkLim_raw_ms | [] | Raw spike waveform range, setting to [] will use spkLim_ms |
+| maxSite | [] | Max number of sites (nSpikes_spk = 1+2*maxSite-nSite_ref), nSpikes_spk*nFet_spk<=30 |
+| spkRefrac_ms | .25 | Detection refractory period in milliseconds |
+| vcSpatialFilter | 'none' | Spatial filter for detection {'mean', 'imec2', 'subtract', 'csd'} |
+| fSaveEvt | 1 | Flag to save event file |
+| fDetectBipolar | 0 | bipolar amplitude detection (0 means negative) |
+| fSaveRawSpk | 0 | Save spike detected per site (saves minimum peak) |
+| blank_thresh | [] | reject spikes exceeding the channel mean after filtering (MAD unit), ignored if [] or 0 |
+| blank_period_ms | 5 | (miliseconds) Duration of blanking when the common mean exceeds a threhold (blank_thresh) |
+| nneigh_min_detect | 0 | Min. number of neighbors near the spike below threshold. choose between [0,1,2] |
+| maxDist_site_um | 50 | Radius of spike event merging. Keep spikes that has most negative peaks within x um radius. |
+| maxDist_site_spk_um | 70;   % Max. radius for extracting waveforms. Used if maxSite=[] and nSites_ref=[] |
 
 ## Feature extraction (run "jrc spikesort" after change)
-vcFet = 'gpca';              % Feature list: {'gpca', 'cov', 'spacetime', 'vpp', 'vmin', 'vminmax', 'energy', 'pca'}
-
-nPcPerChan = 3;             % number of principal components per chan.
-
-nSites_ref = 8;             % set to 0 for global referencing (move to feature section) @TODO: diagram
-
-vcSpkRef = 'nmean';          % Subtract mean of the spiking event sites {'nmean', 'none'}
+| vcFet | 'gpca' | Feature list: {'gpca', 'cov', 'vpp', 'vmin', 'vminmax', 'energy', 'pca'} |
+| nPcPerChan | 1 | number of principal components per chan. |
+| nSites_ref | [] | set to 0 for global referencing (move to feature section) |
+| vcSpkRef | 'nmean' | Subtract mean of the spiking event sites {'nmean', 'none'} |
+| fInterp_fet | 1 | Interpolate the waveforms for feature projection to find the optimal delay (2x interp). Set to 0 to disable |
 
 ## Clustering (run "jrc sort" after change)
-nTime_clu = 2;              % number of time periods to perform separate clustering (later to be merged after clustering)
+| nTime_clu | 4 | number of time periods to perform separate clustering (later to be merged after clustering) |
+| dc_percent | 2 | used for distribution cutting |
+| fRepeat_clu | 0 | Flag for whether to repeat clustering for the bottom half of the cluster amplitudes. |
+| nThreads | 128 | number of GPU threads for clustering |
+| nC_max | 45 | (read-only) Set by the CUDA code. Maximum number of dimensions per event |
 
-dc_percent = 2;             % used for distribution cutting
-
-nThreads = 128;             % number of GPU threads for clustering
-
-## Post-cluster parameters (run "jrc auto" after change)
-
-min_count = 10;             % Minimum cluster size          
-
-delta1_cut = .5;            % RL cluster: delta cut-off. Increasing this will produce less clusters.
-
-rho_cut = -2.5;             % RL cluster: rho cut-off. Decreasing (more negative) this will produce more clusters.
-
-maxWavCor = .97;             % merge if waveform correlation is greater than maxWavCor.
-
-nRepeat_merge = 10;          % # of repeats for average unit raw waveform based merging
-
-vcDetrend_postclu = 'global'; % 'none', 'hidehiko', 'global', 'local', 'logz'
-
-thresh_mad_clu = 7.5;       % This sets the MAD score threshold to remove outlier spikes for each cluster.
-
-maxCluPerSite = 20;         % Maximum clusters per site allowed if local detrending is used.
+## Post-cluster auto-merging parameters (run "jrc auto" after change)
+| delta1_cut | .6  RL cluster: delta cut-off. Increasing this will produce less clusters. |
+| rho_cut | -2.5  RL cluster: rho cut-off. Decreasing (more negative) this will produce more clusters. |
+| maxWavCor | .98  merge if waveform correlation is greater than maxWavCor. |
+| min_count | 10  Minimum cluster size (min_count will be set to 2*#features if lower). |
+| nRepeat_merge | 10 | # of repeats for average unit raw waveform based merging |
+| vcDetrend_postclu | 'global' | 'none', 'hidehiko', 'global', 'local', 'logz' |
+| thresh_mad_clu | 7.5 | This sets the MAD score threshold to remove outlier spikes for each cluster. |
+| maxCluPerSite | 20 | Maximum clusters per site allowed if local detrending is used. |
+| fDrift_merge | 1 | Compute multiple waveforms at three drift locations based on the spike position (CoM). |
+| nInterp_merge | 1 | Interpolation factor for the mean unit waveforms, set to 1 to disable |
+| maxDist_site_merge_um | 35 | Max. distance separation of the peak sites to consider merging |
 
 ## Trial
-vcFile_trial = '';          % mat or csv file containing timestamp in seconds unit. use any variable name.
-
-tRefrac_trial = .001;       % trial time stamp refractory period in sec
-
-thresh_trial = [];          % if empty use half between min max
-
-tlim_psth = [-1 5];
-
-tbin_psth = .01;
-
-xtick_psth = .2;            % time unit in sec
-
-fAverageTrial_psth = 1;     % plot individual trials
-
-nSmooth_ms_psth = 50;
-
-rateLim_psth = [];          % range range in Hz
-
-vcFile_vid = '';            % video file
-
-iChan_vid = [];             % video sync channel, zero-based
-
-flim_vid = [];              % used for video sync, video frame #
-
-tlim_vid = [];              % used for video sync, ephys time
-
-vcFile_bonsai = '';         % bonsai 5-column ontput (x,y are 2 and 3)
+| vcFile_trial | '' | mat or csv file containing timestamp in seconds unit. use any variable name. |
+| tRefrac_trial | .001 | trial time stamp refractory period in sec |
+| thresh_trial | [] | if empty use half between min max |
+| tlim_psth | [-1 5] | |
+| tbin_psth | .01 | |
+| xtick_psth | .2 | time unit in sec |
+| fAverageTrial_psth | 1 | plot individual trials |
+| nSmooth_ms_psth | 50 |     |
+| rateLim_psth | [] | range range in Hz |
+| vcFile_vid | '' | video file |
+| iChan_vid | [] | video sync channel, zero-based |
+| flim_vid | [] | used for video sync, video frame #
+| tlim_vid | [] | used for video sync, ephys time
+| vcFile_bonsai | '' | bonsai 5-column ontput (x,y are 2 and 3)
 
 ## Firing rate estimation for unit
-sRateHz_rate = 1000;                % Resampling rate for the firing rate
-
-filter_sec_rate = 2;                % Time period to determine the firing rate
-
-filter_shape_rate = 'triangle';     % {'triangle', 'rectangle'} kernel shape for temporal averaging
+| sRateHz_rate | 1000 | Resampling rate for the firing rate
+| filter_sec_rate | 2 | Time period to determine the firing rate
+| filter_shape_rate | 'triangle' | {'triangle', 'rectangle'} kernel shape for temporal averaging
 
 ## Aux channel
-
-vcFile_aux = '';            % Aux channel file
-
-sRateHz_aux = [];           % sampling rate for aux file
-
-iChan_aux = [];              % Aux channel # to correlate with the unit firing rate    
-
-vcLabel_aux = '';           % Label for the aux channel
-
-vrScale_aux = 1;            % Scale factor for the aux input
-
-nClu_show_aux = 10;         % Max # clusters to show for aux vs. firing rate correlation
+| vcFile_aux | '' | Aux channel file
+| sRateHz_aux | [] | sampling rate for aux file
+| iChan_aux | [] | Aux channel # to correlate with the unit firing rate    
+| vcLabel_aux | '' | Label for the aux channel
+| vrScale_aux | 1 | Scale factor for the aux input
+| nClu_show_aux | 10 | Max # clusters to show for aux vs. firing rate correlation
