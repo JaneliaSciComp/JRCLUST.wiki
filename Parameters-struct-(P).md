@@ -3,12 +3,12 @@
 ## Recording file format
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| vcFile | '' | Raw recording file path (leave empty if multiple files need to be merged) |
+| vcFile | '' | Raw recording file path (leave empty if multiple files are sorted together) |
 | csFile_merge | {} | List of recording files to merge (leave empty if single file is used) |
 | sort_file_merge | 1 | Sort files by the 0: alphabetical order, 1: metafile, 2: file created time, 3: file modified time, 4: numerical order in the file names |
-| vcFile_prm | '' | Current parameter file path (.prm) if left empty |
+| vcFile_prm | '' | Current parameter file path (.prm) if set empty |
 | template_file | '' | Template parameter file path (.prm). Parameters in this file override the default parameter file (default.prm), but get overridden is by the parameter file. |
-| probe_file | '' | Probe file to use (.prb). Default search location: prb\ |
+| probe_file | '' | Probe file to use (.prb). Default search location: ./prb/ |
 | nChans | 120 | # channels stored |
 | vcDataType | 'int16' | Raw data format. Choices: {'int16', 'uint16', 'int32', 'uint32', 'single', 'double'} |
 | sRateHz | 25000 | Sampling rate (Hz) |
@@ -20,18 +20,20 @@
 ## Execution parameters
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| version | '2017-0721' | JRCLUST version |
-| fVerbose | 0 | Verbose option |
-| fParfor | 1 | Use Multiple cores |
-| fGpu | 1 | Use GPU |
-| iGpu | 1 | Use specific GPU |
-| MAX_BYTES_LOAD | [] | default load size is 1 GB |
-| MAX_LOAD_SEC | [] | Load 60s in the memory at a time |
-| MAX_LOG | 10 | Number of histories to store |
-| vcFile_thresh | '' | Spike detection threshold values stored |
-| sec_per_load_preview | 1 | Duration of sec per load for preview |
-| nLoads_max_preview | 30 | Number of loads for preview |
-| offset_sec_preview | 0 | offset to apply |
+| version | 'v3.x.x' | JRCLUST version. Updated on "month" "day", "year" |
+| fVerbose | 0 | Verbose flag, set to 0 to suppress displaying extra information |
+| fParfor | 1 | Use Multiple CPU cores (if parallel processing toolbox is installed) |
+| fGpu | 1 | Use GPU if parallel processing toolbox is installed |
+| iGpu | 1 | Use specific GPU ID (run 'gpuDevice()' to retrieve the list of GPUs) |
+| MAX_BYTES_LOAD | [] | Default memory loading block size (bytes) |
+| MAX_LOAD_SEC | [] | Maximum loading duration (seconds). This overrides "MAX_BYTES_LOAD". |
+| MAX_LOG | 10 | Maximum number of histories to track for 'manual' GUI |
+| vcFile_thresh | '' | Name of .mat file taht stores the spike detection threshold in 'vnThresh_site' variable. Created by 'preview' GUI |
+| sec_per_load_preview | 1 | Recording duration (sec) per continuous segment to preview |
+| nLoads_max_preview | 30 | Number of time segments to load for preview |
+| offset_sec_preview | 0 | Time offset (sec) to apply to the preview |
+| fCacheRam | 1 | Cache spike waveform information in RAM. Uses more RAM but faster
+| fRamCache | 1 | Cache both raw and filtered spike waveforms in RAM (greater memory demand)
 
 ## Display parameters (Affects display only, *:changeable in the UI)
 | Name | Default Value | Description |
