@@ -17,4 +17,4 @@ Apply filter and common average referencing
 
 # Operations
 * Filter according to the filter setting ([[P]].[[vcFilter]])  
-* [[wav_car_()]]: subtract CAR (common average reference) (if [[P]].vcCommonRef == 'mean').
+* [[wav_car_()]]: subtract CAR ([[common average reference]]) (if [[P]].vcCommonRef == 'mean').
