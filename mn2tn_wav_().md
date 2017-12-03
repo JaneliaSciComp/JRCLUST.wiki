@@ -1,4 +1,4 @@
-Return Spike waveforms from raw and filtered traces for a given set of spike times and sites. 
+Returns spike waveforms from raw and filtered traces for a given set of spike times [[viTime_spk]] and sites [[viSite_spk]]. 
 
 # Syntax
 * [tnWav_raw, tnWav_spk, viTime_spk] = mn2tn_wav_(mnWav_raw, mnWav_spk, viSite_spk, viTime_spk, P)
