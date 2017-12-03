@@ -1,4 +1,12 @@
-Parameter file (.prm) describes the analysis pipeline and parameter choices. Parameter file can be created using makeprm_() function ("makeprm" command) and it fills in the recording-specific information from the meta file, and loads the default values from "default.prm" file.
+Parameter file (.prm) describes the analysis pipeline and parameter choices. Parameter file can be created using makeprm_() function ("makeprm" command) and it fills in the recording-specific information from the [SpikeGLX meta file (.meta)](https://github.com/billkarsh/SpikeGLX/blob/master/Markdown/Metadata.md), and loads the default values from "default.prm" file. 
+
+If the meta file is missing, JRCLUST requests the following information:
+* Sampling rate (Hz): read from `imSampRate` (or `niSampRate` for NI recordings) in .meta file
+* # channels in the file: read from `nSavedChans` in .meta file
+* Microvolts per bit (uV/bit): computed from `imAiRangeMax`, `imAiRangeMax` and `vnIMRO` (or `niMNGain` for NI recordings) in .meta file
+* Header offset (in bytes): 0 for SpikeGLX, since no header is stored in the binary file (.bin).
+* Data Type {'int16', 'uint16', 'single', 'double'}: 'int16' for SpikeGLX format
+* Neuropixels probe option: 0 if N/A; read from `imroTbl` in .meta file
 
 # Usage
 > [vcFile_prm, vcPrompt] = makeprm_(vcFile_bin, vcFile_prb)  
