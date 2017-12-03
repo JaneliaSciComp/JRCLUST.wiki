@@ -1,12 +1,14 @@
-Detect spikes from each site
+Detect spikes from a given channel which exceed a given threshold value (thresh1). Bipolar detection is enabled If [[P]].[[fDetectBipolar]]==1, otherwise only negative-going spikes are detected. Set [[P]].[[fInverse_file]]=1 to only detect positive-going spikes.
+  
+If [[P]].[[nneigh_min_detect]]>0, spikes must have multiple consecutive samples exceeding the threshold. For example, [[P]].[[nneigh_min_detect]]==1 requires two samples to exceed the threshold and [[P]].[[nneigh_min_detect]]==2 requires three samples to exceed the threshold value.
 
 # Syntax
  [viSpk1, vrSpk1, thresh1] = spikeDetectSingle_fast_(vrWav1, P, thresh1)
 
 # Input
-* vrWav1: filtered trace (nSamples_load x 1: int16)
+* vrWav1: filtered trace (nSamples_load x 1: int16) from a given channel
 * P: [[Parameters struct (P)]]
-* thresh1: Spike detection threshold (int16)
+* thresh1: Spike detection threshold (int16). This value is copied from [[vnThresh_site]] for a given channel.
 
 # Output
 * viSpk1: Spike times
