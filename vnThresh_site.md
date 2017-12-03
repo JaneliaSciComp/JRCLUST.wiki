@@ -6,3 +6,5 @@ Spike detection threshold for each site (expressed in the ADC unit). There are t
 
 # Loaded from .mat file
 `vnThresh_site` is loaded from a mat file ([[P]].[[vcFile_thresh]]) which contains a variable by the same name. Use this method if you want to apply a constant threshold value across time per site. You may use [[jrc preview GUI|Preview GUI]] to generate the .mat file ([[P]].[[vcFile_thresh]]). `jrc preview` command loads a subset of a recording file to the memory by loading evenly spaced `n` blocks ([[P]].[[nLoads_max_preview]]) of continuous time segments ([[P]].[[sec_per_load_preview]]).
+
+See also: [[detect_spikes_()]]
