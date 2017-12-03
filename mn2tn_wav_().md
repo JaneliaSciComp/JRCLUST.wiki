@@ -6,11 +6,11 @@ Returns spike waveforms from raw and filtered traces for given spike times ([[vi
 # Input
 * mnWav_raw: Raw traces (nSamples_load x nSites: int16)
 * mnWav_spk: Filtered traces (nSamples_load x nSites: int16)
-* viSite_spk: Spike sites
-* viTime_spk: Spike times
+* [[viSite_spk]]: Spike sites
+* [[viTime_spk]]: Spike times
 * P: [[Parameters struct (P)]]
 
 # Ouptut
-* tnWav_raw: Raw spike waveforms ([[nSamples_spk]] x [[nSites_spk]] x nSpikes: int16)
-* tnWav_spk: Filtered spike waveforms (nSamples_spk x nSites_spk x nSpikes: int16)
-* viTime_spk: Shifted spike times only if [[P]].[[fRealign_spk]]==1. Disabled by default.
+* [[tnWav_raw]]: Raw spike waveforms ([[nSamples_spk]] x [[nSites_spk]] x nSpikes: int16)
+* [[tnWav_spk]]: Filtered spike waveforms (nSamples_spk x nSites_spk x nSpikes: int16)
+* [[viTime_spk]]: Shifted spike times only if [[P]].[[fRealign_spk]]==1. Disabled by default.
