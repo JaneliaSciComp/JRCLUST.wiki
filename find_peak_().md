@@ -10,3 +10,5 @@ Default: [[P]].[[nneigh_min_detect]]=0.
 
 # Output
 * viSpk1: Spike times (at the peak)
+
+See also: [[detect_spikes_()]], [[detect_spikes_single_fast_()]]
