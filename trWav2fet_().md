@@ -1,4 +1,4 @@
-Extract spike features from the supplied spike waveforms according to the specified feature ([[P]].[[vcFet]])
+Extract spike features from the supplied spike waveforms according to the specified feature. [[Click here|vcFet]] to find more about the features supported.
 
 # Syntax
 * [mrFet1, mrFet2, mrFet3, trWav2_spk] = trWav2fet_(tnWav1_spk, P)
