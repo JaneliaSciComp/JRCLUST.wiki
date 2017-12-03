@@ -1,4 +1,4 @@
-GUI function for the "site position" view.
+Function to plot the "site position" view, called by [[Manual GUI]] (`jrc manual` command).
 
 Plot or update the position view (spike waveforms arranged by the site positions).
 
