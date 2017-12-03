@@ -5,7 +5,7 @@ Detect spikes from each site and group multiple detected spikes according to the
 
 # Input
 * mnWav3: filtered traces (nSamples_load x nSites: int16)
-* vnThresh_site: Detection threshold (nSites x 1: int16)
+* [[vnThresh_site]]: Detection threshold for each site (nSites x 1: int16).
 * vlKeep_ref: logical vector to enable spike detection (nSamples_load x 1: logical)
 * P: [[Parameters struct (P)]]
 
