@@ -1,4 +1,4 @@
-Adaptive notch filter which cleans narrow-band noise peaks that exceeds the threshold (P.[[fft_thresh]]). 
+Adaptive notch filter which cleans narrow-band noise peaks that exceeds a user-specified threshold (P.[[fft_thresh]]; unit: [[MAD]]). 
 
 The operation is skipped if P.[[fft_thresh]]==0.
 
