@@ -12,7 +12,7 @@
 [[Function listing]]  
 ***
 [[Main GUI]]  
-[[Preview GUI]]
+[[Preview GUI]]  
 [[Probe GUI]]  
 [[Traces GUI]]  
 [[Manual GUI]]  
