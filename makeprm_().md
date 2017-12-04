@@ -1,4 +1,4 @@
-Parameter file (.prm) describes the analysis pipeline and parameter choices. Parameter file can be created using makeprm_() function ("makeprm" command) and it fills in the recording-specific information from the [SpikeGLX meta file (.meta)](https://github.com/billkarsh/SpikeGLX/blob/master/Markdown/Metadata.md), and loads the default values from "default.prm" file. 
+Parameter file (.prm) describes the analysis pipeline and parameter choices. Parameter file can be created using makeprm_() function which is called when users invoke `jrc makeprm` command. This function automatically fills recording-specific information from the [SpikeGLX meta file (.meta)](https://github.com/billkarsh/SpikeGLX/blob/master/Markdown/Metadata.md), and loads the default values from "default.prm" file. 
 
 If the meta file is missing, JRCLUST requests the following information:
 * **Sampling rate (Hz)**: read from `imSampRate` (or `niSampRate` for NI recordings) in .meta file
