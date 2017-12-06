@@ -1,0 +1,1 @@
+Spiking event is a group of spikes that occur simultaneously in physically neighboring sites presumably from the same neuron.
