@@ -10,3 +10,5 @@ Calculate the cutoff-distance (`dc`) to determine the density parameter (rho) fo
 
 # Output
 * dc: cut-off distance
+
+![](https://blog.dominodatalab.com/wp-content/uploads/2016/05/neighborhood.png)
