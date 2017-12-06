@@ -1,6 +1,6 @@
-* Calculate Rho (density) for spikes whose peak site occurs at the site k (n1 spikes).  
-* Rho = (# neighbors with distance < dc) / # neighbors.  
-* Neighboring spikes include the spikes whose peak site occurs at the site k (n1 spikes), and whose second peak occurs at site k (n2 spikes).
+* Calculate Rho (density) for [[spiking event]] whose peak site occurs at site K (n1 events)
+* Rho = (# neighbors with distance < [[dc|calc_dc2_()]]) / # neighbors.  
+* Neighboring events include those whose peak is at site K (n1 events), or whose second highest peak is at site K (n2 spikes). Thus, there are n1+n2 neighboring events for n1 events at site K.
 * If [[P]].[[nTime_clu]]=1, all neighbors (n1+n2) are considered. Otherwise, temporally proximal neighbors are considered such that |to_i-to_j| < (n1+n2)/[[P]].[[nTime_clu]]; to_i: temporal order of spike i; to_j: temporal order of spike j
 
 # Syntax
@@ -10,7 +10,7 @@
 * mrFet12: Feature matrix (nFeatures x (n1+n2): single)
 * viiSpk12_ord: Temporal order of spikes for a given set of spikes ((n1+n2) x 1: int32); 1 <= viiSpk12_ord <= (n1+n2).
 * n1: number of spikes whose peak site ([[S0]].[[viSite_spk]]) occurs at a given site
-* n2: number of spikes whose second peak site ([[S0]].[[viSite2_spk]]) occurs at a given site
+* n2: number of spikes whose next highest peak site ([[S0]].[[viSite2_spk]]) occurs at a given site
 * dc2: distance-cutoff squared
 * P: [[Parameters struct (P)]]
 
