@@ -1,5 +1,5 @@
 # Manual sorting GUI
-* GUI tool for manual verification and correction, invoked by `jrc manual` command. This GUI creates nine linked views to respond to user interactions from keyboard and mouse clicks.
+* GUI tool for manual verification and correction, invoked by `jrc manual` command. This GUI is comprised of nine linked views that respond to user interactions from keyboard and mouse clicks.
 
 ![Manual GUI](https://github.com/jamesjun/JRCLUST/blob/master/img/doc/image027.png)
 
