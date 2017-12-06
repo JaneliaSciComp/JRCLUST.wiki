@@ -1,16 +1,16 @@
-Performs filering, common-average-referencing (CAR), spike detection, waveform and feature extraction for a given memory block. Called by [[file2spk_()]] function. Recording traces before ("mnWav1_pre") and after ("mnWav1_post") the loading blocks are provided to remove the edge effect by processing overlapping time segments.
+Performs filtering, common-average-referencing (CAR), spike detection, waveform and feature extraction for a given memory block of raw traces. This function is called by [[file2spk_()]], which loads a recording file to RAM in multiple loading cycles permitted by an available system memory. 
 
 # Syntax
 * [tnWav_spk_raw, tnWav_spk, trFet_spk, miSite_spk, viTime_spk, vnAmp_spk, vnThresh_site, fGpu] = wav2spk_(mnWav1, vrWav_mean1, P, viTime_spk, viSite_spk, mnWav1_pre, mnWav1_post)  
 
 # Input
-* mnWav1: Raw spike waveforms (nSamples_load x nSites: int16)
-* vrWav_mean1: Mean across sites
+* mnWav1: Raw recording traces (nSamples_load x nSites: int16)
+* vrWav_mean1: Averaged raw trace across all recording sites (unused, default: [])
 * P: [[Parameters struct (P)]]
-* [[viTime_spk]]: Spike timing (default: [])
-* [[viSite_spk]]: Spike sites (default: [])
-* mnWav1_pre: Previous traces for overlap-safe filtering and detection
-* mnWav1_post: Next traces for overlap-safe filtering and detection
+* [[viTime_spk]]: Optional spike peak timing, used for importing spiking data from previous sorting output (default: [])
+* [[viSite_spk]]: Optional spike center sites, used for importing spiking data from previous sorting output (default: [])
+* mnWav1_pre: Raw traces preceding the current block (mnWav1), used for edge-safe filtering operation 
+* mnWav1_post: Raw traces following the current block (mnWav1), used for edge-safe filtering operation 
 
 # Output
 * tnWav_spk_raw: raw spike waveforms  
