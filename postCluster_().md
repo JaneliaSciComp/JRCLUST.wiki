@@ -1,4 +1,6 @@
-Detrend Rho-Delta plot used in [[DPCLUS]] and identify density peak points which exceeds [[P]].[[rho_cut]] and [[P]].[[delta1_cut]] thresholds
+Detrend Rho-Delta plot used in [[DPCLUS]] and identify density peak points which exceeds [[P]].[[rho_cut]] and [[P]].[[delta1_cut]] thresholds.
+
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/rho_delta_plot.png)
 
 # Syntax
 * [[S_clu]] = postCluster_([[S_clu]], [[P]])
