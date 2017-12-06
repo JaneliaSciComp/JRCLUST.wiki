@@ -1,4 +1,4 @@
-Run spatiotemporal Rodrguez-Laio clustering and determine the density (rho) and distance (delta) for each spike
+Run spatiotemporal [[DPCLUS]] clustering and determine the density (rho) and distance (delta) for each spike
 
 # Syntax
 * S_clu = cluster_spacetime_(S0, P)
