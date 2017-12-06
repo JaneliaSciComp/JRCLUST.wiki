@@ -1,4 +1,4 @@
-Calculate the distance cutoff (dc), which is set at the Euclidean distance percentile (P.dc_percent)
+Calculate the cutoff-distance (`dc`) to determine the density parameter (rho) for [[DPCLUS]] clustering algorithm. `dc` is computed by taking the bottom percentile ([[P.dc_percent]]) of the Euclidean distance between event pairs.
 
 # Syntax
 * dc = calc_dc2_(S0, P, vlRedo_spk)
