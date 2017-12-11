@@ -1,6 +1,6 @@
 # Test setup
 * Software compared
-    * [JRCLUST](https://github.com/JaneliaSciComp/JRCLUST): v3.1.6 (commit#: f1054bd)
+    * [JRCLUST](https://github.com/JaneliaSciComp/JRCLUST): v3.1.10
     * [Kilosort](https://github.com/cortex-lab/KiloSort) (2017 Jun 16, commit#: 8738ef7)
     * [MountainSort](https://github.com/flatironinstitute/mountainlab) (2017 Oct 19, commit#:  d9c3658)
     * [YASS](https://github.com/paninski-lab/yass) v0.1.1 (commit#: e945403)
