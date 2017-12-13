@@ -1,4 +1,8 @@
-Run spatiotemporal [[DPCLUS]] clustering and determine the density (rho) and distance (delta) for each spike
+Run spatiotemporal [[DPCLUS]] clustering and determine the density (rho) and nearest distance (delta) for each spiking event. For a given site K, the algorithm computes the distances between events that occurs nearby in time and space using a following criteria: for a spiking event having a peak site at K, it computes distances to other events whose peak occurs at K or whose second peak occurs at K. The distance is only computed for temporal neighbors to deal with probe drift. If nTime_clu==1, all neighbors are used, and if nTime_clu==2, half of the neighbors are used based on the temporal proximity. 
+
+Once the distance is computed, the density (rho) is computed for each event by counting the number of neighbors having distance less than [[P]].[[dc]] (cut-off distance). The nearest distance (delta) is computed for each event by finding a nearest neighbor having a greater density value. The density value (rho) is normalized by dividing by the number of spatiotemporal neighbors being compared, and the nearest distance (delta) is normalized by the cut-off distance ([[P]].[[dc]]).
+
+
 
 # Syntax
 * S_clu = cluster_spacetime_(S0, P)
