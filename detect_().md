@@ -24,3 +24,5 @@ Spike detection step is performed using detect_() function ("detect" command) an
             * [[spikeMerge_()]]: Merge spikes detected at multiple neighboring sites using multiple CPU cores  
         * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
         * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P]].[[vcFet]])
+* [[spk_pos_()]]: compute the center-of-mass position for each spiking event.
+* [[save0_()]]: save the spike detection result
