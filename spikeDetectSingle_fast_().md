@@ -1,4 +1,4 @@
-Detect spikes from a given channel which exceed a given threshold value (thresh1). Bipolar detection is enabled If [[P]].[[fDetectBipolar]]==1, otherwise only negative-going spikes are detected. Set [[P]].[[fInverse_file]]=1 to only detect positive-going spikes.
+Detect spikes from a given channel by searching for turning points that exceed a given threshold value (`thresh1`). Bipolar detection is enabled If [[P]].[[fDetectBipolar]]==1, otherwise only negative-going spikes are detected. Set [[P]].[[fInverse_file]]=1 to only detect positive-going spikes.
   
 If [[P]].[[nneigh_min_detect]]>0, spikes must have multiple consecutive samples exceeding the threshold. For example, [[P]].[[nneigh_min_detect]]==1 requires two samples to exceed the threshold and [[P]].[[nneigh_min_detect]]==2 requires three samples to exceed the threshold value.
 
