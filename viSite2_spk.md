@@ -1,3 +1,3 @@
-Second peak spike sites. This is stored in addition to the first peak sites since noise can jitter the first and second peak sites.
+For each spiking event, the second peak site is stored in [[S0]].`viSite2_spk` according the spike amplitude. JRCLUST keeps two copies of the features, one centered at the peak site ([[S0]].`viSite_spk`) and another centered at the second peak site ([[S0]].`viSite2_spk`). This is done to deal with noise jitters that shifts the peak site positions, especially when the first and second largest spike amplitudes are similar within a spiking event. 
 
 See also: [[S0]], [[S0]].[[viSite_spk]]
