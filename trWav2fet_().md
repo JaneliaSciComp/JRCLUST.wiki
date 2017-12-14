@@ -17,4 +17,5 @@ Extract clustering features from given spike waveforms (`tnWav1_spk`) according 
 * `trWav2_spk`: Spike waveforms after subtracting local CAR ([[LCAR]])
 
 # Operations
-* [[spkwav_car_()]]: Subtract local CAR from the spike waveforms
+* [[spkwav_car_()]]: Subtract local CAR from the spike waveforms. Local reference is selected by averaging the outer half of the sites. Total number of sites per spiking event is `nSites_spk`, which includes neighboring sites within [[P]].[[maxDist_site_spk_um]] from the peak site.
+* Feature extraction according to the specified option ([[P]].[[vcFet]])
