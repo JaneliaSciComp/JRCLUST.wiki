@@ -1,4 +1,4 @@
-Detect spikes from each site and group multiple detected spikes according to the spatiotemporal limits set by [[P]].[[spkRefrac_ms]] and [[P]].[[maxDist_site_um]].
+Detect spikes from each site and group multiple detected spikes according to the spatiotemporal limits. Redundant spike detection will be removed if there exists larger spikes within temporal ([[spkRefrac_ms]]) and spatial range ([[P]].[[maxDist_site_um]]).
 
 # Syntax
 * [viTime_spk, vrAmp_spk, viSite_spk] = detect_spikes_(mnWav3, vnThresh_site, vlKeep_ref, P)
