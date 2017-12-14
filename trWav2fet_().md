@@ -1,4 +1,4 @@
-Extract clustering features from given spike waveforms (`tnWav1_spk`) according to the specified feature ([[P]].[[vcFet]]). Default feature is [[P]].[[vcFet]]=`gpca` with [[P]].[[nPcPerChan]]=1 (recommend for high-density probes such as Neuropixels probes).  Multiple features that are supported by JRCLUST are described [[here|vcFet]].
+Extract clustering features from given spike waveforms (`tnWav1_spk`) according to the specified feature ([[P]].[[vcFet]]). Default feature is [[P]].[[vcFet]]=`gpca` with [[P]].[[nPcPerChan]]=1 (recommend for high-density probes such as Neuropixels probes).  `gpca` refers to global PCA which uses the common basis across all channels. Multiple features that are supported by JRCLUST are described [[here|vcFet]].
 
 # Syntax
 * [`mrFet1`, `mrFet2`, `mrFet3`, `trWav2_spk`] = trWav2fet_(`tnWav1_spk`, [[P]])
