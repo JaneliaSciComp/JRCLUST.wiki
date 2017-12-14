@@ -1,8 +1,8 @@
-Extract spike features from the supplied spike waveforms according to the specified feature. Multiple features supported are described [[here|vcFet]].
+Extract spike features from given spike waveforms (`tnWav1_spk`) according to the specified feature. Multiple features supported are described [[here|vcFet]].
 
 # Syntax
-* [mrFet1, mrFet2, mrFet3, trWav2_spk] = trWav2fet_(tnWav1_spk, P)
-* [mrFet1, mrFet2, mrFet3, trWav2_spk] = trWav2fet_(tnWav1_spk, P, nSites_spk, viSite2_spk)
+* [mrFet1, mrFet2, mrFet3, trWav2_spk] = trWav2fet_(`tnWav1_spk`, [[P]])
+* [mrFet1, mrFet2, mrFet3, trWav2_spk] = trWav2fet_(`tnWav1_spk`, [[P]], nSites_spk, viSite2_spk)
 
 # Input
 * tnWav1_spk: Filtered spike waveforms ([[nSamples_spk]] x [[nSites_spk]] x nSpikes: int16).
