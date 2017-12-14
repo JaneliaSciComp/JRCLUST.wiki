@@ -11,11 +11,11 @@ Extract clustering features from given spike waveforms (`tnWav1_spk`) according 
 * `viSite2_spk`: List of sites to use to compute local CAR (optional, default: [])
 
 # Output
-* `mrFet1`: First feature (nSites_spk x nSpikes: single)
-* `mrFet2`: Second feature (nSites_spk x nSpikes: single)
-* `mrFet3`: Third feature (nSites_spk x nSpikes: single)
-* `trWav2_spk`: Spike waveforms after subtracting local CAR ([[LCAR]])
+* `mrFet1`: First feature (`nSites_fet` x nSpikes: single)
+* `mrFet2`: Second feature (`nSites_fet` x nSpikes: single)
+* `mrFet3`: Third feature (`nSites_fet` x nSpikes: single)
+* `trWav2_spk`: Spike waveforms after subtracting the local CAR ([[LCAR]])
 
 # Operations
-* [[spkwav_car_()]]: Subtract local CAR from the spike waveforms. Local reference is selected by averaging the outer half of the sites. Total number of sites per spiking event is `nSites_spk`, which includes neighboring sites within [[P]].[[maxDist_site_spk_um]] from the peak site.
+* [[spkwav_car_()]]: Subtract local CAR from the spike waveforms. Local reference is selected by averaging the outer half of the sites. Total number of sites per spiking event is `nSites_spk`, which includes neighboring sites within [[P]].[[maxDist_site_spk_um]] (default:75) from the peak site. Total number of sites used for feature extraction is `nSites_fet`, which includes neighboring sites within [[P]].[[maxDist_site_um]] (default:50).
 * Feature extraction according to the specified option ([[P]].[[vcFet]])
