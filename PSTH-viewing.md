@@ -6,4 +6,4 @@ Set the time bin width using [[P]].[[tbin_psth]] (in seconds).
 
 ![PSTH GUI](https://github.com/jamesjun/JRCLUST/blob/master/img/ui_psth.png)
 
-See also: [[P]].[[tRefrac_trial]], [[P]].[[tlim_psth]], [[P]].[[tbin_psth]]
+See also: [[P]].[[tlim_psth]], [[P]].[[tbin_psth]]
