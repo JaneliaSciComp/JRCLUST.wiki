@@ -16,6 +16,7 @@
 [[Probe GUI]]  
 [[Traces GUI]]  
 [[Manual GUI]]  
+[[PSTH viewing]]
 ***
 [[Input and output files]]  
 [[Probe file]]  
