@@ -1,4 +1,4 @@
-Detrend Rho-Delta plot used in [[DPCLUS]] and identify density peak points which exceeds [[P]].[[rho_cut]] and [[P]].[[delta1_cut]] thresholds.
+Identify potential cluster peaks by searching for outliers in the `rho` vs. `delta` plot determined by [[DPCLUS]] operation. The outliers are found by searching for points that exceed [[P]].[[rho_cut]] and [[P]].[[delta1_cut]] thresholds. The plot above shows `rho` vs. `delta` plots before (top) and after (bottom) detrending. 
 
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/rho_delta_plot.png)
 
