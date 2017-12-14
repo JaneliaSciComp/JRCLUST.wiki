@@ -1,4 +1,4 @@
-Identify potential cluster peaks by searching for outliers in the `rho` vs. `delta` plot determined by [[DPCLUS]] operation. The outliers are found by searching for points that exceed [[P]].[[rho_cut]] and [[P]].[[delta1_cut]] thresholds. The plot above shows `rho` vs. `delta` plots before (top) and after (bottom) detrending. 
+Identify potential cluster peaks by searching for outliers in the `rho` vs. `delta` plot determined by [[DPCLUS]] operation. The outliers are found by searching for points that exceed [[P]].[[rho_cut]] and [[P]].[[delta1_cut]] thresholds. The plot above shows `rho` vs. `delta` plots before (top) and after (bottom) detrending.  The detrending operation is performed by applying a quadratic fitting to log rho vs. delta plot, and delta values (y-axis) are normalized by z-transformation.
 
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/rho_delta_plot.png)
 
