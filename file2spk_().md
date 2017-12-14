@@ -6,10 +6,10 @@ Load data file to RAM in multiple memory loading cycles to deal with large files
     * If spike time (viTime_spk) and site (viSite_spk) are already known.
 
 # Input
-* [[P]]: [[Parameters struct (P)]]
+* [[P]]: [[Parameters struct (P)]] containing parameter values
 
 # Output
-* [[S0]]: [[Master struct (S0)]]
+* [[S0]]: [[Master struct (S0)]] containing spike timing (viTime_spk), peak site location (viSite_spk), second peak site (viSite2_spk), amplitudes (vrAmp_spk) ...
 
 # Output files
 * `_spkwav.jrc`: spike filtered waveform, format: (dimension: [[S0]].[[dimm_wav]], int16)
