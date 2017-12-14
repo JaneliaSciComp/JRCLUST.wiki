@@ -2,13 +2,13 @@ Extract clustering features from given spike waveforms (`tnWav1_spk`) according 
 
 # Syntax
 * [`mrFet1`, `mrFet2`, `mrFet3`, `trWav2_spk`] = trWav2fet_(`tnWav1_spk`, [[P]])
-* [`mrFet1`, `mrFet2`, `mrFet3`, `trWav2_spk`] = trWav2fet_(`tnWav1_spk`, [[P]], `nSites_spk`, `viSite2_spk`)
+* [`mrFet1`, `mrFet2`, `mrFet3`, `trWav2_spk`] = trWav2fet_(`tnWav1_spk`, [[P]], `nSites_spk`, [[viSite2_spk]])
 
 # Input
 * `tnWav1_spk`: Filtered spike waveforms ([[nSamples_spk]] x [[nSites_spk]] x nSpikes: int16).
 * [[P]]: [[Parameters struct (P)]]
 * `nSites_spk`: Number of sites to extract spikes (optional, default: [])
-* `viSite2_spk`: List of sites to use to compute local CAR (optional, default: [])
+* [[viSite2_spk]]: List of sites to use to compute local CAR (optional, default: [])
 
 # Output
 * `mrFet1`: First feature (`nSites_fet` x nSpikes: single)
