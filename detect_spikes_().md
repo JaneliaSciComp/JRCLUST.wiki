@@ -1,4 +1,4 @@
-Detect spikes from each site and group multiple detected spikes according to the spatiotemporal limits. Redundant spike detection will be removed if there exists larger spikes within temporal ([[spkRefrac_ms]]) and spatial range ([[P]].[[maxDist_site_um]]).
+Detect spikes from each site and group multiple detected spikes according to the spatiotemporal limits. Redundant spike detection will be removed if there exists larger spikes within temporal ([[P]].[[spkRefrac_ms]]) and spatial range ([[P]].[[maxDist_site_um]]).
 
 # Syntax
 * [viTime_spk, vrAmp_spk, viSite_spk] = detect_spikes_(mnWav3, vnThresh_site, vlKeep_ref, P)
@@ -15,5 +15,5 @@ Detect spikes from each site and group multiple detected spikes according to the
 * viSite_spk: Spike sites
 
 # Operations
-* [[spikeDetectSingle_fast_()]]: Perform spike detection for each channel using GPU
-* [[spikeMerge_()]]: Merge spikes detected at multiple neighboring sites using multiple CPU cores
+* [[spikeDetectSingle_fast_()]]: Perform spike detection independently for each channel based on threshold crossing of turning points. The operation is performed on GPU if available.
+* [[spikeMerge_()]]: Removes redundant spikes detected if there are larger spikes within a spatiotemporal window ([[P]].[[spkRefrac_ms]], [[P]].[[maxDist_site_um]]). Multiple CPU cores are used to process multiple channels in parallel. 
