@@ -26,7 +26,7 @@ Windows 7 64-bit for running JRCLUST and Kilosort, Ubuntu 16 for MountainSort an
 
 ## [Video tutorials on YouTube](https://www.youtube.com/playlist?list=PLUlsbps_FUD9k_0maHT0QLj0fPJoZCq4Q)
 
-Please maximize the resolution to 720p
+Please maximize the resolution to 720p for optimal viewing
 
 1. [JRCLUST tutorial: Creating a .prm file](https://youtu.be/JkdAnleeAA4)
 
