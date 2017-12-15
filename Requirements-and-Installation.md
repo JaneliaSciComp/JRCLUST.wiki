@@ -55,7 +55,7 @@ Run Nsight Monitor > Nsight Monitor options (bottom right) > set "WDDM TDR enabl
 1. Download sample data by running  
     > jrc download sample
 2. Create a new parameter file  
-    > jrc makeprm sample.bin sample.prb
+    > jrc makeprm sample.bin sample.prb  
     This creates "sample_sample.prm" file. 
 3. Display the raw traces  
     > jrc traces sample_sample.prm
