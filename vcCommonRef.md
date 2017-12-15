@@ -2,4 +2,4 @@ Common average referencing (CAR) option. Choices: {'mean', 'none', 'median'}. Ch
 
 Default: 'mean'
 
-See also: [[Parameters struct (P)]], [[wav_car_()]], [[spk_car_()]]
+See also: [[Parameters struct (P)]], [[wav_car_()]], [[filt_car_()]]
