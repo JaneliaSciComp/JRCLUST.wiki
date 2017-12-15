@@ -52,12 +52,12 @@ Run Nsight Monitor > Nsight Monitor options (bottom right) > set "WDDM TDR enabl
 
 
 # Test using a sample data
-1. Download sample data by running
+1. Download sample data by running  
     > jrc download sample
-2. Create a new parameter file
+2. Create a new parameter file  
     > jrc makeprm sample.bin sample.prb
     This creates "sample_sample.prm" file. 
-3. Display the raw traces
+3. Display the raw traces  
     > jrc traces sample_sample.prm
 
     or you can also run
@@ -70,8 +70,8 @@ Run Nsight Monitor > Nsight Monitor options (bottom right) > set "WDDM TDR enabl
 4. Run spike sorting
     > jrc spikesort
 5. Manual verification/sorting
-    > jrc manual
+    > jrc manual  
 6. You can clear the memory and delete all output files for a given parameter file by running
-    > jrc clear sample_sample.prm
+    > jrc clear sample_sample.prm  
 7. To test the full suite, run
-    > jrc unit-test
+    > jrc unit-test  
