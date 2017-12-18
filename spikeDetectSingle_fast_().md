@@ -5,17 +5,17 @@ If [[P]].[[nneigh_min_detect]]>0, spikes must have multiple consecutive samples 
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/nneigh_min_detect.png)
 
 # Syntax
- [viSpk1, vrSpk1, thresh1] = spikeDetectSingle_fast_(vrWav1, P, thresh1)
+ [viTime1, vnSpk1, thresh1] = spikeDetectSingle_fast_(vrWav1, P, thresh1)
 
 # Input
-* vrWav1: filtered trace (nSamples_load x 1: int16) from a given channel
-* P: [[Parameters struct (P)]]
-* thresh1: Spike detection threshold (int16). This value is copied from [[vnThresh_site]] for a given channel.
+* `vrWav1`: filtered trace (nSamples_load x 1: int16) from a given channel
+* [[P]]: [[Parameters struct (P)]]
+* `thresh1`: Spike detection threshold (int16). This value is copied from [[vnThresh_site]] for a given channel.
 
 # Output
-* viSpk1: Spike times
-* vrSpk1: Spike amplitudes (always negative)
-* thresh1: Spike detection threshold calculated from [[P]].[[qqFactor]] if thresh1==[] is supplied.
+* `viTime1`: Spike times
+* `vnSpk1`: Spike amplitudes (always negative)
+* `thresh1`: Spike detection threshold calculated from [[P]].[[qqFactor]] if thresh1==[] is supplied.
 
 # Operation
 * [[find_peak_()]]: Find turning points (peak) that exceeds the threshold. Negative peaks are detected if [[P]].[[fDetectBipolar]]==0, otherwise both peaks are detected.
