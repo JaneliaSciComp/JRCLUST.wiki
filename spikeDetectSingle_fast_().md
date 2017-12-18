@@ -1,6 +1,6 @@
 Detect spikes from a given channel by searching for turning points that exceed a given threshold value (`thresh1`). Bipolar detection is enabled If [[P]].[[fDetectBipolar]]==1, otherwise only negative-going spikes are detected. Set [[P]].[[fInverse_file]]=1 to only detect positive-going spikes.
   
-If [[P]].[[nneigh_min_detect]]>0, spikes must have multiple consecutive samples exceeding the threshold. For example, [[P]].[[nneigh_min_detect]]==1 requires two samples to exceed the threshold and [[P]].[[nneigh_min_detect]]==2 requires three samples to exceed the threshold value.
+If [[P]].[[nneigh_min_detect]]>0, spikes must have multiple consecutive samples exceeding the threshold (red points in the figure). For example, [[P]].[[nneigh_min_detect]]==1 requires two samples to exceed the threshold and [[P]].[[nneigh_min_detect]]==2 requires three samples to exceed the threshold value. The figure below has three consecutive points below the threshold, thus it will be detected if [[nneigh_min_detect]]==2 or [[nneigh_min_detect]]==1.
 
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/nneigh_min_detect.png)
 
