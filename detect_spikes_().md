@@ -1,4 +1,4 @@
-Detect spikes from each site and group coincident spikes (within time range [[P]].[[spkRefrac_ms]]) from nearby sites (within spatial range [[P]].[[maxDist_site_um]]). Redundant spike detection will be removed if there exists larger spikes within the spatiotemporal range.
+Detect spikes from each site and group coincident spikes (within time range [[P]].[[spkRefrac_ms]]) from nearby sites (within spatial range [[P]].[[maxDist_site_um]], `r1` in the figure). Coincident spikes are removed if there exists larger spikes within the spatiotemporal range, but spike waveforms occurring in adjacent sites are later captured ([[mn2tn_wav_()]]) by including the sites within a fixed radius ([[P]].[[maxDist_site_spk_um]], `r2` in the figure).
 
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
