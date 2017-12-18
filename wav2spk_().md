@@ -1,4 +1,6 @@
-Performs filtering, common-average-referencing (CAR), spike detection, waveform and feature extraction for a given memory block of raw traces. This function is called by [[file2spk_()]], which loads a recording file to RAM in multiple loading cycles permitted by an available system memory. 
+Performs filtering, common-average-referencing (CAR), spike detection, waveform and feature extraction for a given memory block of raw traces. This function is called by [[file2spk_()]], which loads a recording file to RAM in multiple loading cycles permitted by an available system memory.
+
+Spike waveforms are extracted ([[mn2tn_wav_()]]) which is centered at the peak site, and coincident weaker spikes are removed ([[spikeMerge_()]]. Features are extracted from given spike waveforms ([[trWav2Fet_()]]) according to the specified feature ([[P]].[[vcFet]]). Default feature is [[P]].[[vcFet]]='[[gpca]]' with P.nPcPerChan=1, which is recommended for high-density probes such as Neuropixels probes. 
 
 # Syntax
 * [tnWav_spk_raw, tnWav_spk, trFet_spk, miSite_spk, viTime_spk, vnAmp_spk, vnThresh_site, fGpu] = wav2spk_(mnWav1, vrWav_mean1, P, viTime_spk, viSite_spk, mnWav1_pre, mnWav1_post)  
