@@ -8,7 +8,7 @@ Find turning points that exceed the threshold. If [[P]].[[nneigh_min_detect]]>0,
 # Input
 * `vrWav1`: filtered trace
 * `thresh1`: spike detection threshold (referenced from [[P]].[[vnThresh_site]]).
-* `nneigh_min`: Minimum nearest neighbors. If 1, at least left or right sample must pass the threshold. If 2, both left and right samples must pass the threshold (default: 0). 
+* `nneigh_min`: Minimum nearest neighbors. If 1, there must be at least two consecutive points below the threshold. If 2, there must be at least three consecutive points below the threshold (default: 0).
 
 # Output
 * `viSpk1`: Spike times (at the peak)
