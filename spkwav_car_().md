@@ -1,4 +1,4 @@
-Subtract local CAR from the spike waveform to reduce background spiking activities. Local CAR (common average referencing) signal is computed by averaging across the far half of the sites (within the green circle) from the peak site (`s1` in the figure). Spiking event is extracted for sites within [[P]].[[maxDist_site_spk_um]] (`r2` in the figure).
+Subtract local CAR from the spike waveform to reduce background spiking activities. Local CAR (common average referencing) signal is computed by averaging the far half of the sites (within the green circle) from the peak site (`s1` in the figure). Note that spiking event is extracted for sites within [[P]].[[maxDist_site_spk_um]] (`r2` in the figure).
 
 !["jrc gui"](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
