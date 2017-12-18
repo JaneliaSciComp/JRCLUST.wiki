@@ -19,4 +19,4 @@ Returns event waveforms from raw and filtered traces for given spike times ([[vi
     * [[spkwav_car_()]]: performs local common average reference to find the shifted spike time if [[P]].[[fRealign_spk]]==1 
 
 # See also
-[[wav2spk_()]], [[detect()_]]
+[[wav2spk_()]], [[detect_()]]
