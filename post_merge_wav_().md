@@ -16,4 +16,5 @@ Apply automated merging based on the waveform similarity. Called by [[post_merge
 * [[S_clu_wavcor_()]]: Compute the correlations between physically adjacent units ([[P]].[[maxDist_site_merge_um]]) using the mean unit waveforms
 * [[S_clu_wavcor_merge_()]]: Repeat merging based on the waveform correlations up to [[P]].[[nRepeat_merge]] times
 
-See also: [[post_merge_()]]
+# See also
+[[post_merge_()]]
