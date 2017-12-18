@@ -1,4 +1,6 @@
-Subtract local CAR from the spike waveform to reduce background spiking activities. Local CAR (common average referencing) signal is computed by averaging across the far half of the sites from the peak site.
+Subtract local CAR from the spike waveform to reduce background spiking activities. Local CAR (common average referencing) signal is computed by averaging across the far half of the sites from the peak site (`s1` in the figure below).
+
+!["jrc gui"](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
 # Syntax
 [trWav2, mrWav_ref] = spkwav_car_(trWav2, P, nSites_spk, viSite2_spk)
