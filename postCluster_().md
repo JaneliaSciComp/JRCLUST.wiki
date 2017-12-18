@@ -10,3 +10,6 @@ Identify potential cluster peaks by searching for outliers in the `rho` vs. `del
     * If [[P]].[[vcDetrend_postclu]] = 'local', detrend Rho-Delta plot for each site separately
     * If [[P]].[[vcDetrend_postclu]] = 'global', detrend Rho-Delta plot for all sites together
 * [[assign_clu_count_()]]: Assign cluster membership ([[S_clu]].[[viClu]]) for a list of cluster centers ([[S_clu]].[[icl]])
+
+# See also
+[[sort_()]]
