@@ -2,7 +2,7 @@
 
 Filter setting (string). Select one of the following option
 
-* 'ndiff': differentiation filter using P.[[nDiff_filt]] order.
+* 'ndiff': differentiation filter using P.[[nDiff_filt]] order. Convolves with [1,2,-2,-1] (performed by [[ndiff()_]]).
 * 'sgdiff': Savitzky-Golay differentiation filter using P.[[nDiff_filt]] order 
 * 'bandpass': Band-pass filter using filtfilt function (forward-backward). Infinite impulse response filter
     * P.[[freqLim]] sets the frequency limit in Hz. For example, [300, 6000] filters from 300-6000 Hz.
