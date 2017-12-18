@@ -2,4 +2,4 @@ Maximum radius (in micrometers) for extracting spike waveforms (`r2` in the figu
 
 
 # See also
-[[Parameters struct (P)]], [[maxDist_site_um]]
+[[maxDist_site_um]], [[P]]
