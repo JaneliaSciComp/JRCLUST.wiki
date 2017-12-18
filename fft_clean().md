@@ -15,3 +15,5 @@ The operation is skipped if P.[[fft_thresh]]==0.
 * power-frequency product is normalized by the [[MAD]] for each frequency bin.
 * Frequency-power product exceeding the threshold (P.[[fft_thresh]]) are set to 0.
 * Cleaned signal is transformed back to the time-domain signal (IFFT).
+
+![""](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/fft_clean_operation.png)
