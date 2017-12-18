@@ -1,6 +1,6 @@
-Adaptive notch filter which cleans narrow-band noise peaks that exceeds a user-specified threshold (P.[[fft_thresh]]; unit: [[MAD]]). 
+Adaptive notch filter which cleans narrow-band noise peaks that exceeds a user-specified threshold (P.[[fft_thresh]]; unit: [[MAD]]). Power (p) vs. frequency (f) plot is detrended by plotting p*f vs. frequency and applying [[MAD]] normalization for each frequency bins. The number of frequency bins are controlled by `nbins` input variable (default: 20).  The figure below shows the original (left) and detrended (right) plots. Red indicates FFT coefficients that exceed threshold or points that are within 3 samples (`nw`) from the outlier points.
 
-The operation is skipped if P.[[fft_thresh]]==0.
+This operation is skipped if [[P]].[[fft_thresh]]==0.
 
 # Syntax
 * mr1 = fft_clean(mr, thresh, nbins)
