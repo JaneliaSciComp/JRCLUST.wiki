@@ -16,4 +16,5 @@ Detect spikes from each site and group multiple detected spikes according to the
 
 # Operations
 * [[spikeDetectSingle_fast_()]]: Perform spike detection independently for each channel based on threshold crossing of turning points. The operation is performed on GPU if available.
-* [[spikeMerge_()]]: Removes redundant spikes detected if there are larger spikes within a spatiotemporal window ([[P]].[[spkRefrac_ms]], [[P]].[[maxDist_site_um]]). Multiple CPU cores are used to process multiple channels in parallel. 
+* [[spikeMerge_()]]: Removes coincident spikes if there are larger spikes within the time range ([[P]].[[spkRefrac_ms]]) and spatial range ([[P]].[[maxDist_site_um]]). 
+    * [[spikeMerge_single_()]]: Perform the merge operation for each channel in parallel using multiple CPU cores.
