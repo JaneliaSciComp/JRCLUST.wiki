@@ -1,3 +1,3 @@
-dimension of spike features.  [[nFeatures]] x [[nPositions]] x nSpikes.
+## [[Master struct (S0)]]
 
-see also: [[Master struct (S0)]]
+dimension of spike features.  [[nFeatures]] x [[nPositions]] x nSpikes.
