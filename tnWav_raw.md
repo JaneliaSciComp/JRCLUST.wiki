@@ -1,4 +1,4 @@
-## Global variable
+[[## Global variable]]
 
 Raw spike waveforms
 
