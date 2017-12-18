@@ -28,4 +28,5 @@
 [[Parameters struct (P)]]  
 [[Cluster struct (S_clu)]]  
 [[Variable naming convention]]
+[[Global variable]]
 ***
