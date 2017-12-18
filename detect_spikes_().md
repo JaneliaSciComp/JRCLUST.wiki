@@ -1,4 +1,6 @@
-Detect spikes from each site and group multiple detected spikes according to the spatiotemporal limits. Redundant spike detection will be removed if there exists larger spikes within temporal ([[P]].[[spkRefrac_ms]]) and spatial range ([[P]].[[maxDist_site_um]]).
+Detect spikes from each site and group coincident spikes (within time range [[P]].[[spkRefrac_ms]]) from nearby sites (within spatial range [[P]].[[maxDist_site_um]]). Redundant spike detection will be removed if there exists larger spikes within the spatiotemporal range.
+
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_merge.png)
 
 # Syntax
 * [viTime_spk, vrAmp_spk, viSite_spk] = detect_spikes_(mnWav3, vnThresh_site, vlKeep_ref, P)
