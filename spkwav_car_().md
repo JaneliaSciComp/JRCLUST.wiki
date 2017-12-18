@@ -16,3 +16,6 @@ Subtract local CAR from the spike waveform to reduce background spiking activiti
 # Operations
 * Perform the operation only if [[P]].[[vcSpkRef]] == 'nmean' (nearest mean). Do not subtract [[LCAR]] otherwise.
 * Compute LCAR by averaging far half of the sites from the peak site for each spiking event.
+
+# See also
+[[trWav2fet_()]]
