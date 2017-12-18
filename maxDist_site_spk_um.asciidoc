@@ -1,6 +1,6 @@
 Maximum radius (in micrometers) for extracting spike waveforms (`r2` in the figure). Used if maxSite=[] and nSites_ref=[]
 
-!["jrc gui"](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
+![""](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
 # See also
 [[Parameters struct (P)]], [[maxDist_site_um]]
