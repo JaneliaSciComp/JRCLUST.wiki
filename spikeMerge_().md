@@ -1,4 +1,6 @@
-Only keep the peak spikes by removing weak spikes that occur within the spatiotemporal limits set by [[P]].[[spkRefrac_ms]] and [[P]].[[maxDist_site_um]].
+Preserve only the peak spikes by removing smaller concurrent spikes that occur within the time range ([[P]].[[spkRefrac_ms]]) and spatial range ([[P]].[[maxDist_site_um]], `r1` in the figure).
+
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
 # Syntax
 * [viSpk, vrSpk, viSite] = spikeMerge_(cviSpk, cvrSpk, P)
