@@ -4,4 +4,9 @@ DPCLUS algorithm computes the density and distance parameters for each event usi
 
 ![](http://eric-yuan.me/wp-content/uploads/2014/06/1111.png)
 
+JRCLUST extracts the density peaks by detrending the rho-delta plot [[detrend_local_()]] and applying the density threshold ([[P]][[rho1_cut]]) and distance threshold ([[P]].[[delta1_cut]]). 
+
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/rho_delta_plot.png)
+
+
 See also: [[sort_()]]
