@@ -3,7 +3,8 @@
 Filter setting (string). Select one of the following option
 
 * 'ndiff': differentiation filter using P.[[nDiff_filt]] order. 
-    * Convolves with [1,2,-2,-1] if nDiff_filt==2
+    * Convolves with [1,2,-2,-1] if [[nDiff_filt]]==2
+    * Convolves with [1,1,2,-2,-1,-1] if [[nDiff_filt]]==3
     * Performed by [[ndiff()_]].
 * 'sgdiff': Savitzky-Golay differentiation filter using P.[[nDiff_filt]] order 
 * 'bandpass': Band-pass filter using filtfilt function (forward-backward). Infinite impulse response filter
