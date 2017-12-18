@@ -13,4 +13,5 @@ Find turning points that exceed the threshold. If [[P]].[[nneigh_min_detect]]>0,
 # Output
 * `viSpk1`: Spike times (at the peak)
 
-See also: [[detect_spikes_()]], [[spikeDetectSingle_fast_()]], [[nneigh_min_detect]]
+# See also
+[[detect_spikes_()]], [[spikeDetectSingle_fast_()]], [[nneigh_min_detect]]
