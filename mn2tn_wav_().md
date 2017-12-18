@@ -1,4 +1,4 @@
-Returns spike waveforms from raw and filtered traces for given spike times ([[viTime_spk]]) and sites ([[viSite_spk]]).  Spike duration is specified in [[P]].[[spkLim_ms]] centered at the negative (or positive) peak. Neighboring sites are included within a fixed radius ([[P]].[[maxDist_site_spk_um]], `r2` in the figure).
+Returns event waveforms from raw and filtered traces for given spike times ([[viTime_spk]]) and sites ([[viSite_spk]]).  Spike duration is specified in [[P]].[[spkLim_ms]] centered at the negative (or positive) peak. Neighboring sites are included within a fixed radius ([[P]].[[maxDist_site_spk_um]], `r2` in the figure).
 
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
