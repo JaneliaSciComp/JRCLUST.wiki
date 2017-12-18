@@ -72,23 +72,23 @@
 ## Spike detection and grouping (run "jrc spikesort" after change)
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| qqFactor | 5 | Spike detection thresold (Threshold = qqFactor*S, S = med(x-med(x))/.6745). (RQ Quiroga'04) |
+| [[qqFactor]] | 5 | Spike detection thresold (Threshold = qqFactor*S, S = med(x-med(x))/.6745). (RQ Quiroga'04) |
 | qqSample | 4 | Median subsample factor (1 every n) |
 | spkThresh_uV | [] | Manual threshold (applies to all channels) |
 | spkThresh_max_uV | [] | maximum absolute amp. allowed |
 | spkLim_ms | [-.25, .75] | Time range to capture the filtered spike waveforms |
 | spkLim_raw_ms | [] | Raw spike waveform range, setting to [] will use spkLim_ms |
-| maxSite | [] | Max number of sites (nSpikes_spk = 1+2*maxSite-nSite_ref), nSpikes_spk*nFet_spk<=30 |
-| spkRefrac_ms | .25 | Detection refractory period in milliseconds |
+| [[maxSite]] | [] | Max number of sites (nSpikes_spk = 1+2*maxSite-nSite_ref), nSpikes_spk*nFet_spk<=30 |
+| [[spkRefrac_ms]] | .25 | Detection refractory period in milliseconds |
 | vcSpatialFilter | 'none' | Spatial filter for detection {'mean', 'imec2', 'subtract', 'csd'} |
 | fSaveEvt | 1 | Flag to save event file |
 | fDetectBipolar | 0 | bipolar amplitude detection (0 means negative) |
 | fSaveRawSpk | 0 | Save spike detected per site (saves minimum peak) |
-| blank_thresh | [] | reject spikes exceeding the channel mean after filtering (MAD unit), ignored if [] or 0 |
-| blank_period_ms | 5 | (miliseconds) Duration of blanking when the common mean exceeds a threhold (blank_thresh) |
-| nneigh_min_detect | 0 | Min. number of neighbors near the spike below threshold. choose between [0,1,2] |
-| maxDist_site_um | 50 | Radius of spike event merging. Keep spikes that has most negative peaks within x um radius. |
-| maxDist_site_spk_um | 70;   % Max. radius for extracting waveforms. Used if maxSite=[] and nSites_ref=[] |
+| [[blank_thresh]] | [] | reject spikes exceeding the channel mean after filtering (MAD unit), ignored if [] or 0 |
+| [[blank_period_ms]] | 5 | (miliseconds) Duration of blanking when the common mean exceeds a threhold (blank_thresh) |
+| [[nneigh_min_detect]] | 0 | Min. number of neighbors near the spike below threshold. choose between [0,1,2] |
+| [[maxDist_site_um]] | 50 | Radius of spike event merging. Keep spikes that has most negative peaks within x um radius. |
+| [[maxDist_site_spk_um]] | 70;   % Max. radius for extracting waveforms. Used if maxSite=[] and nSites_ref=[] |
 
 ## Feature extraction (run "jrc spikesort" after change)
 | Name | Default Value | Description |
