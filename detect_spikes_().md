@@ -18,3 +18,6 @@ Detect spikes from each site and group multiple detected spikes according to the
 * [[spikeDetectSingle_fast_()]]: Perform spike detection independently for each channel based on threshold crossing of turning points. The operation is performed on GPU if available.
 * [[spikeMerge_()]]: Removes coincident spikes if there are larger spikes within the time range ([[P]].[[spkRefrac_ms]]) and spatial range ([[P]].[[maxDist_site_um]]). 
     * [[spikeMerge_single_()]]: Perform the merge operation for each channel in parallel using multiple CPU cores.
+
+# See also
+[[wav2spk_()]], [[file2spk_()]], [[detect_()]]
