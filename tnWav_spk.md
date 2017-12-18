@@ -1,3 +1,5 @@
+[[## Global variable]]
+
 Filtered spike waveforms
 
 * Dimension: nSamples_wav x [[nSites_spk]] x [[nSpikes]]
