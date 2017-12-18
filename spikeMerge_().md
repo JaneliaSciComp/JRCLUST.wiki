@@ -15,3 +15,6 @@ Only keep the peak spikes by removing weak spikes that occur within the spatiote
 
 # Operations
 * [[spikeMerge_single_()]]: Apply spike merging for each site in parallel using multiple CPU cores
+
+# See also
+[[detect_spikes_()]], [[detect_()]]
