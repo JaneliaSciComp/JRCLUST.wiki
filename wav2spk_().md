@@ -33,3 +33,6 @@ Spike waveforms are extracted ([[mn2tn_wav_()]]) which is centered at the peak s
     * [[spikeMerge_()]]: Merge spikes detected at multiple neighboring sites using multiple CPU cores. [[P]].[[spkRefrac_ms]] and [[P]].[[maxDist_site_um]] parameters define the spatiotemporal limit. If larger spikes are detected within the limit, weaker spikes are removed.
 * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
 * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see P.vcFet)
+
+# See also
+[[file2spk_()]], [[detect_()]]
