@@ -10,4 +10,4 @@ Raw spike waveforms
 * nSites_spk = 1 + [[P]].maxSite * 2
 
 # See also
-[[mn2tn_wav_spk2_()]]
+[[_spkraw.jrc]]
