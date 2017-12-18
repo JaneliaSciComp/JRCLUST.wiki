@@ -25,4 +25,4 @@ After distances are computed, `rho` is computed for each event by counting the n
     * [[cuda_delta_()]]: Calculate `delta` (nearest distance) and nearest neighbor having a greater `rho` for `n1` spikes
 
 # See also
-[[sort_()]]
+[[sort_()]], [[fet2clu_()]]
