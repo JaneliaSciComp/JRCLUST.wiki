@@ -20,3 +20,6 @@ Extract clustering features from given spike waveforms (`tnWav1_spk`) according 
 * [[spkwav_car_()]]: Subtract local CAR from the spike waveforms. Local reference is selected by averaging the outer half of the sites. Total number of sites per spiking event is `nSites_spk`, which includes neighboring sites within [[P]].[[maxDist_site_spk_um]] (default:75) from the peak site. Total number of sites used for feature extraction is `nSites_fet`, which includes neighboring sites within [[P]].[[maxDist_site_um]] (default:50).
 * Feature extraction according to the specified option ([[P]].[[vcFet]])
     * If [[P]].[[fInterp_fet]]==1 and [[P]].[[vcFet]]=={'pca', 'gpca', 'fpca'}, pca projection is performed after interpolating the waveform by 2x.
+
+# See also
+[[wav2spk_()]], [[detect_()]]
