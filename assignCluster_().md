@@ -12,3 +12,6 @@ Assigns cluster membership by copying the cluster index of the nearest neighbors
 # Output
 * `viClu`: cluster numbers
 * `icl`: changed only when icl==[], set to the highest `rho` event
+
+# See also
+[[assign_clu_count_()]], [[postCluster_()]]
