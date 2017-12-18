@@ -1,4 +1,6 @@
-Merge spikes for a given channel by keeping only the local extrema within the spatiotemporal limits set by [[P]].[[spkRefrac_ms]] and [[P]].[[maxDist_site_um]].
+For a given channel, remove spikes if there are larger coincident spikes (peaks within [[P]].[[spkRefrac_ms]]) occurring within the radius [[P]].[[maxDist_site_um]] (`r1` in the figure).
+
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
 # Syntax
 * [viSpkA, vrSpkA, viSiteA] = spikeMerge_single_(viSpk, vrSpk, viSite, iSite, P)
