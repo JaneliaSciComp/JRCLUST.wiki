@@ -27,6 +27,6 @@
 [[Master struct (S0)]]  
 [[Parameters struct (P)]]  
 [[Cluster struct (S_clu)]]  
-[[Variable naming convention]]  
 [[Global variable]]
+[[Variable naming convention]]  
 ***
