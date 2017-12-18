@@ -18,3 +18,6 @@ Performs filtering using [[P]].[[vcFilter]] setting, and global common average r
 # Operations
 * Filter according to the filter setting ([[P]].[[vcFilter]])  
 * [[wav_car_()]]: Calculate and subtract the [[common average reference]]) if [[P]].[[vcCommonRef]] == 'mean'. Skipped if [[vcCommonRef]] == 'none'.
+
+# See also
+[[wav2spk_()]], [[detect_()]]
