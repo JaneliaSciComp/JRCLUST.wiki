@@ -3,26 +3,26 @@ Performs filtering, common-average-referencing (CAR), spike detection, waveform 
 Spike waveforms are extracted ([[mn2tn_wav_()]]) which is centered at the peak site, and coincident weaker spikes are removed ([[spikeMerge_()]]. Features are extracted from given spike waveforms ([[trWav2Fet_()]]) according to the specified feature ([[P]].[[vcFet]]). Default feature is [[P]].[[vcFet]]='[[gpca]]' with P.nPcPerChan=1, which is recommended for high-density probes such as Neuropixels probes. 
 
 # Syntax
-* [tnWav_spk_raw, tnWav_spk, trFet_spk, miSite_spk, viTime_spk, vnAmp_spk, vnThresh_site, fGpu] = wav2spk_(mnWav1, vrWav_mean1, P, viTime_spk, viSite_spk, mnWav1_pre, mnWav1_post)  
+* [[[tnWav_raw]], [[tnWav_spk]], [[trFet_spk]], `miSite_spk`, `viTime_spk`, `vnAmp_spk`, `vnThresh_site`, `fGpu`] = wav2spk_(`mnWav1`, `vrWav_mean1`, [[P]], [[viTime_spk]], [[viSite_spk]], `mnWav1_pre`, `mnWav1_post`)  
 
 # Input
-* mnWav1: Raw recording traces (nSamples_load x nSites: int16)
-* vrWav_mean1: Averaged raw trace across all recording sites (unused, default: [])
-* P: [[Parameters struct (P)]]
+* `mnWav1`: Raw recording traces (nSamples_load x nSites: int16)
+* `vrWav_mean1`: Averaged raw trace across all recording sites (unused, default: [])
+* [[P]]: [[Parameters struct (P)]]
 * [[viTime_spk]]: Optional spike peak timing, used for importing spiking data from previous sorting output (default: [])
 * [[viSite_spk]]: Optional spike center sites, used for importing spiking data from previous sorting output (default: [])
-* mnWav1_pre: Raw traces preceding the current block (mnWav1), used for edge-safe filtering operation 
-* mnWav1_post: Raw traces following the current block (mnWav1), used for edge-safe filtering operation 
+* `mnWav1_pre`: Raw traces preceding the current block (mnWav1), used for edge-safe filtering operation 
+* `mnWav1_post`: Raw traces following the current block (mnWav1), used for edge-safe filtering operation 
 
 # Output
-* tnWav_spk_raw: raw spike waveforms  
-* tnWav_spk: filtered spike waveforms  
-* trFet_spk: spike features  
-* miSite_spk: sites centered at the (nPositions x nSpikes: int32)  
-* viTime_spk: spike time  
-* vnAmp_spk: peak spike amplitude at the peak site  
-* vnThresh_site: spike detection threshold per site (nSites x 1: int16)  
-* fGpu: flag for GPU usage. 0 if GPU use is disabled or failed.  
+* [[tnWav_raw]]: raw spike waveforms  
+* [[tnWav_spk]]: filtered spike waveforms  
+* [[trFet_spk]]: spike features  
+* `miSite_spk`: sites centered at the (nPositions x nSpikes: int32)  
+* [[viTime_spk]]: spike time  
+* `vnAmp_spk: peak spike amplitude at the peak site  
+* [[vnThresh_site]]: spike detection threshold per site (nSites x 1: int16)  
+* `fGpu`: flag for GPU usage. 0 if GPU use is disabled or failed.  
 
 # Operations performed
 * [[fft_clean()]]: Perform adaptive notch filter in the frequency domain if P.[[fft_thresh] > 0.
