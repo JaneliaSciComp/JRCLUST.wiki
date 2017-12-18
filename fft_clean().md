@@ -17,3 +17,6 @@ This operation is skipped if [[P]].[[fft_thresh]]==0.
 * Cleaned signal is transformed back to the time-domain signal (IFFT).
 
 ![""](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/fft_clean_operation.png)
+
+# See also
+[[detect_()]], [[wav2spk_()]]
