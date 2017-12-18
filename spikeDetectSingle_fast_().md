@@ -2,6 +2,8 @@ Detect spikes from a given channel by searching for turning points that exceed a
   
 If [[P]].[[nneigh_min_detect]]>0, spikes must have multiple consecutive samples exceeding the threshold. For example, [[P]].[[nneigh_min_detect]]==1 requires two samples to exceed the threshold and [[P]].[[nneigh_min_detect]]==2 requires three samples to exceed the threshold value.
 
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/nneigh_min_detect.png)
+
 # Syntax
  [viSpk1, vrSpk1, thresh1] = spikeDetectSingle_fast_(vrWav1, P, thresh1)
 
