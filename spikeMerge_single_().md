@@ -1,4 +1,4 @@
-For a given channel, remove spikes if there are larger coincident spikes (peaks within [[P]].[[spkRefrac_ms]]) occurring within the radius [[P]].[[maxDist_site_um]] (`r1` in the figure).
+For a given channel, remove spikes if there are other larger spikes occurring within time range ([[P]].[[spkRefrac_ms]]) and within the radius [[P]].[[maxDist_site_um]] (`r1` in the figure).
 
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
