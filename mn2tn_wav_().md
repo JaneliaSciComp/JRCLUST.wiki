@@ -16,6 +16,7 @@ Returns event waveforms from raw and filtered traces for given spike times ([[vi
 * [[tnWav_raw]]: Raw spike waveforms ([[nSamples_spk]] x [[nSites_spk]] x nSpikes: int16)
 * [[tnWav_spk]]: Filtered spike waveforms (nSamples_spk x nSites_spk x nSpikes: int16)
 * [[viTime_spk]]: Shifted spike times only if [[P]].[[fRealign_spk]]==1. Disabled by default.
+    * [[spkwav_car_()]]: performs local common average reference to find the shifted spike time if [[P]].[[fRealign_spk]]==1 
 
 # See also
 [[wav2spk_()]], [[detect()_]]
