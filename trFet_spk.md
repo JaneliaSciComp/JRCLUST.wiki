@@ -1,4 +1,4 @@
-[[## Global variable]]
+## [[Global variable]]
 
 * Feature for each spike
 * Format: single, nFeatures x nProj x nSpikes
