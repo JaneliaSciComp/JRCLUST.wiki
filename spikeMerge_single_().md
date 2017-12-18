@@ -3,19 +3,19 @@ For a given channel, remove spikes if there are other larger spikes occurring wi
 ![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
 
 # Syntax
-* [viSpkA, vrSpkA, viSiteA] = spikeMerge_single_(viSpk, vrSpk, viSite, iSite, P)
+* [`viSpkA`, `vrSpkA`, `viSiteA`] = spikeMerge_single_(`viSpk`, `vrSpk`, `viSite`, `iSite`, [[P]])
 
 # Input
-* viSpk: Spike times
-* vrSpk: Spike amplitudes
-* viSite: Spike sites
-* iSite: Site to perform merging
-* P: [[Parameters struct (P)]]
+* `viSpk`: Spike times
+* `vrSpk`: Spike amplitudes
+* `viSite`: Spike sites
+* `iSite`: Site to perform merging
+* [[P]]: [[Parameters struct (P)]]
 
 # Output
-* viSpkA: Peak spike times
-* vrSpkA: Peak spike amplitudes
-* viSiteA: Peak spike times
+* `viSpkA`: Peak spike times
+* `vrSpkA`: Peak spike amplitudes
+* `viSiteA`: Peak spike times
 
 # Operations
 * For each spike
