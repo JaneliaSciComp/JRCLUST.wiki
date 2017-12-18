@@ -19,3 +19,6 @@ If [[P]].[[nneigh_min_detect]]>0, spikes must have multiple consecutive samples 
 
 # Operation
 * [[find_peak_()]]: Find turning points (peak) that exceeds the threshold. Negative peaks are detected if [[P]].[[fDetectBipolar]]==0, otherwise both peaks are detected.
+
+# See also
+[[detect_()]]
