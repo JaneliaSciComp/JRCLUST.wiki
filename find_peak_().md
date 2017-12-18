@@ -1,4 +1,4 @@
-Find turning points that exceed the threshold. If [[P]].[[nneigh_min]]>0, the number of consecutive points below the threshold must be greater than one. For example, the figure below has three consecutive points below the threshold thus it will be detected if [[P]].[[nneigh_min]]=1 or 2. This is turned off by default ([[P]].[[nneigh_min_detect]] = 0).
+Find turning points that exceed the threshold. If [[P]].[[nneigh_min_detect]]>0, the number of consecutive points below the threshold must be greater than one. For example, the figure below has three consecutive points below the threshold thus it will be detected if [[P]].[[nneigh_min_detect]]=1 or 2. This is turned off by default ([[P]].[[nneigh_min_detect]] = 0).
 
 # Syntax
 * `viSpk1` = find_peak_(`vrWav1`, `thresh1`, `nneigh_min`)
@@ -11,4 +11,4 @@ Find turning points that exceed the threshold. If [[P]].[[nneigh_min]]>0, the nu
 # Output
 * `viSpk1`: Spike times (at the peak)
 
-See also: [[detect_spikes_()]], [[spikeDetectSingle_fast_()]]
+See also: [[detect_spikes_()]], [[spikeDetectSingle_fast_()]], [[nneigh_min_detect]]
