@@ -1,4 +1,6 @@
-Returns spike waveforms from raw and filtered traces for given spike times ([[viTime_spk]]) and sites ([[viSite_spk]]).  Spike duration is specified in [[P]].[[spkLim_ms]] centered at the negative (or positive) peak.
+Returns spike waveforms from raw and filtered traces for given spike times ([[viTime_spk]]) and sites ([[viSite_spk]]).  Spike duration is specified in [[P]].[[spkLim_ms]] centered at the negative (or positive) peak. Neighboring sites are included within a fixed radius ([[P]].[[maxSite_merge_spk_um]], `r2` in the figure).
+
+![](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_merge.png)
 
 # Syntax
 * [tnWav_raw, tnWav_spk, viTime_spk] = mn2tn_wav_(mnWav_raw, mnWav_spk, viSite_spk, viTime_spk, P)
