@@ -1,4 +1,4 @@
-Performs filtering using [[P]].[[vcFilter]] setting, and common average referencing (CAR) using [[P]].[[vcCommonRef]] setting.
+Performs filtering using [[P]].[[vcFilter]] setting, and global common average referencing (CAR) using [[P]].[[vcCommonRef]] setting. Note that local CAR is performed by [[spkwav_car_()_]] after spiking event detection. 
 
 # Syntax
 * [mnWav2, vnWav2_mean] = filt_car_(mnWav2, [[P]])
