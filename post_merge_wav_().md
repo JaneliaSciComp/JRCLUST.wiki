@@ -1,4 +1,4 @@
-Apply automated merging based on the waveform similarity. Called by [[post_merge_()]].
+Merge clusters automatically based on their averaged waveform similarity (computed by [[S_clu_wavcor_()]].
 
 # Syntax
 * [[S_clu]] = post_merge_wav_([[S_clu]], nRepeat_merge, [[P]])
