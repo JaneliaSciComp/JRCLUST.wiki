@@ -1,3 +1,5 @@
+## [[Parameters struct (P)]]
+
 Filter setting (string). Select one of the following option
 
 * 'ndiff': differentiation filter using P.[[nDiff_filt]] order.
