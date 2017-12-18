@@ -35,6 +35,8 @@ For more information, please see below:
         * [[mn2tn_wav_()]]: Extract spike waveforms from a list of specified site (viSite_spk) and time (viTime_spk)
         * [[trWav2fet_()]]: Extract spike features from the supplied spike waveforms (see [[P]].[[vcFet]])
 
+![""](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
+
 # [[sort_()]]: cluster features and merge based on waveform similarities
 * sort spikes using the features ([[fet2clu_()]]), and automatically merge similar clusters using waveform similarities ([[post_merge_()]]).
 * Output of the clustering is stored as "S_clu" struct in the master struct ([[S0]]), which is saved to ([[_jrc.mat]]).
@@ -49,6 +51,8 @@ For more information, please see below:
         * [[post_merge_wav_()]]: Apply automated merging based on the waveform similarity
         * [[S_clu_position_()]]: Compute cluster positions by computing the center of mass
         * [[S_clu_quality_()]]: Compute the cluster quality scores
+
+![""](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/rho_delta_plot.png)
 
 # [[manual_()]]: manual spike sorting GUI
 * Manual verification and correction can be carried out using GUI tool ("manual" command, see [[manual_()]]). The GUI tool is comprised of nine linked views that are interactively updated by user actions. 
