@@ -1,6 +1,1 @@
-Maximum radius (in micrometers)
-
 !["a"](https://github.com/JaneliaSciComp/JRCLUST/blob/master/img/event_group.png)
-
-# See also
-[[maxDist_site_um]], [[P]]
