@@ -22,7 +22,7 @@
 [[Probe file]]  
 [[Batch file]]  
 [[Supported recording format]]  
-[[User configuration file]]
+[[User configuration file]]  
 [[Combining multiple files]]
 ***
 [[Master struct (S0)]]  
