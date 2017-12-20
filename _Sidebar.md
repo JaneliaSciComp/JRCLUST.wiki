@@ -23,7 +23,8 @@
 [[Batch file]]  
 [[Supported recording format]]  
 [[User configuration file]]  
-[[Combining multiple files]]
+[[Combining multiple files]]  
+[[Generating trial files]]
 ***
 [[Master struct (S0)]]  
 [[Parameters struct (P)]]  
