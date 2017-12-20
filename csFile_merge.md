@@ -1,4 +1,4 @@
-## [[Parameters struct (P0)]]
+## [[Parameters struct (P)]]
 
 This parameter is set if you would like to sort multiple recordings. This field is either set automatically using `makeprm` command or manually.
 
