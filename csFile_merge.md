@@ -1,6 +1,6 @@
 ## [[Parameters struct (P)]]
 
-This parameter is set if you would like to sort multiple recordings. This field is either set automatically using `makeprm` command or manually.
+`csFile_merge` parameter needs to be set if you would like to sort multiple recordings. This field is either set automatically using [[makeprm|Combining-multiple-files]] command or this could be set manually.
 
 If you want to set manually, you can do it in three ways
 
