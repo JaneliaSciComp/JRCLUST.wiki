@@ -1,4 +1,4 @@
-This struct is saved in [[_jrc.mat]]. If .prm file is `sample_sample.prm` the output file is `sample_sample_jrc.mat.
+This struct is saved in `[[_jrc.mat]]`. If .prm file is `sample_sample.prm` the output file is `sample_sample_jrc.mat.
 
 
 | Name | Content | Data format |
