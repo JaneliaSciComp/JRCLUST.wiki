@@ -6,6 +6,7 @@ maxSite=1.5;           % Total number of sites per spike event is 1+2*maxSite in
 nSites_ref = 0;        % no reference sites available for tetrodes
 vcSpkRef = 'none';     % turn off local CAR subtraction
 fSpatialMask_clu = 0;  % this is the default option and should be turned off for tetrodes
+nPcPerChan = 2;        % Number of PC per chan. Default is 1 but tetrodes may need more temporal features due to limited number of channels per event group.
 ```
 
 # [[Probe file|Probe file]]
