@@ -10,7 +10,12 @@ fSpatialMask_clu = 0;  % this is the default option and should be turned off for
 
 # [[Probe file|Probe file]]
 * For a recording containing two tetrodes, where tetrode 1 contains channels 1..4 and tetrode 2 contains channels 5..8
+* see `/prb/tetrodes.prb` in JRCLUST folder for an example configuration for four tetrodes.
 ```
-channels = 1:8
-shanks = [1 1 1 1, 2 2 2 2]
+channels = 1:8;                      % 8 channels mapped to sites
+shanks = [1 1 1 1, 2 2 2 2];         % group channels by tetrode group (treated as separate shanks)
+geometry = [0 25 0 25 0 25 0 25; 0 0 25 25 100 100 125 125]';   % (8 x 2 matrix, fist col.: x pos (um), second col.: y pos (um)
+
+pad = [12 12];  % site pad dimension for visualization (w x h (um))
+um_per_pix = 25;   % grid spacing (for visualization)
 ```
