@@ -6,6 +6,7 @@
 ***
 [[Command line interface]]  
 [[Requirements and Installation]]  
+[[Tetrodes sorting]]  
 ***
 [[Command listing]]  
 [[Code listing]]  
