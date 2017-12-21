@@ -1,0 +1,16 @@
+JRCLUST is optimized for high-density silicon probes, but you can sort tetrodes using following settings
+
+# [[Parameter file|Parameters struct (P)]]
+```
+maxSite=1.5;           % Total number of sites per spike event is 1+2*maxSite in JRCLUST
+nSites_ref = 0;        % no reference sites available for tetrodes
+vcSpkRef = 'none';     % turn off local CAR subtraction
+fSpatialMask_clu = 0;  % this is the default option and should be turned off for tetrodes
+```
+
+# [[Probe file|Probe file]]
+* For a recording containing two tetrodes, where tetrode 1 contains channels 1..4 and tetrode 2 contains channels 5..8
+```
+channels = 1:8
+shanks = [1 1 1 1, 2 2 2 2]
+```
