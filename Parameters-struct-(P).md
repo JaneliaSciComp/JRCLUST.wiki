@@ -116,7 +116,7 @@
 | delta1_cut | .6 | RL cluster: delta cut-off. Increasing this will produce less clusters. |
 | rho_cut | -2.5 | RL cluster: rho cut-off. Decreasing (more negative) this will produce more clusters. |
 | maxWavCor | .98 | merge if waveform correlation is greater than maxWavCor. |
-| min_count | 10 | Minimum cluster size (min_count will be set to 2*#features if lower). |
+| min_count | 30 | Minimum cluster size (min_count will be set to 2*#features if lower). |
 | nRepeat_merge | 10 | # of repeats for average unit raw waveform based merging |
 | vcDetrend_postclu | 'global' | 'none', 'hidehiko', 'global', 'local', 'logz' |
 | thresh_mad_clu | 7.5 | This sets the MAD score threshold to remove outlier spikes for each cluster. |
@@ -124,6 +124,7 @@
 | fDrift_merge | 1 | Compute multiple waveforms at three drift locations based on the spike position (CoM). |
 | nInterp_merge | 1 | Interpolation factor for the mean unit waveforms, set to 1 to disable |
 | maxDist_site_merge_um | 35 | Max. distance separation of the peak sites to consider merging |
+| spkLim_factor_merge | 1 | Waveform range for computing the correlation. spkLim_factor_merge <= spkLim_raw_factor_merge. circa v3.1.8 |
 
 ## Trial
 | Name | Default Value | Description |
