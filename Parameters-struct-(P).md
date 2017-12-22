@@ -64,7 +64,7 @@
 | vnFilter_user | [] | User-specified filter kernel. Used if vcFilter='user' is set.
 | fft_thresh | 0 | Automatically remove frequency outliers (unit:MAD, 10 recommended, 0 to disable). Verify by | running "jrc traces" and press "p" to view the power spectrum.
 | freqLimNotch | {} | Notch filter frequency range to exclude manually. {[start1, end1], [start2, | end2]}. Can be used in conjunction with fft_thresh.
-| vcCommonRef | 'mean' | common reference mode {'none', 'mean', 'median', 'whiten'}
+| [[vcCommonRef]] | 'mean' | common reference mode {'none', 'mean', 'median', 'whiten'}
 | viSiteZero | [] | Site# to ignore manually
 | nPad_filt | 100 | Number of samples to overlap between multiple loading (filter edge safe).
 | gain_boost | 1 | multiply the raw recording by this gain to boost uV per bit
@@ -79,7 +79,7 @@
 | spkThresh_max_uV | [] | maximum absolute amp. allowed |
 | spkLim_ms | [-.25, .75] | Time range to capture the filtered spike waveforms |
 | spkLim_raw_ms | [] | Raw spike waveform range, setting to [] will use spkLim_ms |
-| [[maxSite]] | [] | Max number of sites (nSpikes_spk = 1+2*maxSite-nSite_ref), nSpikes_spk*nFet_spk<=30 |
+| [[maxSite]] | [] | Auto-calculated by `maxDist_site_spk_um` if empty. `nSites_spk` = 1+2*`maxSite`-`nSite_ref`) |
 | [[spkRefrac_ms]] | .25 | Detection refractory period in milliseconds |
 | vcSpatialFilter | 'none' | Spatial filter for detection {'mean', 'imec2', 'subtract', 'csd'} |
 | fSaveEvt | 1 | Flag to save event file |
@@ -108,7 +108,7 @@
 | fRepeat_clu | 0 | Flag for whether to repeat clustering for the bottom half of the cluster amplitudes |
 | nThreads | 128 | number of GPU threads for clustering |
 | nC_max | 45 | (read-only) Set by the CUDA code. Maximum number of dimensions per event |
-| fSpatialMask_clu | 0 | Apply spatial mask calculated from the distances between sites to the peak site (half-scale: | P.maxDist_site_um). circa v3.1.10 |
+| fSpatialMask_clu | 0 | Apply spatial mask calculated from the distances between sites to the peak site (half-scale: P.maxDist_site_um). circa v3.1.10 |
 | min_sites_mask | 5 | Minimum number of sites to have to apply spatial mask. Used if fSpatialMask_clu==1. circa v3.1.10 |
 
 ## Post-cluster auto-merging parameters (run "jrc auto" after change)
@@ -130,8 +130,8 @@
 ## Trial
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| vcFile_trial | '' | .mat or .csv file containing timestamp in seconds unit. use any variable name. |
-| thresh_trial | [] | if empty use half between min max |
+| [[vcFile_trial]] | '' | .mat or .csv file containing timestamp in seconds unit. use any variable name. |
+| thresh_trial | [] | Threshold to detect trial event timing from the TTL pulse. If empty, half between min and max is used. |
 | tRefrac_trial | .001 | Trial timestamp refractory period (sec), disable duplicate events |
 | tlim_psth | [-1 5] | Time range to display PSTH (in seconds) |
 | tbin_psth | .01 | Time bin for the PSTH histogram (in seconds) |
