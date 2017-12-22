@@ -55,20 +55,20 @@
 ## Pre-processing (run "jrc spikesort" after change)
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| tlim_load | [] | Time range to load in sec (uses all time range if set to empty) |
-| vcFilter | 'sgdiff' | {'bandpass', 'sgdiff'} @TODO: sgdiff: Savitzky-Golay first order differentiation filter |
-| nDiff_filt | 2 | Differentiation filter for vcFilter='sgdiff', ignored otherwise. Set to [] to disable. 2n+1 samples used for centered differentiation |
-| freqLim | [300, 3000] | Frequency cut-off limit for vcFilter='bandpass', ignored otherwise. |
-| filtOrder | 3 | Bandpass filter order |
-| fEllip | 1 | Use Elliptic filter. set to 0 for Butterworth filter. Only valid for vcFilter='bandpass'. |
-| fft_thresh | 0 | Automatically remove frequency outliers (unit:MAD, 20 recommended, 0 to disable). Verify by running "jrc traces" and press "p" to view the power spectrum. |
-| freqLimNotch | {} | Notch filter frequency range to exclude manually. {[start1, end1], [start2, end2]}. Can be used in conjunction with fft_thresh. |
-| vcCommonRef | 'mean' | common reference mode {'none', 'mean'} %deprecated: 'nmean', 'median', 'none', 'holtzman', 
-'trimmean', 'tmean'} |
-| viSiteZero | [] | Site# to ignore manually |
-| nPad_filt | 100 | Number of samples to overlap between multiple loading (filter edge safe) |
-| gain_boost | 1 | multiply the raw recording by this gain to boost uV per bit |
-| thresh_corr_bad_site | [] | Automatically reject bad sites based on the max. correlation with neighboring sites using raw waveforms. Set to [] to disable |
+| tlim_load | [] | Time range to load in sec (uses all time range if set to empty)
+| vcFilter | 'ndiff' | Filter types: {'ndiff', 'sgdiff', 'bandpass', 'fir1', 'user', 'none'}
+| nDiff_filt | 2 | Differentiation filter for vcFilter='sgdiff', ignored otherwise. Set to [] to  disable. 2n+1 samples used for centered differentiation
+| freqLim | [300, 3000] | Frequency cut-off limit for vcFilter='bandpass', ignored otherwise. 
+| filtOrder | 3 | Bandpass filter order
+| fEllip | 1 | Use Elliptic filter. set to 0 for Butterworth filter. Only valid for vcFilter='bandpass'.
+| vnFilter_user | [] | User-specified filter kernel. Used if vcFilter='user' is set.
+| fft_thresh | 0 | Automatically remove frequency outliers (unit:MAD, 10 recommended, 0 to disable). Verify by | running "jrc traces" and press "p" to view the power spectrum.
+| freqLimNotch | {} | Notch filter frequency range to exclude manually. {[start1, end1], [start2, | end2]}. Can be used in conjunction with fft_thresh.
+| vcCommonRef | 'mean' | common reference mode {'none', 'mean', 'median', 'whiten'}
+| viSiteZero | [] | Site# to ignore manually
+| nPad_filt | 100 | Number of samples to overlap between multiple loading (filter edge safe).
+| gain_boost | 1 | multiply the raw recording by this gain to boost uV per bit
+| thresh_corr_bad_site | [] | Automatically reject bad sites based on the max. correlation with neighboring sites using raw waveforms. Set to [] to disable
 
 ## Spike detection and grouping (run "jrc spikesort" after change)
 | Name | Default Value | Description |
