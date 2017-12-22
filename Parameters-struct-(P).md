@@ -137,23 +137,30 @@
 | rateLim_psth | [] | range range in Hz |
 | vcFile_vid | '' | video file |
 | iChan_vid | [] | video sync channel, zero-based |
-| flim_vid | [] | used for video sync, video frame #
-| tlim_vid | [] | used for video sync, ephys time
-| vcFile_bonsai | '' | bonsai 5-column ontput (x,y are 2 and 3)
+| flim_vid | [] | used for video sync, video frame # |
+| tlim_vid | [] | used for video sync, ephys time |
+| vcFile_bonsai | '' | bonsai 5-column ontput (x,y are 2 and 3) |
 
 ## Firing rate estimation for unit
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| sRateHz_rate | 1000 | Resampling rate for the firing rate
-| filter_sec_rate | 2 | Time period to determine the firing rate
-| filter_shape_rate | 'triangle' | {'triangle', 'rectangle'} kernel shape for temporal averaging
+| sRateHz_rate | 1000 | Resampling rate for the firing rate |
+| filter_sec_rate | 2 | Time period to determine the firing rate |
+| filter_shape_rate | 'triangle' | {'triangle', 'rectangle'} kernel shape for temporal averaging |
 
 ## Aux channel
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| vcFile_aux | '' | Aux channel file
-| sRateHz_aux | [] | sampling rate for aux file
-| iChan_aux | [] | Aux channel # to correlate with the unit firing rate    
-| vcLabel_aux | '' | Label for the aux channel
-| vrScale_aux | 1 | Scale factor for the aux input
-| nClu_show_aux | 10 | Max # clusters to show for aux vs. firing rate correlation
+| vcFile_aux | '' | Aux channel file |
+| sRateHz_aux | [] | sampling rate for aux file |
+| iChan_aux | [] | Aux channel # to correlate with the unit firing rate |
+| vcLabel_aux | '' | Label for the aux channel |
+| vrScale_aux | 1 | Scale factor for the aux input |
+| nClu_show_aux | 10 | Max # clusters to show for aux vs. firing rate correlation |
+
+## LFP
+| Name | Default Value | Description |
+|--------------------|--------------------|--------------------|
+| vcFile_lfp | '' | LFP file |
+| sRateHz_lfp | 2500 | Target LFP sampling rate (Hz) |
+| nSkip_lfp | [] | downsample factor used to determine sRateHz_lfp if sRateHz_lfp==[] |
