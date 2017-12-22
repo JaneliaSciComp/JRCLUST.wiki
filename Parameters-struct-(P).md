@@ -12,7 +12,7 @@
 | nChans | 120 | # channels stored |
 | vcDataType | 'int16' | Raw data format. Choices: {'int16', 'uint16', 'int32', 'uint32', 'single', 'double'} |
 | sRateHz | 25000 | Sampling rate (Hz) |
-| uV_per_bit | 0.305176 | Bit scaling factor (uV/bit) |
+| [[uV_per_bit]] | 0.305176 | Bit scaling factor (uV/bit) |
 | fTranspose_bin | 1 | Set to 1 if the recording file is written in the channel order at different times |
 | fInverse_file | 0 | Set to 1 to flip the polarity of the signal |
 | header_offset | 0 | File header offset (in bytes). Set to 0 if there is header info (e.g. WHISPER format) |
