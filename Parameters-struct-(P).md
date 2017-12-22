@@ -4,7 +4,7 @@
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
 | vcFile | '' | Raw recording file path (leave empty if multiple files are sorted together) |
-| csFile_merge | {} | List of recording files to merge (leave empty if single file is used) |
+| [[csFile_merge]] | {} | List of recording files to merge (leave empty if single file is used) |
 | sort_file_merge | 1 | Sort files by the 0: alphabetical order, 1: metafile, 2: file created time, 3: file modified time, 4: numerical order in the file names |
 | vcFile_prm | '' | Current parameter file path (.prm) if set empty |
 | template_file | '' | Template parameter file path (.prm). Parameters in this file override the default parameter file (default.prm), but get overridden is by the parameter file. |
