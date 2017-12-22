@@ -28,6 +28,7 @@
 | MAX_BYTES_LOAD | [] | Default memory loading block size (bytes) |
 | MAX_LOAD_SEC | [] | Maximum loading duration (seconds). This overrides "MAX_BYTES_LOAD". |
 | MAX_LOG | 10 | Maximum number of histories to track for 'manual' GUI |
+| nSamples_gpu | 250000 | Number of samples to process in GPU at a time. Reduce this number if GPU crashes for high-channel arrays |
 | vcFile_thresh | '' | Name of .mat file taht stores the spike detection threshold in 'vnThresh_site' variable. Created by 'preview' GUI |
 | sec_per_load_preview | 1 | Recording duration (sec) per continuous segment to preview |
 | nLoads_max_preview | 30 | Number of time segments to load for preview |
