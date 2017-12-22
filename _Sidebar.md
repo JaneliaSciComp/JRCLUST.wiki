@@ -30,6 +30,6 @@
 [[Master struct (S0)]]  
 [[Parameters struct (P)]]  
 [[Cluster struct (S_clu)]]  
-[[Global variable]]  
+[[Global variables]]  
 [[Variable naming convention]]  
 ***
