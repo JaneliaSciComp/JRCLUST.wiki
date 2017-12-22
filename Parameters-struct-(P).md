@@ -88,7 +88,7 @@
 | [[blank_period_ms]] | 5 | (miliseconds) Duration of blanking when the common mean exceeds a threhold (blank_thresh) |
 | [[nneigh_min_detect]] | 0 | Min. number of neighbors near the spike below threshold. choose between [0,1,2] |
 | [[maxDist_site_um]] | 50 | Radius of spike event merging. Keep spikes that has most negative peaks within x um radius. |
-| [[maxDist_site_spk_um]] | 70;   % Max. radius for extracting waveforms. Used if maxSite=[] and nSites_ref=[] |
+| [[maxDist_site_spk_um]] | 70 | Max. radius for extracting waveforms. Used if maxSite=[] and nSites_ref=[] |
 
 ## Feature extraction (run "jrc spikesort" after change)
 | Name | Default Value | Description |
@@ -102,11 +102,13 @@
 ## Clustering (run "jrc sort" after change)
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| nTime_clu | 4 | number of time periods to perform separate clustering (later to be merged after clustering) |
+| nTime_clu | 4 | Number of time periods to perform separate clustering (later to be merged after clustering) |
 | dc_percent | 2 | used for distribution cutting |
-| fRepeat_clu | 0 | Flag for whether to repeat clustering for the bottom half of the cluster amplitudes. |
+| fRepeat_clu | 0 | Flag for whether to repeat clustering for the bottom half of the cluster amplitudes |
 | nThreads | 128 | number of GPU threads for clustering |
 | nC_max | 45 | (read-only) Set by the CUDA code. Maximum number of dimensions per event |
+| fSpatialMask_clu | 0 | Apply spatial mask calculated from the distances between sites to the peak site (half-scale: | P.maxDist_site_um). circa v3.1.10 |
+| min_sites_mask | 5 | Minimum number of sites to have to apply spatial mask. Used if fSpatialMask_clu==1. circa v3.1.10 |
 
 ## Post-cluster auto-merging parameters (run "jrc auto" after change)
 | Name | Default Value | Description |
@@ -126,20 +128,15 @@
 ## Trial
 | Name | Default Value | Description |
 |--------------------|--------------------|--------------------|
-| vcFile_trial | '' | mat or csv file containing timestamp in seconds unit. use any variable name. |
-| tRefrac_trial | .001 | trial time stamp refractory period in sec |
+| vcFile_trial | '' | .mat or .csv file containing timestamp in seconds unit. use any variable name. |
 | thresh_trial | [] | if empty use half between min max |
-| tlim_psth | [-1 5] | |
-| tbin_psth | .01 | |
-| xtick_psth | .2 | time unit in sec |
+| tRefrac_trial | .001 | Trial timestamp refractory period (sec), disable duplicate events |
+| tlim_psth | [-1 5] | Time range to display PSTH (in seconds) |
+| tbin_psth | .01 | Time bin for the PSTH histogram (in seconds) |
+| xtick_psth | .2 | PSTH time tick mark spacing (in seconds) |
 | fAverageTrial_psth | 1 | plot individual trials |
-| nSmooth_ms_psth | 50 |     |
+| nSmooth_ms_psth | 50 | PSTH smoothing time window (in milliseconds) |
 | rateLim_psth | [] | range range in Hz |
-| vcFile_vid | '' | video file |
-| iChan_vid | [] | video sync channel, zero-based |
-| flim_vid | [] | used for video sync, video frame # |
-| tlim_vid | [] | used for video sync, ephys time |
-| vcFile_bonsai | '' | bonsai 5-column ontput (x,y are 2 and 3) |
 
 ## Firing rate estimation for unit
 | Name | Default Value | Description |
