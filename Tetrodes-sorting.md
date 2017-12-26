@@ -2,6 +2,7 @@ JRCLUST is optimized for high-density silicon probes, but you can sort tetrodes 
 
 # [[Parameter file|Parameters struct (P)]]
 ```
+vcFilter = 'bandpass'; % Use bandpass filter instead of differentiator filter
 maxSite=1.5;           % Total number of sites per spike event is 1+2*maxSite in JRCLUST
 nSites_ref = 0;        % no reference sites available for tetrodes
 vcSpkRef = 'none';     % turn off local CAR subtraction
