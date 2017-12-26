@@ -3,12 +3,12 @@ JRCLUST is optimized for high-density silicon probes, but you can sort tetrodes 
 # [[Parameter file|Parameters struct (P)]]
 ```
 vcFilter = 'bandpass'; % Use bandpass filter instead of differentiator filter
-maxSite=1.5;           % Total number of sites per spike event is 1+2*maxSite in JRCLUST
+maxSite=1.5;           % Total number of sites per spike event is 1+2*maxSite. For tetrode, 1+2*1.5=4
 nSites_ref = 0;        % no reference sites available for tetrodes
 vcSpkRef = 'none';     % turn off local CAR subtraction
+vcCommonRef = 'none';  % common reference mode {'none', 'mean', 'median', 'whiten'}
 fSpatialMask_clu = 0;  % this is the default option and should be turned off for tetrodes
 nPcPerChan = 2;        % Number of PC per chan. Default is 1 but tetrodes may need more temporal features due to limited number of channels per event group.
-vcCommonRef = 'none';  % common reference mode {'none', 'mean', 'median', 'whiten'}
 maxWavCor = 1;         % Disable merging based on waveform similarity, four channels are too little to do this.
 ```
 
