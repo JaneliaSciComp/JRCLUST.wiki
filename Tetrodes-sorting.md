@@ -1,4 +1,4 @@
-JRCLUST is optimized for high-density silicon probes, but you can sort tetrodes using following settings
+Default parameters for JRCLUST are optimized for the high-density silicon probes. For tetrodes recordings, I recommend following settings based on the simulated tetrodes ground-truth dataset provided by [[Jeremy Magland|http://www.cell.com/neuron/fulltext/S0896-6273(17)30745-6]].
 
 # [[Parameter file|Parameters struct (P)]]
 ```
