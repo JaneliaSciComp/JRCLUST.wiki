@@ -116,7 +116,7 @@
 |--------------------|--------------------|--------------------|
 | delta1_cut | .6 | RL cluster: delta cut-off. Increasing this will produce less clusters. |
 | rho_cut | -2.5 | RL cluster: rho cut-off. Decreasing (more negative) this will produce more clusters. |
-| maxWavCor | .98 | merge if waveform correlation is greater than maxWavCor. |
+| [[maxWavCor]] | .98 | merge if waveform correlation is greater than maxWavCor (set to 1 to disable). |
 | min_count | 30 | Minimum cluster size (min_count will be set to 2*#features if lower). |
 | nRepeat_merge | 10 | # of repeats for average unit raw waveform based merging |
 | vcDetrend_postclu | 'global' | 'none', 'hidehiko', 'global', 'local', 'logz' |
