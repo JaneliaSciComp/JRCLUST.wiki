@@ -10,6 +10,7 @@ vcCommonRef = 'none';  % common reference mode {'none', 'mean', 'median', 'white
 fSpatialMask_clu = 0;  % this is the default option and should be turned off for tetrodes
 nPcPerChan = 2;        % Number of PC per chan. Default is 1 but tetrodes may need more temporal features due to limited number of channels per event group.
 maxWavCor = 1;         % Disable merging based on waveform similarity, four channels are too little to do this.
+fft_clean = 10;        % (Optional) if there is narrow-band noise in your recording (run `jrc preview` to check the power spectrum).
 ```
 
 # [[Probe file|Probe file]]
