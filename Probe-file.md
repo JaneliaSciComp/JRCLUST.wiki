@@ -19,8 +19,8 @@ geometry(2:2:end,2) = geometry(1:2:end,2); % Set the y-coordinates of the right 
 
 % Reference sites are being excluded  
 ref_sites = [1 18 33 50 65 82 97 114]; % Specify the site numbers to exclude
-channels(ref_sites) = []; 
-geometry(ref_sites,:) = []; 
+channels(ref_sites) = [];  % Delete reference sites from the channels vector
+geometry(ref_sites,:) = []; % Delete reference sites from the geometry matrix
 
 % Recording contact pad size in micrometers. Height x width
 pad = [12 12];
