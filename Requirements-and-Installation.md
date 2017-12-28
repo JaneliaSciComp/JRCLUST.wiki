@@ -13,7 +13,7 @@ Compute Capability 3.5 or greater is required (Kepler, Maxwell, Pascal or newer 
 
 GPU memory of 4 GB or greater is recommended.
 
-Note that GTX 1080 series requires CUDA 8.0 which is supported by MATLAB 2017a or greater.
+Note that GTX 1080 series requires [CUDA 8.0](https://developer.nvidia.com/cuda-80-download-archive) which is supported by MATLAB 2017a or later.
 
 ### RAM
 ~1/4 of the maximum raw recording file size
