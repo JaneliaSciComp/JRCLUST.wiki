@@ -1,10 +1,11 @@
 # Parameters in the probe file (.prb)
 ```
 Supplied probe files are stored in ./prb/ folder in JRCLUST  
-Run "jrc probe myprobe.prb" to plot the probe layout for "myprobe.prb"
 ```
 
-# Example probe file (Matlab syntax)
+# Example probe file
+* Probe file (.prb) follows a [Matlab syntax](https://www.mathworks.com/help/matlab/math/matrix-indexing.html). Matlab uses `[` `]` to define arrays and matrices. You can separate matrix elements by space or comma, and create a new row by using `;`. For example `[1 2; 3 4; 5 6]` creates a 3x2 matrix (3 rows and 2 columns). The equivalent syntax is `[1, 2; 3, 4; 5, 6]` or `[1 2; 3, 4; 5 6]`.  
+
 ```
 % Order of the probe sites in the recording file
 channels = 1 + [40  103 39	104	41	102	38	105	42	101	37	106	43	100	36	107 44	99	35	108	45	98	34	109	46	97	33	110	47	96	32	111 48	127	63	112	49	126	62	113	50	125	61	114	51	124	60	115 52	116	59	123	53	117	58	122	54	118	57	121	55	119	56	120 8	71	7	72	9	70	6	73	10	74	5	69	11	75	4	68 12	76	3	67	13	77	2	66	14	78	1	65	15	79	0	64 16	80	31	95	17	81	30	94	18	82	29	93	19	83	28	92     20	84	27	91	21	85	26	90	22	86	25	89	23	87	24	88];
@@ -32,8 +33,7 @@ um_per_pix = 20;  % Vertical site center-to-center spacing (used for display)
 shank = ones(size(channels));  % All sites belong to shank 1 (single shank recording)
 
 ```
-* Matlab notation: Matlab uses `[` `]` to define arrays and matrices. You can separate matrix elements by space or comma, and create a new row by using `;`. For example `[1 2; 3 4; 5 6]` creates a 3x2 matrix (3 rows and 2 columns). The equivalent syntax is `[1, 2; 3, 4; 5, 6]` or `[1 2; 3, 4; 5 6]` ([Matlab matrix notation](https://www.mathworks.com/help/matlab/math/matrix-indexing.html)).
-
+# Tags
 * `channels`: dimension: [1 x `nSites`]	 where `nSites` is the number of sites to load  
 It contains a list of channel numbers in the recording file. `1` is added to translate 0-base in `C` to 1-base index used in `Matlab`. The channels are ordered by the physical site locations. The sites are ordered from the bottom to top, left to right. For example, the first element in the “channels” array corresponds to the bottom left site, the second element corresponds to the bottom right sites, the third element corresponds to the second bottom left site, and the last element corresponds to the top right site.
 
@@ -57,3 +57,7 @@ Total number of reference sites to exclude for feature extraction (see “Parame
 
 * `um_per_pix`: scalar (optional)  
 Micrometers per center-to-center vertical site spacing
+
+# Visualizing the probe file
+* Run `jrc probe sample.prb` to plot the probe layout for `sample.prb`
+* See also: [[Probe-GUI]]
