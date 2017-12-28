@@ -32,6 +32,7 @@ um_per_pix = 20;  % Vertical site center-to-center spacing (used for display)
 shank = ones(size(channels));  % All sites belong to shank 1 (single shank recording)
 
 ```
+* Matlab notation: Matlab uses `[` `]` to define arrays and matrices. You can separate matrix elements by space or comma, and create a new row by using `;`. For example `[1 2; 3 4; 5 6]` creates a 3x2 matrix (3 rows and 2 columns). The equivalent syntax is `[1, 2; 3, 4; 5, 6]` or `[1 2; 3, 4; 5 6]` ([Matlab matrix notation](https://www.mathworks.com/help/matlab/math/matrix-indexing.html)).
 
 * `channels`: dimension: [1 x `nSites`]	 where `nSites` is the number of sites to load  
 It contains a list of channel numbers in the recording file. `1` is added to translate 0-base in `C` to 1-base index used in `Matlab`. The channels are ordered by the physical site locations. The sites are ordered from the bottom to top, left to right. For example, the first element in the “channels” array corresponds to the bottom left site, the second element corresponds to the bottom right sites, the third element corresponds to the second bottom left site, and the last element corresponds to the top right site.
