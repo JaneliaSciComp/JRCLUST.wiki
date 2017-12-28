@@ -34,13 +34,13 @@ shank = ones(size(channels));  % All sites belong to shank 1 (single shank recor
 
 ```
 # Tags (variable names)
-* `channels`: dimension: (1 x `nSites`)	 where `nSites` is the number of sites to load  
+* `channels`: dimension: (1 x `nSites`), where `nSites` is the number of sites to load  
 It contains a list of channel numbers in the recording file. `1` is added to translate 0-base in `C` to 1-base index used in `Matlab`. The channels are ordered by the physical site locations. The sites are ordered from the bottom to top, left to right. For example, the first element in the “channels” array corresponds to the bottom left site, the second element corresponds to the bottom right sites, the third element corresponds to the second bottom left site, and the last element corresponds to the top right site.
 
-* `geometry`: dimension: (`nSites` x 2)
+* `geometry`: dimension: (`nSites` x 2)  
 Location of each site in micrometers. The first column corresponds to the width dimension and the second column corresponds to the depth dimension (parallel to the probe shank).
 
-* `pad`: dimension: (1 x 2)
+* `pad`: dimension: (1 x 2)  
 Dimensions of a rectangular recording site: [height, width] in micrometers.
 
 * `ref_sites`: dimension: (1 x `k`) where `k` is the number of reference sites (optional)  
