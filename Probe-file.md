@@ -47,7 +47,7 @@ Dimensions of a rectangular recording site: [height, width] in micrometers.
 This indicates reference or disconnected sites to eliminate.
 
 * `shank`: dimension: (1 x `nSites`) (optional for single-shank probes)  
-Shank number for each site #. For example shank=[1,1,1,1,2,2,2,2] will assign site 1-4 to shank 1 and site 5-8 to shank 2. It has the same dimension as the `channels`.
+Shank number for each site #. For example `shank=[1,1,1,1,2,2,2,2]` will assign sites 1-4 to shank 1 and sites 5-8 to shank 2. It has the same dimension as the `channels`.
 
 * `maxSite`: scalar (optional to set the probe-specific default setting)  
 Number of neighboring sites in each direction to extract spike waveforms (see “Parameter settings” section)
