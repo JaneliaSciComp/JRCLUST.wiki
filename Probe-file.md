@@ -4,7 +4,7 @@ Supplied probe files are stored in ./prb/ folder in JRCLUST
 ```
 
 # Example probe file
-* Probe file (.prb) follows a [Matlab syntax](https://www.mathworks.com/help/matlab/math/matrix-indexing.html). Matlab uses `[` `]` to define arrays and matrices. You can separate matrix elements by space or comma, and create a new row by using `;`. For example `[1 2; 3 4; 5 6]` creates a 3x2 matrix (3 rows and 2 columns). The equivalent syntax is `[1, 2; 3, 4; 5, 6]` or `[1 2; 3, 4; 5 6]`.  
+* Probe file (.prb) follows a [Matlab syntax](https://www.mathworks.com/help/matlab/math/matrix-indexing.html). Matlab uses `[` `]` to define arrays and matrices. You can separate matrix elements by space, tab or comma, and create a new row by using `;`. For example `[1 2; 3 4; 5 6]` creates a 3x2 matrix (3 rows and 2 columns). The equivalent syntax is `[1, 2; 3, 4; 5, 6]` or `[1 2; 3, 4; 5 6]`.  
 
 ```
 % Order of the probe sites in the recording file
