@@ -57,7 +57,9 @@
 ## Import and export
 [[export]]: Export the [[Master struct (S0)]] to the Workspace, which is also saved _jrc.mat output file. (see [[Input and output files]].
 
-[[export-csv]]: Export clustered information to a csv file (spike time, cluster #, max site#)
+[[export-csv]]: Export clustered information to a .csv file (spike time, cluster #, max site#)
+
+[[export-quality]]: Export the unit quality information to a .csv file (ends with "_quality.csv")
 
 [[export-jrc1]]: Export to version 1 format (write to _evt.mat and _clu.mat)
 
@@ -80,6 +82,8 @@
 [[import-intan]]: Import from intan recordings, which saved each channel as -A###.dat file in int16 format
 
 [[import-nsx]]: Imports Neuroshare format and export the analog channels to .bin file
+
+[[import-lfp]]: save LFP (local field potential) data by subsampling the raw waveform.
 
 ## Sorting multiple recordings together
 [[dir]]: List all recording files to be clustered together (csFile_merge)
