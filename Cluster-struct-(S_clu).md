@@ -5,8 +5,8 @@
 | viClu	| Cluster index for each spike (0 is a noise cluster, negative numbers are deleted clusters) | nSpikes x 1: int32  |
 | viClu_auto | Automated output for cluster index | nSpikes x 1: int32 |
 | viSite_clu | Center site for each cluster | 1 x nClu: double |
-| vrPosX_clu | Center x position for each cluster | Vector of double |
-| vrPosY_clu | Center y position for each cluster | Vector of double |
+| vrPosX_clu | x position [[center of mass]] for each cluster | Vector of double |
+| vrPosY_clu | y position [[center of mass]] for each cluster | Vector of double |
 | csNote_clu | Manual annotation for each cluster | Cell string |
 | trWav_spk_clu | Mean filtered waveforms for each cluster (centered, nSites_spk=2 x maxSites + 1) | nSamples x nSites_spk x nClusters: single |
 | tmrWav_spk_clu | Mean filtered waveforms for each cluster (all sites)	| nSamples x nSites x nClu: single |
