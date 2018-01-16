@@ -49,6 +49,8 @@ Run Nsight Monitor > Nsight Monitor options (bottom right) > set "WDDM TDR enabl
     * Replace "my_destination" with a desired installation directory.
 * You can update JRCLUST from GitHub by running
     * > jrc git-pull 
+* For Mac and Linux, you needs to recompile the CUDA code by running
+    * > jrc compile
 
 
 # Test using a sample data
