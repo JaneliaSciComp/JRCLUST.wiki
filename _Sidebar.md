@@ -1,4 +1,4 @@
-[[Home1]]  
+[[Home]]  
 [[JRCLUST pipeline]]  
 [[Performance benchmark]]  
 [[Step-by-step tutorial]]  
