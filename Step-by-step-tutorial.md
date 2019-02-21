@@ -1,2 +1,2 @@
-Please clink the link below to open the PDF document:  
-<https://www.dropbox.com/s/35ozsqap629n1nv/jrclust_tutorial.pdf?dl=1>
+Please click the link below to open the PDF document:  
+<https://github.com/jamesjun/ironclust/blob/master/matlab/IronClust%20manual.pdf>
